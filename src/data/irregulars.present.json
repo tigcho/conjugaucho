@@ -1,0 +1,42 @@
+{
+  "ser": {
+    "yo": "soy",
+    "vos": "sos",
+    "el": "es",
+    "nosotros": "somos",
+    "ustedes": "son",
+    "ellos": "son"
+  },
+  "estar": {
+    "yo": "estoy",
+    "vos": "estás",
+    "el": "está",
+    "nosotros": "estamos",
+    "ustedes": "están",
+    "ellos": "están"
+  },
+  "ir": {
+    "yo": "voy",
+    "vos": "vas",
+    "el": "va",
+    "nosotros": "vamos",
+    "ustedes": "van",
+    "ellos": "van"
+  },
+  "tener": {
+    "yo": "tengo",
+    "vos": "tenés",
+    "el": "tiene",
+    "nosotros": "tenemos",
+    "ustedes": "tienen",
+    "ellos": "tienen"
+  },
+  "venir": {
+    "yo": "vengo",
+    "vos": "venís",
+    "el": "viene",
+    "nosotros": "venimos",
+    "ustedes": "vienen",
+    "ellos": "vienen"
+  }
+}
