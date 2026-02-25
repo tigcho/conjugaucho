@@ -16,6 +16,7 @@ export const TENSES = [
 	{ key: "future", label: "Futuro" },
 	{ key: "conditional", label: "Condicional" },
 	{ key: "subjunctive", label: "Subjuntivo presente" },
+	{ key: "imperative", label: "Imperativo (afirmativo)" },
 ];
 
 const ENDINGS = {
@@ -49,6 +50,11 @@ const ENDINGS = {
 		er: { yo: "a", vos: "as", el: "a", nosotros: "amos", ustedes: "an", ellos: "an" },
 		ir: { yo: "a", vos: "as", el: "a", nosotros: "amos", ustedes: "an", ellos: "an" },
 	},
+	imperative: {
+		ar: { vos: "á" },
+		er: { vos: "é" },
+		ir: { vos: "í" },
+	},
 };
 
 function getGroup(lemma) {
@@ -58,23 +64,61 @@ function getGroup(lemma) {
 	return null;
 }
 
-export function conjugate(lemma, pronounKey, tense) {
-	const v = lemma.trim().toLowerCase();
+function applyPredictableRules(lemma, stem, tense, pronounKey, ending) {
+	if (tense === "preterite" && lemma.endsWith("eer")) {
+		if (pronounKey === "yo") return { stem, ending: "í" };
+		if (pronounKey === "vos") return { stem, ending: "íste" };
+		if (pronounKey === "el") return { stem: stem + "y", ending: "ó" };
+		if (pronounKey === "nosotros") return { stem, ending: "ímos" };
+		if (pronounKey === "ustedes") return { stem: stem + "y", ending: "eron" };
+		if (pronounKey === "ellos") return { stem: stem + "y", ending: "eron" };
+	}
 
-	const irr = irregulars?.[v]?.[tense]?.[pronounKey];
-	if (irr) return irr;
+	const startsWithE = ending && (ending.startsWith("e") || ending.startsWith("é"));
+	if (startsWithE) {
+		const isPresentSubj = tense === "subjunctive";
+		const isPreteriteYoAr = tense === "preterite" && pronounKey === "yo" && lemma.endsWith("ar");
 
+		if (isPresentSubj || isPreteriteYoAr) {
+			if (lemma.endsWith("car")) return { stem: stem.replace(/c$/u, "qu"), ending };
+			if (lemma.endsWith("gar")) return { stem: stem.replace(/g$/u, "gu"), ending };
+			if (lemma.endsWith("zar")) return { stem: stem.replace(/z$/u, "c"), ending };
+		}
+	}
+
+	return { stem, ending };
+}
+
+function conjugateRegular(v, pronounKey, tense) {
 	const group = getGroup(v);
 	if (!group) return "";
 
 	const endings = ENDINGS[tense]?.[group];
 	if (!endings) return "";
 
-	const stem = (tense === "future" || tense === "conditional")
-		? v
-		: v.slice(0, -2);
+	let ending = endings[pronounKey];
+	if (!ending) return "";
 
-	return stem + endings[pronounKey];
+	const baseStem = tense === "future" || tense === "conditional" ? v : v.slice(0, -2);
+	const { stem, ending: finalEnding } = applyPredictableRules(v, baseStem, tense, pronounKey, ending);
+	return stem + finalEnding;
+}
+
+export function conjugate(lemma, pronounKey, tense) {
+	const v = lemma.trim().toLowerCase();
+
+	const irr = irregulars?.[v]?.[tense]?.[pronounKey];
+	if (irr) return irr;
+
+	if (tense === "imperative") {
+		if (pronounKey === "vos") return conjugateRegular(v, "vos", "imperative");
+		if (pronounKey === "el") return conjugateRegular(v, "el", "subjunctive");
+		if (pronounKey === "nosotros") return conjugateRegular(v, "nosotros", "subjunctive");
+		if (pronounKey === "ustedes") return conjugateRegular(v, "ustedes", "subjunctive");
+		return null;
+	}
+
+	return conjugateRegular(v, pronounKey, tense);
 }
 
 export function normalizeAnswer(s) {

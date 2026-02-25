@@ -1,226 +1,253 @@
 {
   "ser": {
-    "present":   { "yo": "soy",    "vos": "sos",      "el": "es",     "nosotros": "somos",   "ustedes": "son",     "ellos": "son"     },
-    "preterite": { "yo": "fui",    "vos": "fuiste",   "el": "fue",    "nosotros": "fuimos",  "ustedes": "fueron",  "ellos": "fueron"  },
-    "imperfect": { "yo": "era",    "vos": "eras",     "el": "era",    "nosotros": "éramos",  "ustedes": "eran",    "ellos": "eran"    },
-    "future":    { "yo": "seré",   "vos": "serás",    "el": "será",   "nosotros": "seremos", "ustedes": "serán",   "ellos": "serán"   },
-    "conditional":{ "yo": "sería", "vos": "serías",   "el": "sería",  "nosotros": "seríamos","ustedes": "serían",  "ellos": "serían"  },
-    "subjunctive":{ "yo": "sea",   "vos": "seas",     "el": "sea",    "nosotros": "seamos",  "ustedes": "sean",    "ellos": "sean"    }
+    "present": { "yo": "soy", "vos": "sos", "el": "es", "nosotros": "somos", "ustedes": "son", "ellos": "son" },
+    "preterite": { "yo": "fui", "vos": "fuiste", "el": "fue", "nosotros": "fuimos", "ustedes": "fueron", "ellos": "fueron" },
+    "imperfect": { "yo": "era", "vos": "eras", "el": "era", "nosotros": "éramos", "ustedes": "eran", "ellos": "eran" },
+    "future": { "yo": "seré", "vos": "serás", "el": "será", "nosotros": "seremos", "ustedes": "serán", "ellos": "serán" },
+    "conditional": { "yo": "sería", "vos": "serías", "el": "sería", "nosotros": "seríamos", "ustedes": "serían", "ellos": "serían" },
+    "subjunctive": { "yo": "sea", "vos": "seas", "el": "sea", "nosotros": "seamos", "ustedes": "sean", "ellos": "sean" }
   },
   "estar": {
-    "present":   { "yo": "estoy",    "vos": "estás",     "el": "está",     "nosotros": "estamos",   "ustedes": "están",     "ellos": "están"     },
-    "preterite": { "yo": "estuve",   "vos": "estuviste", "el": "estuvo",   "nosotros": "estuvimos", "ustedes": "estuvieron","ellos": "estuvieron"},
-    "imperfect": { "yo": "estaba",   "vos": "estabas",   "el": "estaba",   "nosotros": "estábamos", "ustedes": "estaban",   "ellos": "estaban"   },
-    "future":    { "yo": "estaré",   "vos": "estarás",   "el": "estará",   "nosotros": "estaremos", "ustedes": "estarán",   "ellos": "estarán"   },
-    "conditional":{ "yo": "estaría", "vos": "estarías",  "el": "estaría",  "nosotros": "estaríamos","ustedes": "estarían",  "ellos": "estarían"  },
-    "subjunctive":{ "yo": "esté",    "vos": "estés",     "el": "esté",     "nosotros": "estemos",   "ustedes": "estén",     "ellos": "estén"     }
+    "present": { "yo": "estoy", "vos": "estás", "el": "está", "nosotros": "estamos", "ustedes": "están", "ellos": "están" },
+    "preterite": { "yo": "estuve", "vos": "estuviste", "el": "estuvo", "nosotros": "estuvimos", "ustedes": "estuvieron", "ellos": "estuvieron" },
+    "imperfect": { "yo": "estaba", "vos": "estabas", "el": "estaba", "nosotros": "estábamos", "ustedes": "estaban", "ellos": "estaban" },
+    "future": { "yo": "estaré", "vos": "estarás", "el": "estará", "nosotros": "estaremos", "ustedes": "estarán", "ellos": "estarán" },
+    "conditional": { "yo": "estaría", "vos": "estarías", "el": "estaría", "nosotros": "estaríamos", "ustedes": "estarían", "ellos": "estarían" },
+    "subjunctive": { "yo": "esté", "vos": "estés", "el": "esté", "nosotros": "estemos", "ustedes": "estén", "ellos": "estén" }
   },
   "ir": {
-    "present":   { "yo": "voy",   "vos": "vas",      "el": "va",     "nosotros": "vamos",   "ustedes": "van",     "ellos": "van"     },
-    "preterite": { "yo": "fui",   "vos": "fuiste",   "el": "fue",    "nosotros": "fuimos",  "ustedes": "fueron",  "ellos": "fueron"  },
-    "imperfect": { "yo": "iba",   "vos": "ibas",     "el": "iba",    "nosotros": "íbamos",  "ustedes": "iban",    "ellos": "iban"    },
-    "future":    { "yo": "iré",   "vos": "irás",     "el": "irá",    "nosotros": "iremos",  "ustedes": "irán",    "ellos": "irán"    },
-    "conditional":{ "yo": "iría", "vos": "irías",    "el": "iría",   "nosotros": "iríamos", "ustedes": "irían",   "ellos": "irían"   },
-    "subjunctive":{ "yo": "vaya", "vos": "vayas",    "el": "vaya",   "nosotros": "vayamos", "ustedes": "vayan",   "ellos": "vayan"   }
+    "present": { "yo": "voy", "vos": "vas", "el": "va", "nosotros": "vamos", "ustedes": "van", "ellos": "van" },
+    "preterite": { "yo": "fui", "vos": "fuiste", "el": "fue", "nosotros": "fuimos", "ustedes": "fueron", "ellos": "fueron" },
+    "imperfect": { "yo": "iba", "vos": "ibas", "el": "iba", "nosotros": "íbamos", "ustedes": "iban", "ellos": "iban" },
+    "future": { "yo": "iré", "vos": "irás", "el": "irá", "nosotros": "iremos", "ustedes": "irán", "ellos": "irán" },
+    "conditional": { "yo": "iría", "vos": "irías", "el": "iría", "nosotros": "iríamos", "ustedes": "irían", "ellos": "irían" },
+    "subjunctive": { "yo": "vaya", "vos": "vayas", "el": "vaya", "nosotros": "vayamos", "ustedes": "vayan", "ellos": "vayan" }
   },
   "tener": {
-    "present":   { "yo": "tengo",   "vos": "tenés",     "el": "tiene",    "nosotros": "tenemos",   "ustedes": "tienen",    "ellos": "tienen"    },
-    "preterite": { "yo": "tuve",    "vos": "tuviste",   "el": "tuvo",     "nosotros": "tuvimos",   "ustedes": "tuvieron",  "ellos": "tuvieron"  },
-    "imperfect": { "yo": "tenía",   "vos": "tenías",    "el": "tenía",    "nosotros": "teníamos",  "ustedes": "tenían",    "ellos": "tenían"    },
-    "future":    { "yo": "tendré",  "vos": "tendrás",   "el": "tendrá",   "nosotros": "tendremos", "ustedes": "tendrán",   "ellos": "tendrán"   },
-    "conditional":{ "yo": "tendría","vos": "tendrías",  "el": "tendría",  "nosotros": "tendríamos","ustedes": "tendrían",  "ellos": "tendrían"  },
-    "subjunctive":{ "yo": "tenga",  "vos": "tengas",    "el": "tenga",    "nosotros": "tengamos",  "ustedes": "tengan",    "ellos": "tengan"    }
+    "present": { "yo": "tengo", "vos": "tenés", "el": "tiene", "nosotros": "tenemos", "ustedes": "tienen", "ellos": "tienen" },
+    "preterite": { "yo": "tuve", "vos": "tuviste", "el": "tuvo", "nosotros": "tuvimos", "ustedes": "tuvieron", "ellos": "tuvieron" },
+    "imperfect": { "yo": "tenía", "vos": "tenías", "el": "tenía", "nosotros": "teníamos", "ustedes": "tenían", "ellos": "tenían" },
+    "future": { "yo": "tendré", "vos": "tendrás", "el": "tendrá", "nosotros": "tendremos", "ustedes": "tendrán", "ellos": "tendrán" },
+    "conditional": { "yo": "tendría", "vos": "tendrías", "el": "tendría", "nosotros": "tendríamos", "ustedes": "tendrían", "ellos": "tendrían" },
+    "subjunctive": { "yo": "tenga", "vos": "tengas", "el": "tenga", "nosotros": "tengamos", "ustedes": "tengan", "ellos": "tengan" }
   },
   "venir": {
-    "present":   { "yo": "vengo",   "vos": "venís",     "el": "viene",    "nosotros": "venimos",   "ustedes": "vienen",    "ellos": "vienen"    },
-    "preterite": { "yo": "vine",    "vos": "viniste",   "el": "vino",     "nosotros": "vinimos",   "ustedes": "vinieron",  "ellos": "vinieron"  },
-    "imperfect": { "yo": "venía",   "vos": "venías",    "el": "venía",    "nosotros": "veníamos",  "ustedes": "venían",    "ellos": "venían"    },
-    "future":    { "yo": "vendré",  "vos": "vendrás",   "el": "vendrá",   "nosotros": "vendremos", "ustedes": "vendrán",   "ellos": "vendrán"   },
-    "conditional":{ "yo": "vendría","vos": "vendrías",  "el": "vendría",  "nosotros": "vendríamos","ustedes": "vendrían",  "ellos": "vendrían"  },
-    "subjunctive":{ "yo": "venga",  "vos": "vengas",    "el": "venga",    "nosotros": "vengamos",  "ustedes": "vengan",    "ellos": "vengan"    }
+    "present": { "yo": "vengo", "vos": "venís", "el": "viene", "nosotros": "venimos", "ustedes": "vienen", "ellos": "vienen" },
+    "preterite": { "yo": "vine", "vos": "viniste", "el": "vino", "nosotros": "vinimos", "ustedes": "vinieron", "ellos": "vinieron" },
+    "imperfect": { "yo": "venía", "vos": "venías", "el": "venía", "nosotros": "veníamos", "ustedes": "venían", "ellos": "venían" },
+    "future": { "yo": "vendré", "vos": "vendrás", "el": "vendrá", "nosotros": "vendremos", "ustedes": "vendrán", "ellos": "vendrán" },
+    "conditional": { "yo": "vendría", "vos": "vendrías", "el": "vendría", "nosotros": "vendríamos", "ustedes": "vendrían", "ellos": "vendrían" },
+    "subjunctive": { "yo": "venga", "vos": "vengas", "el": "venga", "nosotros": "vengamos", "ustedes": "vengan", "ellos": "vengan" }
   },
   "hacer": {
-    "present":   { "yo": "hago",    "vos": "hacés",     "el": "hace",     "nosotros": "hacemos",   "ustedes": "hacen",     "ellos": "hacen"     },
-    "preterite": { "yo": "hice",    "vos": "hiciste",   "el": "hizo",     "nosotros": "hicimos",   "ustedes": "hicieron",  "ellos": "hicieron"  },
-    "imperfect": { "yo": "hacía",   "vos": "hacías",    "el": "hacía",    "nosotros": "hacíamos",  "ustedes": "hacían",    "ellos": "hacían"    },
-    "future":    { "yo": "haré",    "vos": "harás",     "el": "hará",     "nosotros": "haremos",   "ustedes": "harán",     "ellos": "harán"     },
-    "conditional":{ "yo": "haría",  "vos": "harías",    "el": "haría",    "nosotros": "haríamos",  "ustedes": "harían",    "ellos": "harían"    },
-    "subjunctive":{ "yo": "haga",   "vos": "hagas",     "el": "haga",     "nosotros": "hagamos",   "ustedes": "hagan",     "ellos": "hagan"     }
+    "present": { "yo": "hago", "vos": "hacés", "el": "hace", "nosotros": "hacemos", "ustedes": "hacen", "ellos": "hacen" },
+    "preterite": { "yo": "hice", "vos": "hiciste", "el": "hizo", "nosotros": "hicimos", "ustedes": "hicieron", "ellos": "hicieron" },
+    "imperfect": { "yo": "hacía", "vos": "hacías", "el": "hacía", "nosotros": "hacíamos", "ustedes": "hacían", "ellos": "hacían" },
+    "future": { "yo": "haré", "vos": "harás", "el": "hará", "nosotros": "haremos", "ustedes": "harán", "ellos": "harán" },
+    "conditional": { "yo": "haría", "vos": "harías", "el": "haría", "nosotros": "haríamos", "ustedes": "harían", "ellos": "harían" },
+    "subjunctive": { "yo": "haga", "vos": "hagas", "el": "haga", "nosotros": "hagamos", "ustedes": "hagan", "ellos": "hagan" }
   },
   "poder": {
-    "present":   { "yo": "puedo",   "vos": "podés",     "el": "puede",    "nosotros": "podemos",   "ustedes": "pueden",    "ellos": "pueden"    },
-    "preterite": { "yo": "pude",    "vos": "pudiste",   "el": "pudo",     "nosotros": "pudimos",   "ustedes": "pudieron",  "ellos": "pudieron"  },
-    "imperfect": { "yo": "podía",   "vos": "podías",    "el": "podía",    "nosotros": "podíamos",  "ustedes": "podían",    "ellos": "podían"    },
-    "future":    { "yo": "podré",   "vos": "podrás",    "el": "podrá",    "nosotros": "podremos",  "ustedes": "podrán",    "ellos": "podrán"    },
-    "conditional":{ "yo": "podría", "vos": "podrías",   "el": "podría",   "nosotros": "podríamos", "ustedes": "podrían",   "ellos": "podrían"   },
-    "subjunctive":{ "yo": "pueda",  "vos": "puedas",    "el": "pueda",    "nosotros": "podamos",   "ustedes": "puedan",    "ellos": "puedan"    }
+    "present": { "yo": "puedo", "vos": "podés", "el": "puede", "nosotros": "podemos", "ustedes": "pueden", "ellos": "pueden" },
+    "preterite": { "yo": "pude", "vos": "pudiste", "el": "pudo", "nosotros": "pudimos", "ustedes": "pudieron", "ellos": "pudieron" },
+    "imperfect": { "yo": "podía", "vos": "podías", "el": "podía", "nosotros": "podíamos", "ustedes": "podían", "ellos": "podían" },
+    "future": { "yo": "podré", "vos": "podrás", "el": "podrá", "nosotros": "podremos", "ustedes": "podrán", "ellos": "podrán" },
+    "conditional": { "yo": "podría", "vos": "podrías", "el": "podría", "nosotros": "podríamos", "ustedes": "podrían", "ellos": "podrían" },
+    "subjunctive": { "yo": "pueda", "vos": "puedas", "el": "pueda", "nosotros": "podamos", "ustedes": "puedan", "ellos": "puedan" }
   },
   "querer": {
-    "present":   { "yo": "quiero",  "vos": "querés",    "el": "quiere",   "nosotros": "queremos",  "ustedes": "quieren",   "ellos": "quieren"   },
-    "preterite": { "yo": "quise",   "vos": "quisiste",  "el": "quiso",    "nosotros": "quisimos",  "ustedes": "quisieron", "ellos": "quisieron" },
-    "imperfect": { "yo": "quería",  "vos": "querías",   "el": "quería",   "nosotros": "queríamos", "ustedes": "querían",   "ellos": "querían"   },
-    "future":    { "yo": "querré",  "vos": "querrás",   "el": "querrá",   "nosotros": "querremos", "ustedes": "querrán",   "ellos": "querrán"   },
-    "conditional":{ "yo": "querría","vos": "querrías",  "el": "querría",  "nosotros": "querríamos","ustedes": "querrían",  "ellos": "querrían"  },
-    "subjunctive":{ "yo": "quiera", "vos": "quieras",   "el": "quiera",   "nosotros": "queramos",  "ustedes": "quieran",   "ellos": "quieran"   }
+    "present": { "yo": "quiero", "vos": "querés", "el": "quiere", "nosotros": "queremos", "ustedes": "quieren", "ellos": "quieren" },
+    "preterite": { "yo": "quise", "vos": "quisiste", "el": "quiso", "nosotros": "quisimos", "ustedes": "quisieron", "ellos": "quisieron" },
+    "imperfect": { "yo": "quería", "vos": "querías", "el": "quería", "nosotros": "queríamos", "ustedes": "querían", "ellos": "querían" },
+    "future": { "yo": "querré", "vos": "querrás", "el": "querrá", "nosotros": "querremos", "ustedes": "querrán", "ellos": "querrán" },
+    "conditional": { "yo": "querría", "vos": "querrías", "el": "querría", "nosotros": "querríamos", "ustedes": "querrían", "ellos": "querrían" },
+    "subjunctive": { "yo": "quiera", "vos": "quieras", "el": "quiera", "nosotros": "queramos", "ustedes": "quieran", "ellos": "quieran" }
   },
   "saber": {
-    "present":   { "yo": "sé",      "vos": "sabés",     "el": "sabe",     "nosotros": "sabemos",   "ustedes": "saben",     "ellos": "saben"     },
-    "preterite": { "yo": "supe",    "vos": "supiste",   "el": "supo",     "nosotros": "supimos",   "ustedes": "supieron",  "ellos": "supieron"  },
-    "imperfect": { "yo": "sabía",   "vos": "sabías",    "el": "sabía",    "nosotros": "sabíamos",  "ustedes": "sabían",    "ellos": "sabían"    },
-    "future":    { "yo": "sabré",   "vos": "sabrás",    "el": "sabrá",    "nosotros": "sabremos",  "ustedes": "sabrán",    "ellos": "sabrán"    },
-    "conditional":{ "yo": "sabría", "vos": "sabrías",   "el": "sabría",   "nosotros": "sabríamos", "ustedes": "sabrían",   "ellos": "sabrían"   },
-    "subjunctive":{ "yo": "sepa",   "vos": "sepas",     "el": "sepa",     "nosotros": "sepamos",   "ustedes": "sepan",     "ellos": "sepan"     }
+    "present": { "yo": "sé", "vos": "sabés", "el": "sabe", "nosotros": "sabemos", "ustedes": "saben", "ellos": "saben" },
+    "preterite": { "yo": "supe", "vos": "supiste", "el": "supo", "nosotros": "supimos", "ustedes": "supieron", "ellos": "supieron" },
+    "imperfect": { "yo": "sabía", "vos": "sabías", "el": "sabía", "nosotros": "sabíamos", "ustedes": "sabían", "ellos": "sabían" },
+    "future": { "yo": "sabré", "vos": "sabrás", "el": "sabrá", "nosotros": "sabremos", "ustedes": "sabrán", "ellos": "sabrán" },
+    "conditional": { "yo": "sabría", "vos": "sabrías", "el": "sabría", "nosotros": "sabríamos", "ustedes": "sabrían", "ellos": "sabrían" },
+    "subjunctive": { "yo": "sepa", "vos": "sepas", "el": "sepa", "nosotros": "sepamos", "ustedes": "sepan", "ellos": "sepan" }
   },
   "poner": {
-    "present":   { "yo": "pongo",   "vos": "ponés",     "el": "pone",     "nosotros": "ponemos",   "ustedes": "ponen",     "ellos": "ponen"     },
-    "preterite": { "yo": "puse",    "vos": "pusiste",   "el": "puso",     "nosotros": "pusimos",   "ustedes": "pusieron",  "ellos": "pusieron"  },
-    "imperfect": { "yo": "ponía",   "vos": "ponías",    "el": "ponía",    "nosotros": "poníamos",  "ustedes": "ponían",    "ellos": "ponían"    },
-    "future":    { "yo": "pondré",  "vos": "pondrás",   "el": "pondrá",   "nosotros": "pondremos", "ustedes": "pondrán",   "ellos": "pondrán"   },
-    "conditional":{ "yo": "pondría","vos": "pondrías",  "el": "pondría",  "nosotros": "pondríamos","ustedes": "pondrían",  "ellos": "pondrían"  },
-    "subjunctive":{ "yo": "ponga",  "vos": "pongas",    "el": "ponga",    "nosotros": "pongamos",  "ustedes": "pongan",    "ellos": "pongan"    }
+    "present": { "yo": "pongo", "vos": "ponés", "el": "pone", "nosotros": "ponemos", "ustedes": "ponen", "ellos": "ponen" },
+    "preterite": { "yo": "puse", "vos": "pusiste", "el": "puso", "nosotros": "pusimos", "ustedes": "pusieron", "ellos": "pusieron" },
+    "imperfect": { "yo": "ponía", "vos": "ponías", "el": "ponía", "nosotros": "poníamos", "ustedes": "ponían", "ellos": "ponían" },
+    "future": { "yo": "pondré", "vos": "pondrás", "el": "pondrá", "nosotros": "pondremos", "ustedes": "pondrán", "ellos": "pondrán" },
+    "conditional": { "yo": "pondría", "vos": "pondrías", "el": "pondría", "nosotros": "pondríamos", "ustedes": "pondrían", "ellos": "pondrían" },
+    "subjunctive": { "yo": "ponga", "vos": "pongas", "el": "ponga", "nosotros": "pongamos", "ustedes": "pongan", "ellos": "pongan" }
   },
   "salir": {
-    "present":   { "yo": "salgo",   "vos": "salís",     "el": "sale",     "nosotros": "salimos",   "ustedes": "salen",     "ellos": "salen"     },
-    "preterite": { "yo": "salí",    "vos": "saliste",   "el": "salió",    "nosotros": "salimos",   "ustedes": "salieron",  "ellos": "salieron"  },
-    "imperfect": { "yo": "salía",   "vos": "salías",    "el": "salía",    "nosotros": "salíamos",  "ustedes": "salían",    "ellos": "salían"    },
-    "future":    { "yo": "saldré",  "vos": "saldrás",   "el": "saldrá",   "nosotros": "saldremos", "ustedes": "saldrán",   "ellos": "saldrán"   },
-    "conditional":{ "yo": "saldría","vos": "saldrías",  "el": "saldría",  "nosotros": "saldríamos","ustedes": "saldrían",  "ellos": "saldrían"  },
-    "subjunctive":{ "yo": "salga",  "vos": "salgas",    "el": "salga",    "nosotros": "salgamos",  "ustedes": "salgan",    "ellos": "salgan"    }
+    "present": { "yo": "salgo", "vos": "salís", "el": "sale", "nosotros": "salimos", "ustedes": "salen", "ellos": "salen" },
+    "preterite": { "yo": "salí", "vos": "saliste", "el": "salió", "nosotros": "salimos", "ustedes": "salieron", "ellos": "salieron" },
+    "imperfect": { "yo": "salía", "vos": "salías", "el": "salía", "nosotros": "salíamos", "ustedes": "salían", "ellos": "salían" },
+    "future": { "yo": "saldré", "vos": "saldrás", "el": "saldrá", "nosotros": "saldremos", "ustedes": "saldrán", "ellos": "saldrán" },
+    "conditional": { "yo": "saldría", "vos": "saldrías", "el": "saldría", "nosotros": "saldríamos", "ustedes": "saldrían", "ellos": "saldrían" },
+    "subjunctive": { "yo": "salga", "vos": "salgas", "el": "salga", "nosotros": "salgamos", "ustedes": "salgan", "ellos": "salgan" }
   },
   "decir": {
-    "present":   { "yo": "digo",    "vos": "decís",     "el": "dice",     "nosotros": "decimos",   "ustedes": "dicen",     "ellos": "dicen"     },
-    "preterite": { "yo": "dije",    "vos": "dijiste",   "el": "dijo",     "nosotros": "dijimos",   "ustedes": "dijeron",   "ellos": "dijeron"   },
-    "imperfect": { "yo": "decía",   "vos": "decías",    "el": "decía",    "nosotros": "decíamos",  "ustedes": "decían",    "ellos": "decían"    },
-    "future":    { "yo": "diré",    "vos": "dirás",     "el": "dirá",     "nosotros": "diremos",   "ustedes": "dirán",     "ellos": "dirán"     },
-    "conditional":{ "yo": "diría",  "vos": "dirías",    "el": "diría",    "nosotros": "diríamos",  "ustedes": "dirían",    "ellos": "dirían"    },
-    "subjunctive":{ "yo": "diga",   "vos": "digas",     "el": "diga",     "nosotros": "digamos",   "ustedes": "digan",     "ellos": "digan"     }
+    "present": { "yo": "digo", "vos": "decís", "el": "dice", "nosotros": "decimos", "ustedes": "dicen", "ellos": "dicen" },
+    "preterite": { "yo": "dije", "vos": "dijiste", "el": "dijo", "nosotros": "dijimos", "ustedes": "dijeron", "ellos": "dijeron" },
+    "imperfect": { "yo": "decía", "vos": "decías", "el": "decía", "nosotros": "decíamos", "ustedes": "decían", "ellos": "decían" },
+    "future": { "yo": "diré", "vos": "dirás", "el": "dirá", "nosotros": "diremos", "ustedes": "dirán", "ellos": "dirán" },
+    "conditional": { "yo": "diría", "vos": "dirías", "el": "diría", "nosotros": "diríamos", "ustedes": "dirían", "ellos": "dirían" },
+    "subjunctive": { "yo": "diga", "vos": "digas", "el": "diga", "nosotros": "digamos", "ustedes": "digan", "ellos": "digan" }
   },
   "ver": {
-    "present":   { "yo": "veo",     "vos": "ves",       "el": "ve",       "nosotros": "vemos",     "ustedes": "ven",       "ellos": "ven"       },
-    "preterite": { "yo": "vi",      "vos": "viste",     "el": "vio",      "nosotros": "vimos",     "ustedes": "vieron",    "ellos": "vieron"    },
-    "imperfect": { "yo": "veía",    "vos": "veías",     "el": "veía",     "nosotros": "veíamos",   "ustedes": "veían",     "ellos": "veían"     },
-    "future":    { "yo": "veré",    "vos": "verás",     "el": "verá",     "nosotros": "veremos",   "ustedes": "verán",     "ellos": "verán"     },
-    "conditional":{ "yo": "vería",  "vos": "verías",    "el": "vería",    "nosotros": "veríamos",  "ustedes": "verían",    "ellos": "verían"    },
-    "subjunctive":{ "yo": "vea",    "vos": "veas",      "el": "vea",      "nosotros": "veamos",    "ustedes": "vean",      "ellos": "vean"      }
+    "present": { "yo": "veo", "vos": "ves", "el": "ve", "nosotros": "vemos", "ustedes": "ven", "ellos": "ven" },
+    "preterite": { "yo": "vi", "vos": "viste", "el": "vio", "nosotros": "vimos", "ustedes": "vieron", "ellos": "vieron" },
+    "imperfect": { "yo": "veía", "vos": "veías", "el": "veía", "nosotros": "veíamos", "ustedes": "veían", "ellos": "veían" },
+    "future": { "yo": "veré", "vos": "verás", "el": "verá", "nosotros": "veremos", "ustedes": "verán", "ellos": "verán" },
+    "conditional": { "yo": "vería", "vos": "verías", "el": "vería", "nosotros": "veríamos", "ustedes": "verían", "ellos": "verían" },
+    "subjunctive": { "yo": "vea", "vos": "veas", "el": "vea", "nosotros": "veamos", "ustedes": "vean", "ellos": "vean" }
   },
   "dar": {
-    "present":   { "yo": "doy",     "vos": "das",       "el": "da",       "nosotros": "damos",     "ustedes": "dan",       "ellos": "dan"       },
-    "preterite": { "yo": "di",      "vos": "diste",     "el": "dio",      "nosotros": "dimos",     "ustedes": "dieron",    "ellos": "dieron"    },
-    "imperfect": { "yo": "daba",    "vos": "dabas",     "el": "daba",     "nosotros": "dábamos",   "ustedes": "daban",     "ellos": "daban"     },
-    "future":    { "yo": "daré",    "vos": "darás",     "el": "dará",     "nosotros": "daremos",   "ustedes": "darán",     "ellos": "darán"     },
-    "conditional":{ "yo": "daría",  "vos": "darías",    "el": "daría",    "nosotros": "daríamos",  "ustedes": "darían",    "ellos": "darían"    },
-    "subjunctive":{ "yo": "dé",     "vos": "des",       "el": "dé",       "nosotros": "demos",     "ustedes": "den",       "ellos": "den"       }
+    "present": { "yo": "doy", "vos": "das", "el": "da", "nosotros": "damos", "ustedes": "dan", "ellos": "dan" },
+    "preterite": { "yo": "di", "vos": "diste", "el": "dio", "nosotros": "dimos", "ustedes": "dieron", "ellos": "dieron" },
+    "imperfect": { "yo": "daba", "vos": "dabas", "el": "daba", "nosotros": "dábamos", "ustedes": "daban", "ellos": "daban" },
+    "future": { "yo": "daré", "vos": "darás", "el": "dará", "nosotros": "daremos", "ustedes": "darán", "ellos": "darán" },
+    "conditional": { "yo": "daría", "vos": "darías", "el": "daría", "nosotros": "daríamos", "ustedes": "darían", "ellos": "darían" },
+    "subjunctive": { "yo": "dé", "vos": "des", "el": "dé", "nosotros": "demos", "ustedes": "den", "ellos": "den" }
   },
   "traer": {
-    "present":   { "yo": "traigo",  "vos": "traés",     "el": "trae",     "nosotros": "traemos",   "ustedes": "traen",     "ellos": "traen"     },
-    "preterite": { "yo": "traje",   "vos": "trajiste",  "el": "trajo",    "nosotros": "trajimos",  "ustedes": "trajeron",  "ellos": "trajeron"  },
-    "imperfect": { "yo": "traía",   "vos": "traías",    "el": "traía",    "nosotros": "traíamos",  "ustedes": "traían",    "ellos": "traían"    },
-    "future":    { "yo": "traeré",  "vos": "traerás",   "el": "traerá",   "nosotros": "traeremos", "ustedes": "traerán",   "ellos": "traerán"   },
-    "conditional":{ "yo": "traería","vos": "traerías",  "el": "traería",  "nosotros": "traeríamos","ustedes": "traerían",  "ellos": "traerían"  },
-    "subjunctive":{ "yo": "traiga", "vos": "traigas",   "el": "traiga",   "nosotros": "traigamos", "ustedes": "traigan",   "ellos": "traigan"   }
+    "present": { "yo": "traigo", "vos": "traés", "el": "trae", "nosotros": "traemos", "ustedes": "traen", "ellos": "traen" },
+    "preterite": { "yo": "traje", "vos": "trajiste", "el": "trajo", "nosotros": "trajimos", "ustedes": "trajeron", "ellos": "trajeron" },
+    "imperfect": { "yo": "traía", "vos": "traías", "el": "traía", "nosotros": "traíamos", "ustedes": "traían", "ellos": "traían" },
+    "future": { "yo": "traeré", "vos": "traerás", "el": "traerá", "nosotros": "traeremos", "ustedes": "traerán", "ellos": "traerán" },
+    "conditional": { "yo": "traería", "vos": "traerías", "el": "traería", "nosotros": "traeríamos", "ustedes": "traerían", "ellos": "traerían" },
+    "subjunctive": { "yo": "traiga", "vos": "traigas", "el": "traiga", "nosotros": "traigamos", "ustedes": "traigan", "ellos": "traigan" }
   },
   "caer": {
-    "present":   { "yo": "caigo",   "vos": "caés",      "el": "cae",      "nosotros": "caemos",    "ustedes": "caen",      "ellos": "caen"      },
-    "preterite": { "yo": "caí",     "vos": "caíste",    "el": "cayó",     "nosotros": "caímos",    "ustedes": "cayeron",   "ellos": "cayeron"   },
-    "imperfect": { "yo": "caía",    "vos": "caías",     "el": "caía",     "nosotros": "caíamos",   "ustedes": "caían",     "ellos": "caían"     },
-    "future":    { "yo": "caeré",   "vos": "caerás",    "el": "caerá",    "nosotros": "caeremos",  "ustedes": "caerán",    "ellos": "caerán"    },
-    "conditional":{ "yo": "caería", "vos": "caerías",   "el": "caería",   "nosotros": "caeríamos", "ustedes": "caerían",   "ellos": "caerían"   },
-    "subjunctive":{ "yo": "caiga",  "vos": "caigas",    "el": "caiga",    "nosotros": "caigamos",  "ustedes": "caigan",    "ellos": "caigan"    }
+    "present": { "yo": "caigo", "vos": "caés", "el": "cae", "nosotros": "caemos", "ustedes": "caen", "ellos": "caen" },
+    "preterite": { "yo": "caí", "vos": "caíste", "el": "cayó", "nosotros": "caímos", "ustedes": "cayeron", "ellos": "cayeron" },
+    "imperfect": { "yo": "caía", "vos": "caías", "el": "caía", "nosotros": "caíamos", "ustedes": "caían", "ellos": "caían" },
+    "future": { "yo": "caeré", "vos": "caerás", "el": "caerá", "nosotros": "caeremos", "ustedes": "caerán", "ellos": "caerán" },
+    "conditional": { "yo": "caería", "vos": "caerías", "el": "caería", "nosotros": "caeríamos", "ustedes": "caerían", "ellos": "caerían" },
+    "subjunctive": { "yo": "caiga", "vos": "caigas", "el": "caiga", "nosotros": "caigamos", "ustedes": "caigan", "ellos": "caigan" }
   },
   "dormir": {
-    "present":   { "yo": "duermo",  "vos": "dormís",    "el": "duerme",   "nosotros": "dormimos",  "ustedes": "duermen",   "ellos": "duermen"   },
-    "preterite": { "yo": "dormí",   "vos": "dormiste",  "el": "durmió",   "nosotros": "dormimos",  "ustedes": "durmieron", "ellos": "durmieron" },
-    "imperfect": { "yo": "dormía",  "vos": "dormías",   "el": "dormía",   "nosotros": "dormíamos", "ustedes": "dormían",   "ellos": "dormían"   },
-    "future":    { "yo": "dormiré", "vos": "dormirás",  "el": "dormirá",  "nosotros": "dormiremos","ustedes": "dormirán",  "ellos": "dormirán"  },
-    "conditional":{ "yo": "dormiría","vos": "dormirías", "el": "dormiría","nosotros": "dormiríamos","ustedes": "dormirían","ellos": "dormirían" },
-    "subjunctive":{ "yo": "duerma", "vos": "duermas",   "el": "duerma",   "nosotros": "durmamos",  "ustedes": "duerman",   "ellos": "duerman"   }
+    "present": { "yo": "duermo", "vos": "dormís", "el": "duerme", "nosotros": "dormimos", "ustedes": "duermen", "ellos": "duermen" },
+    "preterite": { "yo": "dormí", "vos": "dormiste", "el": "durmió", "nosotros": "dormimos", "ustedes": "durmieron", "ellos": "durmieron" },
+    "imperfect": { "yo": "dormía", "vos": "dormías", "el": "dormía", "nosotros": "dormíamos", "ustedes": "dormían", "ellos": "dormían" },
+    "future": { "yo": "dormiré", "vos": "dormirás", "el": "dormirá", "nosotros": "dormiremos", "ustedes": "dormirán", "ellos": "dormirán" },
+    "conditional": { "yo": "dormiría", "vos": "dormirías", "el": "dormiría", "nosotros": "dormiríamos", "ustedes": "dormirían", "ellos": "dormirían" },
+    "subjunctive": { "yo": "duerma", "vos": "duermas", "el": "duerma", "nosotros": "durmamos", "ustedes": "duerman", "ellos": "duerman" }
   },
   "sentir": {
-    "present":   { "yo": "siento",  "vos": "sentís",    "el": "siente",   "nosotros": "sentimos",  "ustedes": "sienten",   "ellos": "sienten"   },
-    "preterite": { "yo": "sentí",   "vos": "sentiste",  "el": "sintió",   "nosotros": "sentimos",  "ustedes": "sintieron", "ellos": "sintieron" },
-    "imperfect": { "yo": "sentía",  "vos": "sentías",   "el": "sentía",   "nosotros": "sentíamos", "ustedes": "sentían",   "ellos": "sentían"   },
-    "future":    { "yo": "sentiré", "vos": "sentirás",  "el": "sentirá",  "nosotros": "sentiremos","ustedes": "sentirán",  "ellos": "sentirán"  },
-    "conditional":{ "yo": "sentiría","vos": "sentirías", "el": "sentiría","nosotros": "sentiríamos","ustedes": "sentirían","ellos": "sentirían" },
-    "subjunctive":{ "yo": "sienta", "vos": "sientas",   "el": "sienta",   "nosotros": "sintamos",  "ustedes": "sientan",   "ellos": "sientan"   }
+    "present": { "yo": "siento", "vos": "sentís", "el": "siente", "nosotros": "sentimos", "ustedes": "sienten", "ellos": "sienten" },
+    "preterite": { "yo": "sentí", "vos": "sentiste", "el": "sintió", "nosotros": "sentimos", "ustedes": "sintieron", "ellos": "sintieron" },
+    "imperfect": { "yo": "sentía", "vos": "sentías", "el": "sentía", "nosotros": "sentíamos", "ustedes": "sentían", "ellos": "sentían" },
+    "future": { "yo": "sentiré", "vos": "sentirás", "el": "sentirá", "nosotros": "sentiremos", "ustedes": "sentirán", "ellos": "sentirán" },
+    "conditional": { "yo": "sentiría", "vos": "sentirías", "el": "sentiría", "nosotros": "sentiríamos", "ustedes": "sentirían", "ellos": "sentirían" },
+    "subjunctive": { "yo": "sienta", "vos": "sientas", "el": "sienta", "nosotros": "sintamos", "ustedes": "sientan", "ellos": "sientan" }
   },
   "pedir": {
-    "present":   { "yo": "pido",    "vos": "pedís",     "el": "pide",     "nosotros": "pedimos",   "ustedes": "piden",     "ellos": "piden"     },
-    "preterite": { "yo": "pedí",    "vos": "pediste",   "el": "pidió",    "nosotros": "pedimos",   "ustedes": "pidieron",  "ellos": "pidieron"  },
-    "imperfect": { "yo": "pedía",   "vos": "pedías",    "el": "pedía",    "nosotros": "pedíamos",  "ustedes": "pedían",    "ellos": "pedían"    },
-    "future":    { "yo": "pediré",  "vos": "pedirás",   "el": "pedirá",   "nosotros": "pediremos", "ustedes": "pedirán",   "ellos": "pedirán"   },
-    "conditional":{ "yo": "pediría","vos": "pedirías",  "el": "pediría",  "nosotros": "pediríamos","ustedes": "pedirían",  "ellos": "pedirían"  },
-    "subjunctive":{ "yo": "pida",   "vos": "pidas",     "el": "pida",     "nosotros": "pidamos",   "ustedes": "pidan",     "ellos": "pidan"     }
+    "present": { "yo": "pido", "vos": "pedís", "el": "pide", "nosotros": "pedimos", "ustedes": "piden", "ellos": "piden" },
+    "preterite": { "yo": "pedí", "vos": "pediste", "el": "pidió", "nosotros": "pedimos", "ustedes": "pidieron", "ellos": "pidieron" },
+    "imperfect": { "yo": "pedía", "vos": "pedías", "el": "pedía", "nosotros": "pedíamos", "ustedes": "pedían", "ellos": "pedían" },
+    "future": { "yo": "pediré", "vos": "pedirás", "el": "pedirá", "nosotros": "pediremos", "ustedes": "pedirán", "ellos": "pedirán" },
+    "conditional": { "yo": "pediría", "vos": "pedirías", "el": "pediría", "nosotros": "pediríamos", "ustedes": "pedirían", "ellos": "pedirían" },
+    "subjunctive": { "yo": "pida", "vos": "pidas", "el": "pida", "nosotros": "pidamos", "ustedes": "pidan", "ellos": "pidan" }
   },
   "seguir": {
-    "present":   { "yo": "sigo",    "vos": "seguís",    "el": "sigue",    "nosotros": "seguimos",  "ustedes": "siguen",    "ellos": "siguen"    },
-    "preterite": { "yo": "seguí",   "vos": "seguiste",  "el": "siguió",   "nosotros": "seguimos",  "ustedes": "siguieron", "ellos": "siguieron" },
-    "imperfect": { "yo": "seguía",  "vos": "seguías",   "el": "seguía",   "nosotros": "seguíamos", "ustedes": "seguían",   "ellos": "seguían"   },
-    "future":    { "yo": "seguiré", "vos": "seguirás",  "el": "seguirá",  "nosotros": "seguiremos","ustedes": "seguirán",  "ellos": "seguirán"  },
-    "conditional":{ "yo": "seguiría","vos": "seguirías", "el": "seguiría","nosotros": "seguiríamos","ustedes": "seguirían","ellos": "seguirían" },
-    "subjunctive":{ "yo": "siga",   "vos": "sigas",     "el": "siga",     "nosotros": "sigamos",   "ustedes": "sigan",     "ellos": "sigan"     }
+    "present": { "yo": "sigo", "vos": "seguís", "el": "sigue", "nosotros": "seguimos", "ustedes": "siguen", "ellos": "siguen" },
+    "preterite": { "yo": "seguí", "vos": "seguiste", "el": "siguió", "nosotros": "seguimos", "ustedes": "siguieron", "ellos": "siguieron" },
+    "imperfect": { "yo": "seguía", "vos": "seguías", "el": "seguía", "nosotros": "seguíamos", "ustedes": "seguían", "ellos": "seguían" },
+    "future": { "yo": "seguiré", "vos": "seguirás", "el": "seguirá", "nosotros": "seguiremos", "ustedes": "seguirán", "ellos": "seguirán" },
+    "conditional": { "yo": "seguiría", "vos": "seguirías", "el": "seguiría", "nosotros": "seguiríamos", "ustedes": "seguirían", "ellos": "seguirían" },
+    "subjunctive": { "yo": "siga", "vos": "sigas", "el": "siga", "nosotros": "sigamos", "ustedes": "sigan", "ellos": "sigan" }
   },
   "jugar": {
-    "present":   { "yo": "juego",   "vos": "jugás",     "el": "juega",    "nosotros": "jugamos",   "ustedes": "juegan",    "ellos": "juegan"    },
-    "preterite": { "yo": "jugué",   "vos": "jugaste",   "el": "jugó",     "nosotros": "jugamos",   "ustedes": "jugaron",   "ellos": "jugaron"   },
-    "imperfect": { "yo": "jugaba",  "vos": "jugabas",   "el": "jugaba",   "nosotros": "jugábamos", "ustedes": "jugaban",   "ellos": "jugaban"   },
-    "future":    { "yo": "jugaré",  "vos": "jugarás",   "el": "jugará",   "nosotros": "jugaremos", "ustedes": "jugarán",   "ellos": "jugarán"   },
-    "conditional":{ "yo": "jugaría","vos": "jugarías",  "el": "jugaría",  "nosotros": "jugaríamos","ustedes": "jugarían",  "ellos": "jugarían"  },
-    "subjunctive":{ "yo": "juegue", "vos": "juegues",   "el": "juegue",   "nosotros": "juguemos",  "ustedes": "jueguen",   "ellos": "jueguen"   }
+    "present": { "yo": "juego", "vos": "jugás", "el": "juega", "nosotros": "jugamos", "ustedes": "juegan", "ellos": "juegan" },
+    "preterite": { "yo": "jugué", "vos": "jugaste", "el": "jugó", "nosotros": "jugamos", "ustedes": "jugaron", "ellos": "jugaron" },
+    "imperfect": { "yo": "jugaba", "vos": "jugabas", "el": "jugaba", "nosotros": "jugábamos", "ustedes": "jugaban", "ellos": "jugaban" },
+    "future": { "yo": "jugaré", "vos": "jugarás", "el": "jugará", "nosotros": "jugaremos", "ustedes": "jugarán", "ellos": "jugarán" },
+    "conditional": { "yo": "jugaría", "vos": "jugarías", "el": "jugaría", "nosotros": "jugaríamos", "ustedes": "jugarían", "ellos": "jugarían" },
+    "subjunctive": { "yo": "juegue", "vos": "juegues", "el": "juegue", "nosotros": "juguemos", "ustedes": "jueguen", "ellos": "jueguen" }
   },
   "conocer": {
-    "present":   { "yo": "conozco", "vos": "conocés",   "el": "conoce",   "nosotros": "conocemos", "ustedes": "conocen",   "ellos": "conocen"   },
-    "preterite": { "yo": "conocí",  "vos": "conociste", "el": "conoció",  "nosotros": "conocimos", "ustedes": "conocieron","ellos": "conocieron"},
-    "imperfect": { "yo": "conocía", "vos": "conocías",  "el": "conocía",  "nosotros": "conocíamos","ustedes": "conocían",  "ellos": "conocían"  },
-    "future":    { "yo": "conoceré","vos": "conocerás", "el": "conocerá", "nosotros": "conoceremos","ustedes": "conocerán","ellos": "conocerán" },
-    "conditional":{ "yo": "conocería","vos": "conocerías","el": "conocería","nosotros": "conoceríamos","ustedes": "conocerían","ellos": "conocerían"},
-    "subjunctive":{ "yo": "conozca","vos": "conozcas",  "el": "conozca",  "nosotros": "conozcamos","ustedes": "conozcan",  "ellos": "conozcan"  }
+    "present": { "yo": "conozco", "vos": "conocés", "el": "conoce", "nosotros": "conocemos", "ustedes": "conocen", "ellos": "conocen" },
+    "preterite": { "yo": "conocí", "vos": "conociste", "el": "conoció", "nosotros": "conocimos", "ustedes": "conocieron", "ellos": "conocieron" },
+    "imperfect": { "yo": "conocía", "vos": "conocías", "el": "conocía", "nosotros": "conocíamos", "ustedes": "conocían", "ellos": "conocían" },
+    "future": { "yo": "conoceré", "vos": "conocerás", "el": "conocerá", "nosotros": "conoceremos", "ustedes": "conocerán", "ellos": "conocerán" },
+    "conditional": { "yo": "conocería", "vos": "conocerías", "el": "conocería", "nosotros": "conoceríamos", "ustedes": "conocerían", "ellos": "conocerían" },
+    "subjunctive": { "yo": "conozca", "vos": "conozcas", "el": "conozca", "nosotros": "conozcamos", "ustedes": "conozcan", "ellos": "conozcan" }
   },
   "parecer": {
-    "present":   { "yo": "parezco", "vos": "parecés",   "el": "parece",   "nosotros": "parecemos", "ustedes": "parecen",   "ellos": "parecen"   },
-    "preterite": { "yo": "parecí",  "vos": "pareciste", "el": "pareció",  "nosotros": "parecimos", "ustedes": "parecieron","ellos": "parecieron"},
-    "imperfect": { "yo": "parecía", "vos": "parecías",  "el": "parecía",  "nosotros": "parecíamos","ustedes": "parecían",  "ellos": "parecían"  },
-    "future":    { "yo": "pareceré","vos": "parecerás", "el": "parecerá", "nosotros": "pareceremos","ustedes": "parecerán","ellos": "parecerán" },
-    "conditional":{ "yo": "parecería","vos": "parecerías","el": "parecería","nosotros": "pareceríamos","ustedes": "parecerían","ellos": "parecerían"},
-    "subjunctive":{ "yo": "parezca","vos": "parezcas",  "el": "parezca",  "nosotros": "parezcamos","ustedes": "parezcan",  "ellos": "parezcan"  }
+    "present": { "yo": "parezco", "vos": "parecés", "el": "parece", "nosotros": "parecemos", "ustedes": "parecen", "ellos": "parecen" },
+    "preterite": { "yo": "parecí", "vos": "pareciste", "el": "pareció", "nosotros": "parecimos", "ustedes": "parecieron", "ellos": "parecieron" },
+    "imperfect": { "yo": "parecía", "vos": "parecías", "el": "parecía", "nosotros": "parecíamos", "ustedes": "parecían", "ellos": "parecían" },
+    "future": { "yo": "pareceré", "vos": "parecerás", "el": "parecerá", "nosotros": "pareceremos", "ustedes": "parecerán", "ellos": "parecerán" },
+    "conditional": { "yo": "parecería", "vos": "parecerías", "el": "parecería", "nosotros": "pareceríamos", "ustedes": "parecerían", "ellos": "parecerían" },
+    "subjunctive": { "yo": "parezca", "vos": "parezcas", "el": "parezca", "nosotros": "parezcamos", "ustedes": "parezcan", "ellos": "parezcan" }
   },
   "encontrar": {
-    "present":   { "yo": "encuentro","vos": "encontrás", "el": "encuentra","nosotros": "encontramos","ustedes": "encuentran","ellos": "encuentran"},
-    "preterite": { "yo": "encontré","vos": "encontraste","el": "encontró","nosotros": "encontramos","ustedes": "encontraron","ellos": "encontraron"},
-    "imperfect": { "yo": "encontraba","vos": "encontrabas","el": "encontraba","nosotros": "encontrábamos","ustedes": "encontraban","ellos": "encontraban"},
-    "future":    { "yo": "encontraré","vos": "encontrarás","el": "encontrará","nosotros": "encontraremos","ustedes": "encontrarán","ellos": "encontrarán"},
-    "conditional":{ "yo": "encontraría","vos": "encontrarías","el": "encontraría","nosotros": "encontraríamos","ustedes": "encontrarían","ellos": "encontrarían"},
-    "subjunctive":{ "yo": "encuentre","vos": "encuentres","el": "encuentre","nosotros": "encontremos","ustedes": "encuentren","ellos": "encuentren"}
+    "present": { "yo": "encuentro", "vos": "encontrás", "el": "encuentra", "nosotros": "encontramos", "ustedes": "encuentran", "ellos": "encuentran" },
+    "preterite": { "yo": "encontré", "vos": "encontraste", "el": "encontró", "nosotros": "encontramos", "ustedes": "encontraron", "ellos": "encontraron" },
+    "imperfect": { "yo": "encontraba", "vos": "encontrabas", "el": "encontraba", "nosotros": "encontrábamos", "ustedes": "encontraban", "ellos": "encontraban" },
+    "future": { "yo": "encontraré", "vos": "encontrarás", "el": "encontrará", "nosotros": "encontraremos", "ustedes": "encontrarán", "ellos": "encontrarán" },
+    "conditional": { "yo": "encontraría", "vos": "encontrarías", "el": "encontraría", "nosotros": "encontraríamos", "ustedes": "encontrarían", "ellos": "encontrarían" },
+    "subjunctive": { "yo": "encuentre", "vos": "encuentres", "el": "encuentre", "nosotros": "encontremos", "ustedes": "encuentren", "ellos": "encuentren" }
   },
   "pensar": {
-    "present":   { "yo": "pienso",  "vos": "pensás",    "el": "piensa",   "nosotros": "pensamos",  "ustedes": "piensan",   "ellos": "piensan"   },
-    "preterite": { "yo": "pensé",   "vos": "pensaste",  "el": "pensó",    "nosotros": "pensamos",  "ustedes": "pensaron",  "ellos": "pensaron"  },
-    "imperfect": { "yo": "pensaba", "vos": "pensabas",  "el": "pensaba",  "nosotros": "pensábamos","ustedes": "pensaban",  "ellos": "pensaban"  },
-    "future":    { "yo": "pensaré", "vos": "pensarás",  "el": "pensará",  "nosotros": "pensaremos","ustedes": "pensarán",  "ellos": "pensarán"  },
-    "conditional":{ "yo": "pensaría","vos": "pensarías", "el": "pensaría","nosotros": "pensaríamos","ustedes": "pensarían","ellos": "pensarían" },
-    "subjunctive":{ "yo": "piense", "vos": "pienses",   "el": "piense",   "nosotros": "pensemos",  "ustedes": "piensen",   "ellos": "piensen"   }
+    "present": { "yo": "pienso", "vos": "pensás", "el": "piensa", "nosotros": "pensamos", "ustedes": "piensan", "ellos": "piensan" },
+    "preterite": { "yo": "pensé", "vos": "pensaste", "el": "pensó", "nosotros": "pensamos", "ustedes": "pensaron", "ellos": "pensaron" },
+    "imperfect": { "yo": "pensaba", "vos": "pensabas", "el": "pensaba", "nosotros": "pensábamos", "ustedes": "pensaban", "ellos": "pensaban" },
+    "future": { "yo": "pensaré", "vos": "pensarás", "el": "pensará", "nosotros": "pensaremos", "ustedes": "pensarán", "ellos": "pensarán" },
+    "conditional": { "yo": "pensaría", "vos": "pensarías", "el": "pensaría", "nosotros": "pensaríamos", "ustedes": "pensarían", "ellos": "pensarían" },
+    "subjunctive": { "yo": "piense", "vos": "pienses", "el": "piense", "nosotros": "pensemos", "ustedes": "piensen", "ellos": "piensen" }
   },
   "empezar": {
-    "present":   { "yo": "empiezo", "vos": "empezás",   "el": "empieza",  "nosotros": "empezamos", "ustedes": "empiezan",  "ellos": "empiezan"  },
-    "preterite": { "yo": "empecé",  "vos": "empezaste", "el": "empezó",   "nosotros": "empezamos", "ustedes": "empezaron", "ellos": "empezaron" },
-    "imperfect": { "yo": "empezaba","vos": "empezabas", "el": "empezaba", "nosotros": "empezábamos","ustedes": "empezaban","ellos": "empezaban" },
-    "future":    { "yo": "empezaré","vos": "empezarás", "el": "empezará", "nosotros": "empezaremos","ustedes": "empezarán","ellos": "empezarán" },
-    "conditional":{ "yo": "empezaría","vos": "empezarías","el": "empezaría","nosotros": "empezaríamos","ustedes": "empezarían","ellos": "empezarían"},
-    "subjunctive":{ "yo": "empiece","vos": "empieces",  "el": "empiece",  "nosotros": "empecemos", "ustedes": "empiecen",  "ellos": "empiecen"  }
+    "present": { "yo": "empiezo", "vos": "empezás", "el": "empieza", "nosotros": "empezamos", "ustedes": "empiezan", "ellos": "empiezan" },
+    "preterite": { "yo": "empecé", "vos": "empezaste", "el": "empezó", "nosotros": "empezamos", "ustedes": "empezaron", "ellos": "empezaron" },
+    "imperfect": { "yo": "empezaba", "vos": "empezabas", "el": "empezaba", "nosotros": "empezábamos", "ustedes": "empezaban", "ellos": "empezaban" },
+    "future": { "yo": "empezaré", "vos": "empezarás", "el": "empezará", "nosotros": "empezaremos", "ustedes": "empezarán", "ellos": "empezarán" },
+    "conditional": { "yo": "empezaría", "vos": "empezarías", "el": "empezaría", "nosotros": "empezaríamos", "ustedes": "empezarían", "ellos": "empezarían" },
+    "subjunctive": { "yo": "empiece", "vos": "empieces", "el": "empiece", "nosotros": "empecemos", "ustedes": "empiecen", "ellos": "empiecen" }
   },
   "entender": {
-    "present":   { "yo": "entiendo","vos": "entendés",  "el": "entiende", "nosotros": "entendemos","ustedes": "entienden", "ellos": "entienden" },
-    "preterite": { "yo": "entendí", "vos": "entendiste","el": "entendió", "nosotros": "entendimos","ustedes": "entendieron","ellos": "entendieron"},
-    "imperfect": { "yo": "entendía","vos": "entendías", "el": "entendía", "nosotros": "entendíamos","ustedes": "entendían","ellos": "entendían" },
-    "future":    { "yo": "entenderé","vos": "entenderás","el": "entenderá","nosotros": "entenderemos","ustedes": "entenderán","ellos": "entenderán"},
-    "conditional":{ "yo": "entendería","vos": "entenderías","el": "entendería","nosotros": "entenderíamos","ustedes": "entenderían","ellos": "entenderían"},
-    "subjunctive":{ "yo": "entienda","vos": "entiendas","el": "entienda", "nosotros": "entendamos","ustedes": "entiendan", "ellos": "entiendan" }
+    "present": { "yo": "entiendo", "vos": "entendés", "el": "entiende", "nosotros": "entendemos", "ustedes": "entienden", "ellos": "entienden" },
+    "preterite": { "yo": "entendí", "vos": "entendiste", "el": "entendió", "nosotros": "entendimos", "ustedes": "entendieron", "ellos": "entendieron" },
+    "imperfect": { "yo": "entendía", "vos": "entendías", "el": "entendía", "nosotros": "entendíamos", "ustedes": "entendían", "ellos": "entendían" },
+    "future": { "yo": "entenderé", "vos": "entenderás", "el": "entenderá", "nosotros": "entenderemos", "ustedes": "entenderán", "ellos": "entenderán" },
+    "conditional": { "yo": "entendería", "vos": "entenderías", "el": "entendería", "nosotros": "entenderíamos", "ustedes": "entenderían", "ellos": "entenderían" },
+    "subjunctive": { "yo": "entienda", "vos": "entiendas", "el": "entienda", "nosotros": "entendamos", "ustedes": "entiendan", "ellos": "entiendan" }
   },
   "leer": {
-    "present":   { "yo": "leo",     "vos": "leés",      "el": "lee",      "nosotros": "leemos",    "ustedes": "leen",      "ellos": "leen"      },
-    "preterite": { "yo": "leí",     "vos": "leíste",    "el": "leyó",     "nosotros": "leímos",    "ustedes": "leyeron",   "ellos": "leyeron"   },
-    "imperfect": { "yo": "leía",    "vos": "leías",     "el": "leía",     "nosotros": "leíamos",   "ustedes": "leían",     "ellos": "leían"     },
-    "future":    { "yo": "leeré",   "vos": "leerás",    "el": "leerá",    "nosotros": "leeremos",  "ustedes": "leerán",    "ellos": "leerán"    },
-    "conditional":{ "yo": "leería", "vos": "leerías",   "el": "leería",   "nosotros": "leeríamos", "ustedes": "leerían",   "ellos": "leerían"   },
-    "subjunctive":{ "yo": "lea",    "vos": "leas",      "el": "lea",      "nosotros": "leamos",    "ustedes": "lean",      "ellos": "lean"      }
+    "present": { "yo": "leo", "vos": "leés", "el": "lee", "nosotros": "leemos", "ustedes": "leen", "ellos": "leen" },
+    "preterite": { "yo": "leí", "vos": "leíste", "el": "leyó", "nosotros": "leímos", "ustedes": "leyeron", "ellos": "leyeron" },
+    "imperfect": { "yo": "leía", "vos": "leías", "el": "leía", "nosotros": "leíamos", "ustedes": "leían", "ellos": "leían" },
+    "future": { "yo": "leeré", "vos": "leerás", "el": "leerá", "nosotros": "leeremos", "ustedes": "leerán", "ellos": "leerán" },
+    "conditional": { "yo": "leería", "vos": "leerías", "el": "leería", "nosotros": "leeríamos", "ustedes": "leerían", "ellos": "leerían" },
+    "subjunctive": { "yo": "lea", "vos": "leas", "el": "lea", "nosotros": "leamos", "ustedes": "lean", "ellos": "lean" }
+  },
+  "llegar": {
+    "preterite": { "yo": "llegué" },
+    "subjunctive": { "yo": "llegue", "vos": "llegues", "el": "llegue", "nosotros": "lleguemos", "ustedes": "lleguen", "ellos": "lleguen" }
+  },
+  "pagar": {
+    "preterite": { "yo": "pagué" },
+    "subjunctive": { "yo": "pague", "vos": "pagues", "el": "pague", "nosotros": "paguemos", "ustedes": "paguen", "ellos": "paguen" }
+  },
+  "tocar": {
+    "preterite": { "yo": "toqué" },
+    "subjunctive": { "yo": "toque", "vos": "toques", "el": "toque", "nosotros": "toquemos", "ustedes": "toquen", "ellos": "toquen" }
+  },
+  "buscar": {
+    "preterite": { "yo": "busqué" },
+    "subjunctive": { "yo": "busque", "vos": "busques", "el": "busque", "nosotros": "busquemos", "ustedes": "busquen", "ellos": "busquen" }
+  },
+  "sacar": {
+    "preterite": { "yo": "saqué" },
+    "subjunctive": { "yo": "saque", "vos": "saques", "el": "saque", "nosotros": "saquemos", "ustedes": "saquen", "ellos": "saquen" }
+  },
+  "explicar": {
+    "preterite": { "yo": "expliqué" },
+    "subjunctive": { "yo": "explique", "vos": "expliques", "el": "explique", "nosotros": "expliquemos", "ustedes": "expliquen", "ellos": "expliquen" }
+  },
+  "creer": {
+    "preterite": { "el": "creyó", "ustedes": "creyeron", "ellos": "creyeron" }
   }
 }

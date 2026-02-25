@@ -9,6 +9,28 @@ function pickRandom(arr) {
 	return arr[Math.floor(Math.random() * arr.length)];
 }
 
+function usePractice(getNextQuestion) {
+	const [q, setQ] = useState(getNextQuestion);
+	const [status, setStatus] = useState({ kind: "idle" });
+	const [score, setScore] = useState({ correct: 0, total: 0, streak: 0 });
+
+	function answer(isCorrect, meta = {}) {
+		setScore((s) => ({
+			correct: s.correct + (isCorrect ? 1 : 0),
+			total: s.total + 1,
+			streak: isCorrect ? s.streak + 1 : 0,
+		}));
+		setStatus(isCorrect ? { kind: "ok", ...meta } : { kind: "bad", ...meta });
+	}
+
+	function next() {
+		setStatus({ kind: "idle" });
+		setQ(getNextQuestion());
+	}
+
+	return { q, status, score, answer, next };
+}
+
 const MODES = [
 	{ key: "conjugation", label: "Conjugaciones" },
 	{ key: "porpara", label: "Por · Para" },
@@ -53,11 +75,25 @@ function ScoreBar({ score }) {
 	);
 }
 
-function newConjugationQuestion({ verbs, enabledPronouns, enabledTenses }) {
-	const verb = pickRandom(verbs);
-	const pronounKey = pickRandom(enabledPronouns);
+function newConjugationQuestion({ enabledPronouns, enabledTenses }) {
 	const tense = pickRandom(enabledTenses);
-	return { verb, pronounKey, tense };
+
+	const allowedPronounsForTense =
+		tense === "imperative"
+			? enabledPronouns.filter(
+				(p) => p === "vos" || p === "el" || p === "nosotros" || p === "ustedes"
+			)
+			: enabledPronouns;
+
+	const pronounKey = pickRandom(
+		allowedPronounsForTense.length ? allowedPronounsForTense : ["vos"]
+	);
+
+	return {
+		verb: pickRandom(verbs),
+		pronounKey,
+		tense,
+	};
 }
 
 function ConjugationPractice() {
@@ -78,18 +114,19 @@ function ConjugationPractice() {
 	const enabledPronounsRef = useRef(enabledPronouns);
 	enabledPronounsRef.current = enabledPronouns;
 	const enabledTensesRef = useRef(enabledTenses);
-	const inputRef = useRef(null);
 	enabledTensesRef.current = enabledTenses;
 
-	const [q, setQ] = useState(() =>
-		newConjugationQuestion({ verbs, enabledPronouns, enabledTenses })
+	const { q, status, score, answer, next } = usePractice(() =>
+		newConjugationQuestion({
+			enabledPronouns: enabledPronounsRef.current,
+			enabledTenses: enabledTensesRef.current,
+		})
 	);
 
 	const expected = useMemo(() => conjugate(q.verb.lemma, q.pronounKey, q.tense), [q]);
 
 	const [value, setValue] = useState("");
-	const [status, setStatus] = useState({ kind: "idle" });
-	const [score, setScore] = useState({ correct: 0, total: 0, streak: 0 });
+	const inputRef = useRef(null);
 
 	const pronounLabel = useMemo(
 		() => PRONOUNS.find((p) => p.key === q.pronounKey)?.label ?? q.pronounKey,
@@ -107,6 +144,7 @@ function ConjugationPractice() {
 			return next;
 		});
 	}
+
 	function toggleTense(key) {
 		setEnabledTenseKeys((prev) => {
 			const next = new Set(prev);
@@ -115,32 +153,22 @@ function ConjugationPractice() {
 		});
 	}
 
-	function nextQuestion() {
+	function handleNext() {
 		setValue("");
-		setStatus({ kind: "idle" });
-		setQ(newConjugationQuestion({
-			verbs,
-			enabledPronouns: enabledPronounsRef.current,
-			enabledTenses: enabledTensesRef.current,
-		}));
+		next();
 		requestAnimationFrame(() => inputRef.current?.focus());
 	}
 
 	function check() {
 		const ok = normalizeAnswer(value) === normalizeAnswer(expected);
-		setScore((s) => ({
-			correct: s.correct + (ok ? 1 : 0),
-			total: s.total + 1,
-			streak: ok ? s.streak + 1 : 0,
-		}));
-		setStatus(ok ? { kind: "ok" } : { kind: "bad" });
+		answer(ok);
 		requestAnimationFrame(() => inputRef.current?.focus());
 	}
 
 	function onSubmit(e) {
 		e.preventDefault();
 		if (status.kind === "idle") check();
-		else nextQuestion();
+		else handleNext();
 	}
 
 	return (
@@ -217,24 +245,11 @@ function ConjugationPractice() {
 }
 
 function PorParaPractice() {
-	const [q, setQ] = useState(() => pickRandom(porparaItems));
-	const [status, setStatus] = useState({ kind: "idle" });
-	const [score, setScore] = useState({ correct: 0, total: 0, streak: 0 });
-
-	function next() {
-		setStatus({ kind: "idle" });
-		setQ(pickRandom(porparaItems));
-	}
+	const { q, status, score, answer, next } = usePractice(() => pickRandom(porparaItems));
 
 	function choose(choice) {
 		if (status.kind !== "idle") return;
-		const ok = choice === q.answer;
-		setScore((s) => ({
-			correct: s.correct + (ok ? 1 : 0),
-			total: s.total + 1,
-			streak: ok ? s.streak + 1 : 0,
-		}));
-		setStatus(ok ? { kind: "ok", picked: choice } : { kind: "bad", picked: choice });
+		answer(choice === q.answer, { picked: choice });
 	}
 
 	return (
@@ -299,24 +314,11 @@ const TENSE_CHOICES = [
 ];
 
 function PastTensePractice() {
-	const [q, setQ] = useState(() => pickRandom(pasttenseItems));
-	const [status, setStatus] = useState({ kind: "idle" });
-	const [score, setScore] = useState({ correct: 0, total: 0, streak: 0 });
-
-	function next() {
-		setStatus({ kind: "idle" });
-		setQ(pickRandom(pasttenseItems));
-	}
+	const { q, status, score, answer, next } = usePractice(() => pickRandom(pasttenseItems));
 
 	function choose(choice) {
 		if (status.kind !== "idle") return;
-		const ok = choice === q.answer;
-		setScore((s) => ({
-			correct: s.correct + (ok ? 1 : 0),
-			total: s.total + 1,
-			streak: ok ? s.streak + 1 : 0,
-		}));
-		setStatus(ok ? { kind: "ok", picked: choice } : { kind: "bad", picked: choice });
+		answer(choice === q.answer, { picked: choice });
 	}
 
 	return (
