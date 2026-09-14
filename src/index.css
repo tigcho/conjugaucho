@@ -3,9 +3,9 @@
     line-height: 1.5;
     font-weight: 400;
 
-    color-scheme: dark;
-    color: rgba(255, 255, 255, 0.92);
-    background-color: #0b0d10;
+    color-scheme: light;
+    color: #282620;
+    background-color: #FAF8F2;
 
     text-rendering: optimizeLegibility;
     -webkit-font-smoothing: antialiased;

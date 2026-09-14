@@ -10,7 +10,19 @@ lerna-debug.log*
 node_modules
 dist
 dist-ssr
+playwright-report
+test-results
+.playwright-cli
+.playwright-mcp
 *.local
+
+# Local design-tooling context, reports, and screenshots
+/.impeccable/
+/PRODUCT.md
+/DESIGN.md
+
+# Windows download metadata
+*:Zone.Identifier
 
 # Editor directories and files
 .vscode/*

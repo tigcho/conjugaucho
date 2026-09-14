@@ -1,0 +1,863 @@
+<html><head><meta http-equiv="Content-Type" content="text/html; charset=utf-8"/><title>matis poems</title><style>
+/* cspell:disable-file */
+/* webkit printing magic: print all background colors */
+html {
+	-webkit-print-color-adjust: exact;
+}
+* {
+	box-sizing: border-box;
+	-webkit-print-color-adjust: exact;
+}
+
+html,
+body {
+	margin: 0;
+	padding: 0;
+}
+@media only screen {
+	body {
+		margin: 2em auto;
+		max-width: 900px;
+		color: rgb(55, 53, 47);
+	}
+}
+
+body {
+	line-height: 1.5;
+	white-space: pre-wrap;
+}
+
+a,
+a.visited {
+	color: inherit;
+	text-decoration: underline;
+}
+
+.pdf-relative-link-path {
+	font-size: 80%;
+	color: #444;
+}
+
+h1,
+h2,
+h3 {
+	letter-spacing: -0.01em;
+	line-height: 1.2;
+	font-weight: 600;
+	margin-bottom: 0;
+}
+
+/* Override strong tags inside headings to maintain consistent weight */
+h1 strong,
+h2 strong,
+h3 strong {
+	font-weight: 600;
+}
+
+.page-title {
+	font-size: 2.5rem;
+	font-weight: 700;
+	margin-top: 0;
+	margin-bottom: 0.75em;
+}
+
+h1 {
+	font-size: 1.875rem;
+	margin-top: 1.875rem;
+}
+
+h2 {
+	font-size: 1.5rem;
+	margin-top: 1.5rem;
+}
+
+h3 {
+	font-size: 1.25rem;
+	margin-top: 1.25rem;
+}
+
+.source {
+	border: 1px solid #ddd;
+	border-radius: 3px;
+	padding: 1.5em;
+	word-break: break-all;
+}
+
+.callout {
+	border-radius: 10px;
+	padding: 1rem;
+}
+
+/* For default-background callouts, render the border outline. */
+.callout.block-color-default_background {
+	border: 1px solid rgba(55, 53, 47, 0.09);
+}
+
+figure {
+	margin: 1.25em 0;
+	page-break-inside: avoid;
+}
+
+/*
+ * Toggles and callouts hold arbitrary content, so they can easily be taller
+ * than a page. They must stay breakable: avoiding breaks inside them makes
+ * Chromium push the whole block onto the next page, which leaves the previous
+ * page mostly empty before every long toggle.
+ */
+details,
+aside {
+	margin: 1.25em 0;
+}
+
+/* Keep a toggle's title on the same page as the start of its content. */
+summary {
+	page-break-after: avoid;
+	break-after: avoid;
+}
+
+/*
+ * Toggle headings render as <h1/h2/h3 style="display:inline-block"> inside
+ * <summary>. Without this reset, the heading's margin-top pushes it below the
+ * ::marker (▼), so the triangle and the title appear on separate lines.
+ */
+summary h1,
+summary h2,
+summary h3,
+summary h4 {
+	margin-top: 0;
+}
+
+figcaption {
+	opacity: 0.5;
+	font-size: 85%;
+	margin-top: 0.5em;
+}
+
+mark {
+	background-color: transparent;
+}
+
+.indented {
+	padding-left: 1.5em;
+}
+
+hr {
+	background: transparent;
+	display: block;
+	width: 100%;
+	height: 1px;
+	visibility: visible;
+	border: none;
+	border-bottom: 1px solid rgba(55, 53, 47, 0.09);
+}
+
+img {
+	max-width: 100%;
+}
+
+@media only print {
+	img {
+		max-height: 100vh;
+		object-fit: contain;
+	}
+
+	table.collection-content {
+		width: 100%;
+		table-layout: fixed;
+	}
+
+	table.collection-content th,
+	table.collection-content td {
+		overflow-wrap: anywhere;
+	}
+
+	table.collection-content td > .user,
+	table.collection-content td > time {
+		white-space: pre-wrap;
+	}
+}
+
+@page {
+	margin: 1in;
+}
+
+.collection-content-wrapper {
+	overflow-x: auto;
+}
+
+@media only print {
+	.collection-content-wrapper {
+		overflow-x: visible;
+	}
+}
+
+.collection-content {
+	font-size: 0.875rem;
+}
+
+.collection-content td {
+	white-space: pre-wrap;
+	word-break: break-word;
+}
+
+.column-list {
+	display: flex;
+	gap: 46px;
+}
+
+.column {
+	min-width: 0;
+	overflow: hidden;
+}
+
+.column > *:first-child {
+	margin-top: 0;
+}
+
+.table_of_contents-item {
+	display: block;
+	font-size: 0.875rem;
+	line-height: 1.3;
+	padding-inline: 0.125rem;
+	padding-block: 0.375rem;
+}
+
+.table_of_contents-indent-1 {
+	margin-left: 1.5rem;
+}
+
+.table_of_contents-indent-2 {
+	margin-left: 3rem;
+}
+
+.table_of_contents-indent-3 {
+	margin-left: 4.5rem;
+}
+
+.table_of_contents-link {
+	text-decoration: none;
+	opacity: 0.7;
+	border-bottom: 1px solid rgba(55, 53, 47, 0.18);
+}
+
+table,
+th,
+td {
+	border: 1px solid rgba(55, 53, 47, 0.09);
+}
+
+table {
+	border-collapse: collapse;
+	border-left: none;
+	border-right: none;
+}
+
+th,
+td {
+	font-weight: normal;
+	padding: 0.25em 0.5em;
+	line-height: 1.5;
+	min-height: 1.5em;
+	text-align: left;
+}
+
+th {
+	color: rgba(55, 53, 47, 0.6);
+}
+
+ol,
+ul {
+	margin: 0;
+	margin-block-start: 0.6em;
+	margin-block-end: 0.6em;
+}
+
+li > ol:first-child,
+li > ul:first-child {
+	margin-block-start: 0.6em;
+}
+
+ul > li {
+	list-style: disc;
+}
+
+ul.to-do-list {
+	padding-inline-start: 0;
+}
+
+ul.to-do-list > li {
+	list-style: none;
+}
+
+.to-do-children-checked {
+	text-decoration: line-through;
+	opacity: 0.375;
+}
+
+ul.toggle > li {
+	list-style: none;
+}
+
+ul {
+	padding-inline-start: 1.7em;
+}
+
+ul > li {
+	padding-left: 0.1em;
+}
+
+ol {
+	padding-inline-start: 1.6em;
+}
+
+ol.numbered-list.numbered-list-digits-2 {
+	padding-inline-start: 2em;
+}
+
+ol.numbered-list.numbered-list-digits-3plus {
+	padding-inline-start: 2.4em;
+}
+
+ol > li {
+	padding-left: 0.2em;
+}
+
+.mono ol {
+	padding-inline-start: 2em;
+}
+
+.mono ol > li {
+	text-indent: -0.4em;
+}
+
+.toggle {
+	padding-inline-start: 0em;
+	list-style-type: none;
+}
+
+/* Indent toggle children */
+.toggle > li > details {
+	padding-left: 1.7em;
+}
+
+.toggle > li > details > summary {
+	margin-left: -1.1em;
+}
+
+.selected-value {
+	display: inline-block;
+	padding: 0 0.5em;
+	background: rgba(206, 205, 202, 0.5);
+	border-radius: 3px;
+	margin-right: 0.5em;
+	margin-top: 0.3em;
+	margin-bottom: 0.3em;
+	white-space: nowrap;
+}
+
+.collection-title {
+	display: inline-block;
+	margin-right: 1em;
+}
+
+.page-description {
+	margin-bottom: 2em;
+}
+
+.simple-table {
+	margin-top: 1em;
+	font-size: 0.875rem;
+	empty-cells: show;
+}
+.simple-table td {
+	height: 29px;
+	min-width: 120px;
+}
+
+.simple-table th {
+	height: 29px;
+	min-width: 120px;
+}
+
+.simple-table-header-color {
+	background: rgb(247, 246, 243);
+	color: black;
+}
+.simple-table-header {
+	font-weight: 500;
+}
+
+time {
+	opacity: 0.5;
+}
+
+.icon {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	max-width: 1.2em;
+	max-height: 1.2em;
+	text-decoration: none;
+	vertical-align: text-bottom;
+	margin-right: 0.5em;
+}
+
+/*
+ * Render emoji icons using a ::before pseudo-element to keep the glyph
+ * out of the DOM textContent traversal. This avoids double-rendering icons
+ * in callouts and page titles.
+ * NOTE(slim/html-export-pseudo-icons): I can't tagref this because it will
+ * flag as a duplicate tag after codegen.
+ */
+.icon[data-emoji]::before {
+	content: attr(data-emoji);
+}
+
+img.icon {
+	border-radius: 3px;
+}
+
+.callout img.notion-static-icon {
+	width: 1em;
+	height: 1em;
+}
+
+.callout p {
+	margin: 0;
+}
+
+.callout h1,
+.callout h2,
+.callout h3 {
+	margin: 0 0 0.6rem;
+}
+
+.user-icon {
+	width: 1.5em;
+	height: 1.5em;
+	border-radius: 100%;
+	margin-right: 0.5rem;
+}
+
+.user-icon-inner {
+	font-size: 0.8em;
+}
+
+.text-icon {
+	border: 1px solid #000;
+	text-align: center;
+}
+
+.page-cover-image {
+	display: block;
+	object-fit: cover;
+	width: 100%;
+	max-height: 30vh;
+}
+
+.page-header-icon {
+	font-size: 3rem;
+	margin-bottom: 1rem;
+}
+
+.page-header-icon-with-cover {
+	margin-top: -0.72em;
+	margin-left: 0.07em;
+}
+
+.page-header-icon img {
+	border-radius: 3px;
+}
+
+.link-to-page {
+	margin: 1em 0;
+	padding: 0;
+	border: none;
+	font-weight: 500;
+}
+
+p > .user {
+	opacity: 0.5;
+}
+
+td > .user,
+td > time {
+	white-space: nowrap;
+}
+
+input[type="checkbox"] {
+	margin-right: 0.4em;
+	vertical-align: middle;
+}
+
+p {
+	margin-top: 0.5em;
+	margin-bottom: 0.5em;
+}
+
+.image {
+	border: none;
+	margin: 1.5em 0;
+	padding: 0;
+	border-radius: 0;
+	text-align: center;
+}
+
+.code,
+code {
+	background: rgba(135, 131, 120, 0.15);
+	border-radius: 3px;
+	padding: 0.2em 0.4em;
+	border-radius: 3px;
+	font-size: 85%;
+	tab-size: 2;
+}
+
+code {
+	color: #eb5757;
+}
+
+.code {
+	padding: 1.5em 1em;
+}
+
+.code-wrap {
+	white-space: pre-wrap;
+	word-break: break-all;
+}
+
+.code > code {
+	background: none;
+	padding: 0;
+	font-size: 100%;
+	color: inherit;
+}
+
+blockquote {
+	font-size: 1em;
+	margin: 1em 0;
+	padding-left: 1em;
+	border-left: 3px solid rgb(55, 53, 47);
+}
+
+blockquote.quote-large {
+	font-size: 1.25em;
+}
+
+.bookmark {
+	text-decoration: none;
+	max-height: 8em;
+	padding: 0;
+	display: flex;
+	width: 100%;
+	align-items: stretch;
+}
+
+.bookmark-title {
+	font-size: 0.85em;
+	overflow: hidden;
+	text-overflow: ellipsis;
+	height: 1.75em;
+	white-space: nowrap;
+}
+
+.bookmark-text {
+	display: flex;
+	flex-direction: column;
+}
+
+.bookmark-info {
+	flex: 4 1 180px;
+	padding: 12px 14px 14px;
+	display: flex;
+	flex-direction: column;
+	justify-content: space-between;
+}
+
+.bookmark-image {
+	width: 33%;
+	flex: 1 1 180px;
+	display: block;
+	position: relative;
+	object-fit: cover;
+	border-radius: 1px;
+}
+
+.bookmark-description {
+	color: rgba(55, 53, 47, 0.6);
+	font-size: 0.75em;
+	overflow: hidden;
+	max-height: 4.5em;
+	word-break: break-word;
+}
+
+.bookmark-href {
+	font-size: 0.75em;
+	margin-top: 0.25em;
+}
+
+.tab {
+	margin: 1.25em 0;
+	padding-inline: 1rem;
+	border: 1px solid rgba(55, 53, 47, 0.09);
+}
+
+.sans { font-family: ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI Variable Display", "Segoe UI", Helvetica, "Apple Color Emoji", "Noto Sans Arabic", "Noto Sans Hebrew", Arial, sans-serif, "Segoe UI Emoji", "Segoe UI Symbol"; }
+.code { font-family: "SFMono-Regular", Menlo, Consolas, "PT Mono", "Liberation Mono", Courier, monospace; }
+.serif { font-family: Lyon-Text, Georgia, ui-serif, serif; }
+.mono { font-family: iawriter-mono, Nitti, Menlo, Courier, monospace; }
+.pdf .sans { font-family: Inter, ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI Variable Display", "Segoe UI", Helvetica, "Apple Color Emoji", "Noto Sans Arabic", "Noto Sans Hebrew", Arial, sans-serif, "Segoe UI Emoji", "Segoe UI Symbol", 'Twemoji', 'Noto Color Emoji', 'Noto Sans CJK JP'; }
+.pdf:lang(zh-CN) .sans { font-family: Inter, ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI Variable Display", "Segoe UI", Helvetica, "Apple Color Emoji", "Noto Sans Arabic", "Noto Sans Hebrew", Arial, sans-serif, "Segoe UI Emoji", "Segoe UI Symbol", 'Twemoji', 'Noto Color Emoji', 'Noto Sans CJK SC'; }
+.pdf:lang(zh-TW) .sans { font-family: Inter, ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI Variable Display", "Segoe UI", Helvetica, "Apple Color Emoji", "Noto Sans Arabic", "Noto Sans Hebrew", Arial, sans-serif, "Segoe UI Emoji", "Segoe UI Symbol", 'Twemoji', 'Noto Color Emoji', 'Noto Sans CJK TC'; }
+.pdf:lang(ko-KR) .sans { font-family: Inter, ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI Variable Display", "Segoe UI", Helvetica, "Apple Color Emoji", "Noto Sans Arabic", "Noto Sans Hebrew", Arial, sans-serif, "Segoe UI Emoji", "Segoe UI Symbol", 'Twemoji', 'Noto Color Emoji', 'Noto Sans CJK KR'; }
+.pdf .code { font-family: Source Code Pro, "SFMono-Regular", Menlo, Consolas, "PT Mono", "Liberation Mono", Courier, monospace, 'Twemoji', 'Noto Color Emoji', 'Noto Sans Mono CJK JP'; }
+.pdf:lang(zh-CN) .code { font-family: Source Code Pro, "SFMono-Regular", Menlo, Consolas, "PT Mono", "Liberation Mono", Courier, monospace, 'Twemoji', 'Noto Color Emoji', 'Noto Sans Mono CJK SC'; }
+.pdf:lang(zh-TW) .code { font-family: Source Code Pro, "SFMono-Regular", Menlo, Consolas, "PT Mono", "Liberation Mono", Courier, monospace, 'Twemoji', 'Noto Color Emoji', 'Noto Sans Mono CJK TC'; }
+.pdf:lang(ko-KR) .code { font-family: Source Code Pro, "SFMono-Regular", Menlo, Consolas, "PT Mono", "Liberation Mono", Courier, monospace, 'Twemoji', 'Noto Color Emoji', 'Noto Sans Mono CJK KR'; }
+.pdf .serif { font-family: PT Serif, Lyon-Text, Georgia, ui-serif, serif, 'Twemoji', 'Noto Color Emoji', 'Noto Serif CJK JP'; }
+.pdf:lang(zh-CN) .serif { font-family: PT Serif, Lyon-Text, Georgia, ui-serif, serif, 'Twemoji', 'Noto Color Emoji', 'Noto Serif CJK SC'; }
+.pdf:lang(zh-TW) .serif { font-family: PT Serif, Lyon-Text, Georgia, ui-serif, serif, 'Twemoji', 'Noto Color Emoji', 'Noto Serif CJK TC'; }
+.pdf:lang(ko-KR) .serif { font-family: PT Serif, Lyon-Text, Georgia, ui-serif, serif, 'Twemoji', 'Noto Color Emoji', 'Noto Serif CJK KR'; }
+.pdf .mono { font-family: PT Mono, iawriter-mono, Nitti, Menlo, Courier, monospace, 'Twemoji', 'Noto Color Emoji', 'Noto Sans Mono CJK JP'; }
+.pdf:lang(zh-CN) .mono { font-family: PT Mono, iawriter-mono, Nitti, Menlo, Courier, monospace, 'Twemoji', 'Noto Color Emoji', 'Noto Sans Mono CJK SC'; }
+.pdf:lang(zh-TW) .mono { font-family: PT Mono, iawriter-mono, Nitti, Menlo, Courier, monospace, 'Twemoji', 'Noto Color Emoji', 'Noto Sans Mono CJK TC'; }
+.pdf:lang(ko-KR) .mono { font-family: PT Mono, iawriter-mono, Nitti, Menlo, Courier, monospace, 'Twemoji', 'Noto Color Emoji', 'Noto Sans Mono CJK KR'; }
+.highlight-default {
+	color: rgba(44, 44, 43, 1);
+}
+.highlight-gray {
+	color: rgba(125, 122, 117, 1);
+	fill: rgba(125, 122, 117, 1);
+}
+.highlight-brown {
+	color: rgba(159, 118, 90, 1);
+	fill: rgba(159, 118, 90, 1);
+}
+.highlight-orange {
+	color: rgba(210, 123, 45, 1);
+	fill: rgba(210, 123, 45, 1);
+}
+.highlight-yellow {
+	color: rgba(203, 148, 52, 1);
+	fill: rgba(203, 148, 52, 1);
+}
+.highlight-teal {
+	color: rgba(80, 148, 110, 1);
+	fill: rgba(80, 148, 110, 1);
+}
+.highlight-blue {
+	color: rgba(56, 125, 201, 1);
+	fill: rgba(56, 125, 201, 1);
+}
+.highlight-purple {
+	color: rgba(154, 107, 180, 1);
+	fill: rgba(154, 107, 180, 1);
+}
+.highlight-pink {
+	color: rgba(193, 76, 138, 1);
+	fill: rgba(193, 76, 138, 1);
+}
+.highlight-red {
+	color: rgba(207, 81, 72, 1);
+	fill: rgba(207, 81, 72, 1);
+}
+.highlight-default_background {
+	color: rgba(44, 44, 43, 1);
+}
+.highlight-gray_background {
+	background: rgba(42, 28, 0, 0.07);
+}
+.highlight-brown_background {
+	background: rgba(139, 46, 0, 0.086);
+}
+.highlight-orange_background {
+	background: rgba(224, 101, 1, 0.129);
+}
+.highlight-yellow_background {
+	background: rgba(211, 168, 0, 0.137);
+}
+.highlight-teal_background {
+	background: rgba(0, 100, 45, 0.09);
+}
+.highlight-blue_background {
+	background: rgba(0, 124, 215, 0.094);
+}
+.highlight-purple_background {
+	background: rgba(102, 0, 178, 0.078);
+}
+.highlight-pink_background {
+	background: rgba(197, 0, 93, 0.086);
+}
+.highlight-red_background {
+	background: rgba(223, 22, 0, 0.094);
+}
+.block-color-default {
+	color: inherit;
+	fill: inherit;
+}
+.block-color-gray {
+	color: rgba(125, 122, 117, 1);
+	fill: rgba(125, 122, 117, 1);
+}
+.block-color-brown {
+	color: rgba(159, 118, 90, 1);
+	fill: rgba(159, 118, 90, 1);
+}
+.block-color-orange {
+	color: rgba(210, 123, 45, 1);
+	fill: rgba(210, 123, 45, 1);
+}
+.block-color-yellow {
+	color: rgba(203, 148, 52, 1);
+	fill: rgba(203, 148, 52, 1);
+}
+.block-color-teal {
+	color: rgba(80, 148, 110, 1);
+	fill: rgba(80, 148, 110, 1);
+}
+.block-color-blue {
+	color: rgba(56, 125, 201, 1);
+	fill: rgba(56, 125, 201, 1);
+}
+.block-color-purple {
+	color: rgba(154, 107, 180, 1);
+	fill: rgba(154, 107, 180, 1);
+}
+.block-color-pink {
+	color: rgba(193, 76, 138, 1);
+	fill: rgba(193, 76, 138, 1);
+}
+.block-color-red {
+	color: rgba(207, 81, 72, 1);
+	fill: rgba(207, 81, 72, 1);
+}
+.block-color-default_background {
+	color: inherit;
+	fill: inherit;
+}
+.block-color-gray_background {
+	background: rgba(240, 239, 237, 1);
+}
+.block-color-brown_background {
+	background: rgba(245, 237, 233, 1);
+}
+.block-color-orange_background {
+	background: rgba(251, 235, 222, 1);
+}
+.block-color-yellow_background {
+	background: rgba(249, 243, 220, 1);
+}
+.block-color-teal_background {
+	background: rgba(232, 241, 236, 1);
+}
+.block-color-blue_background {
+	background: rgba(229, 242, 252, 1);
+}
+.block-color-purple_background {
+	background: rgba(243, 235, 249, 1);
+}
+.block-color-pink_background {
+	background: rgba(250, 233, 241, 1);
+}
+.block-color-red_background {
+	background: rgba(252, 233, 231, 1);
+}
+.select-value-color-default { background-color: rgba(42, 28, 0, 0.07); }
+.select-value-color-gray { background-color: rgba(28, 19, 1, 0.11); }
+.select-value-color-brown { background-color: rgba(127, 51, 0, 0.156); }
+.select-value-color-orange { background-color: rgba(196, 88, 0, 0.203); }
+.select-value-color-yellow { background-color: rgba(209, 156, 0, 0.282); }
+.select-value-color-green { background-color: rgba(0, 96, 38, 0.156); }
+.select-value-color-blue { background-color: rgba(0, 118, 217, 0.203); }
+.select-value-color-purple { background-color: rgba(92, 0, 163, 0.141); }
+.select-value-color-pink { background-color: rgba(183, 0, 78, 0.152); }
+.select-value-color-red { background-color: rgba(206, 24, 0, 0.164); }
+
+.checkbox {
+	display: inline-flex;
+	vertical-align: text-bottom;
+	width: 16;
+	height: 16;
+	background-size: 16px;
+	margin-left: 2px;
+	margin-right: 5px;
+}
+
+.checkbox-on {
+	background-image: url("data:image/svg+xml;charset=UTF-8,%3Csvg%20width%3D%2216%22%20height%3D%2216%22%20viewBox%3D%220%200%2016%2016%22%20fill%3D%22none%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%3E%0A%3Crect%20width%3D%2216%22%20height%3D%2216%22%20fill%3D%22%2358A9D7%22%2F%3E%0A%3Cpath%20d%3D%22M6.71429%2012.2852L14%204.9995L12.7143%203.71436L6.71429%209.71378L3.28571%206.2831L2%207.57092L6.71429%2012.2852Z%22%20fill%3D%22white%22%2F%3E%0A%3C%2Fsvg%3E");
+}
+
+.checkbox-off {
+	background-image: url("data:image/svg+xml;charset=UTF-8,%3Csvg%20width%3D%2216%22%20height%3D%2216%22%20viewBox%3D%220%200%2016%2016%22%20fill%3D%22none%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%3E%0A%3Crect%20x%3D%220.75%22%20y%3D%220.75%22%20width%3D%2214.5%22%20height%3D%2214.5%22%20fill%3D%22white%22%20stroke%3D%22%2336352F%22%20stroke-width%3D%221.5%22%2F%3E%0A%3C%2Fsvg%3E");
+}
+	
+</style><style>@import url('https://cdn.jsdelivr.net/npm/katex@0.16.25/dist/katex-swap.min.css')</style></head><body><article id="3d4d19ab-c9d9-80da-af3e-ed30ebe22881" class="page sans"><header><h1 class="page-title" dir="auto">matis poems</h1><p class="page-description" dir="auto"></p></header><div class="page-body"><p id="3d4d19ab-c9d9-8055-af6e-fdbd22829f7d" class="" dir="auto">Entre las temibles penumbras de toda esa furia indómita imbuida en profunda desesperación, al fondo de ese abismo repleto de miedo y oscuridad se encuentra una puerta entreabierta donde se filtra luz. La última alma en pena de ese vacío se arrastra victoriosa, dejando un camino de sangre atrás, un pasado turbio lleno de muerte donde el tiempo estaba congelado y el sol hace rato dormía. Llevaba una máscara que representaba toda esa ira oculta, ese rejunte de furia y dolor que soñaba abandonar si lograba conseguir llegar hasta la puerta. Intentó arrancarla de su rostro, pero el medio era mucho mayor, sabía que si seguía en ese mundo donde las sombras lo acechaban iba a volverse completamente loco.</p><p id="3d4d19ab-c9d9-8033-af4f-ec7606954e62" class="" dir="auto">Se arrastró y arrastró hasta que en lo profundo de su alma algo rugió, sabía que era demasiado tarde para él y que el tiempo también lo estaba<br/>congelando. La puerta empezó a cerrarse y con ella la luz se desvanecía. El destino cayó y como una guillotina afilada cortó al alma en pena en dos. De su interior, se liberaron cientos de sombras al ritmo de una canción antigua que alguien cantó. Flotaron por todo ese limbo negro hasta quedar completamente desintegradas. El reloj volvió a girar y la puerta del abismo volvió a abrirse asomando esa ansiada luz. Las almas en pena empezaron a recorrer esa ruta eterna desde fuera del abismo hasta dentro, con la esperanza ciega de poder volver a ver la luz del día.</p><p id="3d4d19ab-c9d9-80a6-b784-df1e408bdad2" class="" dir="auto">
+</p><hr id="3d4d19ab-c9d9-8092-922d-f6d280a1b3a5" dir="auto"/><p id="3d4d19ab-c9d9-80e1-8a65-ca2213b2a744" class="" dir="auto">
+</p><p id="3d4d19ab-c9d9-80b5-bab8-c58e51117cdb" class="" dir="auto">Partes<br/><br/>Mientras seas la luz de la vida<br/>Yo seré la sombra del camino<br/>Mientras acaricies con celo tu vida<br/>Yo acariciaré las sobras del destino.<br/>Mientras sientas el frio de la brisa<br/>Yo sentiré el calor de los sueños<br/>Mientras caigas de nuevo en la risa<br/>Yo me caeré ante esos labios risueños.</p><p id="3d4d19ab-c9d9-8046-929c-d520eec275de" class="" dir="auto">
+</p><hr id="3d4d19ab-c9d9-807b-a1b8-ef218baf50ce" dir="auto"/><p id="3d4d19ab-c9d9-80d4-9793-ff4ea0ab555d" class="" dir="auto">
+</p><p id="3d4d19ab-c9d9-801c-ba92-ed374af462d1" class="" dir="auto">La nada de nadie<br/><br/>Nada fluye en este suelo ya, ni nadie cree que algo crecerá en este lugar. Nada muerde esta carne ya, ni nadie cree que algo vivirá en este lugar. Nada vive demasiado ya, ni nadie cree que algo respirará en este lugar. Nada vuela en el cielo ya, ni nadie cree que alguien arreglará este lugar. Nada cae desde la mesa ya, ni nadie cree que algo se levantará en este lugar. Nada envejece en esta tierra ya, ni nadie cree que algo existirá en este lugar. La nada se pierde y gira en espiral, mientras nadie observa como se destruye este lugar.</p><p id="3d4d19ab-c9d9-8021-a94b-f68d9f7cdcdc" class="" dir="auto">
+</p><hr id="3d4d19ab-c9d9-8075-831a-dacf41cbda63" dir="auto"/><p id="3d4d19ab-c9d9-80fd-9336-ea236e826a42" class="" dir="auto">
+</p><p id="3d4d19ab-c9d9-80b9-97a4-f0051043e664" class="" dir="auto">En las sombras<br/><br/>En ese pequeño espacio que se oscurece En ese fragmento donde la memoria decrece En ese resplandor efimero que ya no aparece En ese lugar donde la juventud ya no florece<br/>Ahí, ese instante<br/>Te preguntarás cuantos días tienes restantes En el medio de tu habitación expectantes Aquellos sueños,<br/>Que quedaron en las sombras distantes.</p><p id="3d4d19ab-c9d9-802a-aa22-caed4e5cd5c9" class="" dir="auto">
+</p><hr id="3d4d19ab-c9d9-80e1-af66-e949b19124b6" dir="auto"/><p id="3d4d19ab-c9d9-80f8-8851-c205f4dfb3b6" class="" dir="auto">
+</p><p id="3d4d19ab-c9d9-80b9-b493-f075d31ef076" class="" dir="auto">Latidos<br/><br/>Latido, Latido<br/>Mientras cierro los ojos el sol ha salido<br/>Latido, Latido La espera el tiempo ha valido<br/>Latido, Latido<br/>Ya no sé lo que siento Pero se quien he sido.</p><p id="3d4d19ab-c9d9-8007-801e-c0f4c08e740a" class="" dir="auto">Latido, Latido<br/>Ya no sé qué es cierto o en que he mentido<br/>Latido, Latido<br/>¿Estoy en el cielo o estoy en el limbo?<br/>Latido, Latido<br/>El destino me jugó una trampa En la que he caído.</p><p id="3d4d19ab-c9d9-8042-92b0-e0b0c6152bb5" class="" dir="auto">Latido, Latido<br/>Nadando en mi lago como bebe recién<br/>nacido<br/>Latido, Latido<br/>Extraño esos días donde no importaba el destino<br/>Latido, Latido<br/>La moneda cayó<br/>Y no del lado que hubiera preferido.</p><p id="3d4d19ab-c9d9-8042-9f13-e9aa1822642d" class="" dir="auto">Latido, Latido<br/>Caí en la tentación y la manzana he<br/>mordido<br/>Latido, Latido<br/>Eclipsada mi vida desde que vivo dormido<br/>Latido, Latido<br/>La máquina me habla<br/>Y no fui yo quien la ha encendido.</p><p id="3d4d19ab-c9d9-80b8-9796-ceddeb6b4365" class="" dir="auto">Latido, Latido<br/>Siento que caigo y que recobro el sentido<br/>Latido, Latido<br/>Miro a mis pies y tiemblan de frío<br/>Latido, Latido<br/>Lentamente<br/>Llegó al final de lo desconocido.</p><p id="3d4d19ab-c9d9-80fa-85cc-c6c41c4e005b" class="" dir="auto">
+</p><hr id="3d4d19ab-c9d9-8022-9b32-cc4149cfc1a5" dir="auto"/><p id="3d4d19ab-c9d9-8024-899b-e42289a927c4" class="" dir="auto">
+</p><p id="3d4d19ab-c9d9-8030-9281-c1674a2c5f9e" class="" dir="auto">La princesa de los sueños<br/><br/>Mira hacia atrás<br/>La luz de su faro no se encenderá jamás <br/>Princesa, sueña un poco más<br/>En la calma del descanso, el camino<br/>encontrarás</p><p id="3d4d19ab-c9d9-80c9-bc8f-d36d423cab0b" class="" dir="auto">Mira al cielo <br/>Mira al infierno<br/>Mira hacía el fin<br/>Dale la mano<br/>A tus hermanos <br/>Camina hasta el fin<br/>Hay tierra en tu ropa <br/>Sangre en tu boca <br/>Los pies de cristal<br/>Hay fuego en tus ojos <br/>Tus cabellos rojos<br/>Bailan con el mal.</p><p id="3d4d19ab-c9d9-807a-93e9-de7247e455ae" class="" dir="auto">Encerrada<br/>En la nada<br/>Su triste voz cantaba<br/>Encadenada<br/>En su mirada <br/>El futuro deseaba<br/>La princesa <br/>Ya no reza <br/>Solo quiere salir<br/>¿Qué hizo ella? <br/>Dijo la estrella<br/>Antes de morir</p><p id="3d4d19ab-c9d9-80b6-84c2-fa7c425714f9" class="" dir="auto">
+</p><hr id="3d4d19ab-c9d9-805b-88ab-c92a25ba845d" dir="auto"/><p id="3d4d19ab-c9d9-8047-a0a0-d8742e29f4b8" class="" dir="auto">
+</p><p id="3d4d19ab-c9d9-80b6-b85e-c0cb2acab800" class="" dir="auto">Solo<br/><br/>Una lapicera<br/>Un cuaderno<br/>Un lugar donde soñar despierto<br/>Una luz<br/>Una senda<br/>Un refugio donde reposar las ideas</p><p id="3d4d19ab-c9d9-80d0-8cfe-d20da2a94b38" class="" dir="auto">Una sombra<br/>Un respiro profundo<br/>Un lugar donde estar en mi mundo<br/>Una nave<br/>Una brecha<br/>Un portal para viajar a las estrellas<br/>Un inicio<br/>Un desenlace<br/>Un punto final para cubrirme hasta que la lluvia pase.</p><p id="3d4d19ab-c9d9-80e5-9b52-c6f55d32e243" class="" dir="auto">
+</p><hr id="3d4d19ab-c9d9-8021-9d55-cae424ad7c92" dir="auto"/><p id="3d4d19ab-c9d9-8083-83e9-ed47dd0e0e7a" class="" dir="auto">
+</p><p id="3d4d19ab-c9d9-8068-9abd-e93b37cfca4b" class="" dir="auto">Mira como el destino se ríe de<br/>nosotros<br/>Buscando la felicidad en la felicidad de los otros<br/>Con esa oscura esencia y ese macabro rostro.<br/>Solo somos títeres en esta obra<br/>Somos esa parte que se corta porque sobra<br/>Estamos rodeados de formas y de sombras.</p><p id="3d4d19ab-c9d9-8088-89c3-ccb64b0ff06a" class="" dir="auto">Continuamos mintiendo<br/>Seguimos creyendo que somos parte de<br/>esto<br/>Que estamos destinados a ser más que piezas de repuesto<br/>¿Quién te dijo que el protagónico era para honestos?<br/>La puerta se cerró<br/>Y ninguno de los dos está dentro Miremos al cielo<br/>Y confesemos que en realidad estamos<br/>muertos.</p><p id="3d4d19ab-c9d9-80fa-b0c3-e9ea69a4f558" class="" dir="auto">
+</p><hr id="3d4d19ab-c9d9-8076-a936-c7ede33268c8" dir="auto"/><p id="3d4d19ab-c9d9-8036-aad4-c48c628dcab2" class="" dir="auto">
+</p><p id="3d4d19ab-c9d9-80b7-a2aa-c6e4f98fea8a" class="" dir="auto">Entre dos soles<br/><br/>Vivo en un estado permanente Donde el sol sale por el este Y cae por el oeste<br/>Donde la lluvia amenaza con verme Y tu alma amenaza con tenerme<br/>Pinto un cuadro del poniente<br/>En él, la luna me muestra los dientes Tengo miedo de dormir y no despertar al día siguiente<br/>Quizás estaré a salvo de los monstruos de mi mente<br/>Mientras la luz de los soles me ilumine<br/>eternamente.</p><p id="3d4d19ab-c9d9-804f-b0ba-c209a8c2f9bf" class="" dir="auto">
+</p><hr id="3d4d19ab-c9d9-80c3-9f55-cdf0325e88ad" dir="auto"/><p id="3d4d19ab-c9d9-80f6-ae4e-ccb23f26fa61" class="" dir="auto">
+</p><p id="3d4d19ab-c9d9-8019-a534-d890eee289cb" class="" dir="auto">Lo que te hace especial<br/>Haz lo que te haga feliz<br/>La vida te convierte en mejor aprendiz Este mundo ya está lo suficientemente gris Como para seguir oscureciendo su matiz<br/>Ya estamos llenos de vibras raras Ya estamos llenos de malas palabras Ya estamos vacios de vivir sin alma<br/>Ya estamos vaciando todos los pozos de la calma.</p><p id="3d4d19ab-c9d9-800b-9c2e-d930e8f03999" class="" dir="auto">Es escaso el tiempo que uno le dedica a lo<br/>que ama<br/>Es tan escaso que podrías soñarlo en tu<br/>cama<br/>No podrás recuperarlo ni por arte de magia No será lo mismo aunque los recuerdes con<br/>nostalgia</p><p id="3d4d19ab-c9d9-80e4-ac3c-edafdc0ca8c2" class="" dir="auto">Pero no es la cantidad lo que uno más<br/>extraña<br/>Es la calidad de los lazos que uno estrechaba <br/>Duerme somo si no hubiese un mañana <br/>Y no dejes que nadie pise tus sueños <br/>Nieve truene llueve o que el planeta se extinga mañana<br/>Recuerda que lo que te hace especial <br/>Lo que te separa del principio y el final <br/>Es la capacidad que tenemos los humanos <br/>De retroceder para volar más allá.</p><p id="3d4d19ab-c9d9-80e2-90b6-fbecbb6ea875" class="" dir="auto">
+</p><hr id="3d4d19ab-c9d9-80c5-81ed-e0b3924a1bd2" dir="auto"/><p id="3d4d19ab-c9d9-809c-aa2a-f40be186027c" class="" dir="auto">
+</p><p id="3d4d19ab-c9d9-8068-be37-c4e0f4dc1bb4" class="" dir="auto">Hoy su habitación es una anécdota, es un cuento que se va contando todos los días y que puede ser todo y más. Pero en el fondo no quiere que su espacio seguro se modifique, quiere que todo vuelva a ser más<br/>familiar, más suyo.</p><p id="3d4d19ab-c9d9-8018-acd6-fd1a01a8e58e" class="" dir="auto">
+</p><hr id="3d4d19ab-c9d9-8004-879a-fb2832992a58" dir="auto"/><p id="3d4d19ab-c9d9-80d8-a992-d50fe3a05bd1" class="" dir="auto">
+</p><p id="3d4d19ab-c9d9-8016-a3a2-d5fe517a0f9b" class="" dir="auto">La mano invisible<br/><br/>La mañana me llegó <br/>Escribí una buena poesía hoy <br/>La luz me acarició<br/>El viento una buena idea me susurró <br/>Me acordé que mi almuerzo se coció <br/>Y en mi corazón una puerta se golpeó <br/>Y mi mirada se iluminó</p><p id="3d4d19ab-c9d9-8020-9912-c1118e2d0661" class="" dir="auto">Las manos alguien me tocó <br/>Y en su cara una sonrisa se formó <br/>&quot;Calmate un poco&quot; me dijo su voz <br/>&quot;Tengo que ver el sol&quot; le respondí yo <br/>&quot;Tu eres el sol y yo soy su calor&quot; <br/>&quot;Seamos el ocaso y el amanecer de su canción&quot;<br/>Hoy es uno de esos días <br/>Donde la vida lo eligió</p><p id="3d4d19ab-c9d9-80ca-ba5b-ef961dd8413b" class="" dir="auto">
+</p><hr id="3d4d19ab-c9d9-80c3-8530-ee2b3eb38a41" dir="auto"/><p id="3d4d19ab-c9d9-8028-b8d2-d3c2c1da7b80" class="" dir="auto">
+</p><p id="3d4d19ab-c9d9-80de-a3d2-f9da92ef6808" class="" dir="auto">Ser humano<br/><br/>Desde que la historia tiene memoria El ser humano aprendió a hablar Cuando tuvo de cara al destino<br/>Se debatió entré amar o luchar<br/>Como una lámpara que se enciende Se generó una duda en su mente Cuando se tuvo de cara a sí mismo Se debatió entre el bien y el mal</p><p id="3d4d19ab-c9d9-8098-8574-c1988e9dab8b" class="" dir="auto">Cuando vio las heridas en sus manos<br/>Le gritó al cielo en busca de un milagro Cuando tuvo de cara al nunca visto Se debatió entre reír o llorar<br/>Colmando su paciencia Tuvo que recurrir de nuevo a la violencia<br/>Cuando de cara a su existencia<br/>Se debatió entre resistir o escapar</p><p id="3d4d19ab-c9d9-8077-b619-e1dd9df15bb6" class="" dir="auto">Cuando ya no tuvo armas en la mano Cuando descubrió que gritar era en<br/>vano<br/>Cuando tuvo de cara a su consciencia Se debatió entre escribir o escuchar<br/>Y el humano escribió su día en un<br/>papel<br/>Escuchó a la naturaleza crecer Y miró con deseos el atardecer El mundo no se paraba de mover Y no sería lo mismo sin él Tan pequeño ese ser<br/>Capaz de causar daño y placer.</p><p id="3d4d19ab-c9d9-80aa-ac38-ee7d59062ac0" class="" dir="auto">
+</p><hr id="3d4d19ab-c9d9-8075-befa-d5bb1aa42c8f" dir="auto"/><p id="3d4d19ab-c9d9-80bc-a5cc-d53664bf37ae" class="" dir="auto">
+</p><p id="3d4d19ab-c9d9-80f3-bc36-cbb2f216488f" class="" dir="auto">Millones de personas <br/>Y todo se reduce a una <br/>¡Que caprichosa es la luna! <br/>Se lleva a todos<br/>Para mantener su parte<br/>oscura</p><p id="3d4d19ab-c9d9-8040-91ac-e593e2c8af8d" class="" dir="auto">
+</p><hr id="3d4d19ab-c9d9-802c-871b-d225b23e27b2" dir="auto"/><p id="3d4d19ab-c9d9-8026-9787-f095d73f076a" class="" dir="auto">
+</p><p id="3d4d19ab-c9d9-8060-9b37-e7fdde837deb" class="" dir="auto">Entre palabras y estos versos<br/>Entre retazos<br/>De un recuerdo Que va a morir<br/>Lo encontraste demasiado pronto Tendré que llevarme,<br/>Ese sentimiento<br/>Que vive en mí.<br/>MatiGodot</p><p id="3d4d19ab-c9d9-80ea-afb6-cf1674e2ebba" class="" dir="auto">
+</p><hr id="3d4d19ab-c9d9-8010-907e-f40c9af50027" dir="auto"/><p id="3d4d19ab-c9d9-80eb-8338-d8ccc2206d75" class="" dir="auto">
+</p><p id="3d4d19ab-c9d9-80d0-b06d-e174d0c520e5" class="" dir="auto">Escribe como si le tuvieras que contar una anécdota la persona que<br/>más te importa en el<br/>mundo.</p><p id="3d4d19ab-c9d9-80e9-828c-d318bc90f14a" class="" dir="auto">
+</p><hr id="3d4d19ab-c9d9-807b-8ebc-eaee979b0603" dir="auto"/><p id="3d4d19ab-c9d9-808d-9a60-d2752d595494" class="" dir="auto">
+</p><p id="3d4d19ab-c9d9-8010-8c42-cdc22304994c" class="" dir="auto">Lee la historia. Para poder escribirla.</p><p id="3d4d19ab-c9d9-80c6-90af-dfc09c7371e5" class="" dir="auto">
+</p><hr id="3d4d19ab-c9d9-803e-9256-c71c0037097d" dir="auto"/><p id="3d4d19ab-c9d9-8004-8a07-f6f38033ed3d" class="" dir="auto">
+</p><p id="3d4d19ab-c9d9-80e3-acdb-f4c7b15052b9" class="" dir="auto">El joven quiere escribir para ser más sabio que el anciano. El anciano quiere escribir para ser más infantil que el joven.</p><p id="3d4d19ab-c9d9-807f-9f4f-eca8834ed628" class="" dir="auto">
+</p><hr id="3d4d19ab-c9d9-8084-a9ca-d7ffd5e22f0d" dir="auto"/><p id="3d4d19ab-c9d9-8031-b55f-dfe0b9094f9d" class="" dir="auto">
+</p><p id="3d4d19ab-c9d9-80a8-90d6-e0b6684a5bf7" class="" dir="auto">Encuentro un susurro en cada frase <br/>Que te recuerda algo que conocías <br/>Pero que no sabías que te seguía<br/>En cada uno de tus actos<br/>En cada uno de tus tactos <br/>Esa frase que te acompaña <br/>Pero que un poco te daña</p><p id="3d4d19ab-c9d9-8069-b1b5-e96c746425f7" class="" dir="auto">
+</p><hr id="3d4d19ab-c9d9-8001-baa8-eee4ed4b8007" dir="auto"/><p id="3d4d19ab-c9d9-80bd-86cf-ec450cccc8a1" class="" dir="auto">
+</p><p id="3d4d19ab-c9d9-808c-8de2-d5213543a4e6" class="" dir="auto">La voz de la razón<br/>Si puedes leer esto Significa que estás muerto.</p><p id="3d4d19ab-c9d9-8096-9431-c178fd6a9110" class="" dir="auto">
+</p><hr id="3d4d19ab-c9d9-8027-860d-eea1af90f0c6" dir="auto"/><p id="3d4d19ab-c9d9-809b-ab10-d7466b5484c1" class="" dir="auto">
+</p><p id="3d4d19ab-c9d9-807b-bab2-c07fa3971543" class="" dir="auto">Eres mas feliz<br/>Que antes de pensarlo <br/>Eres mejor<br/>Cuando lo haces sin dudarlo</p><p id="3d4d19ab-c9d9-8015-b4f9-ea2ed61c3acf" class="" dir="auto">
+</p><hr id="3d4d19ab-c9d9-8090-bf36-cb87eb06bf41" dir="auto"/><p id="3d4d19ab-c9d9-80d9-a7d1-cbb222b92276" class="" dir="auto">
+</p><p id="3d4d19ab-c9d9-80e0-b3a6-e10f93ae9a60" class="" dir="auto">Si los faros que guian tu vida <br/>Posan su luz en mi<br/>Existiré.</p><p id="3d4d19ab-c9d9-8049-a6a3-ddd009fe87e0" class="" dir="auto">
+</p><hr id="3d4d19ab-c9d9-80b6-a991-d290580ff7fd" dir="auto"/><p id="3d4d19ab-c9d9-8029-801a-ea46d06a1fa7" class="" dir="auto">
+</p><p id="3d4d19ab-c9d9-80e1-bacb-e08d3e39fa95" class="" dir="auto">Todo esta en llamas<br/>Nada entra en tu estado de conservación<br/>Juegas con las cenizas<br/>Aun crees que puede crecer algo ahí <br/>Mientras todo el campo se quema<br/>Le sigues plantando semillas a tu jardín</p><p id="3d4d19ab-c9d9-80fe-bab2-d86ac8cfbc8a" class="" dir="auto">
+</p><hr id="3d4d19ab-c9d9-8005-8199-c512ea7684c1" dir="auto"/><p id="3d4d19ab-c9d9-802b-9a1a-f20f87e00968" class="" dir="auto">
+</p><p id="3d4d19ab-c9d9-8085-88ca-fb1b0a227da0" class="" dir="auto">Ciudad de edificios altos<br/><br/>Bienvenido a la ciudad de edificios altos <br/>Donde el día termina muy temprano<br/>Donde los miedos viven hacinados <br/>Donde los sueños se venden enlatados <br/>La ciudad de los grandes saltos <br/>Todo tiene un precio<br/>Aunque el costo sea caro<br/>Un nuevo traje, un sombrero raro <br/>Te irá bien siempre que comas de su mano</p><p id="3d4d19ab-c9d9-800c-86c9-e873c0de4591" class="" dir="auto">La ciudad oscurece <br/>En este momento todo le pertenece <br/>Los edificios cobran vida<br/>La sangre joven es su mejor comida <br/>Les dejaran ver el mundo desde arriba <br/>Les darán una pisca del juego de la libertad<br/>Con la miel en los labios <br/>No les dejan pensar lo contrario <br/>Los eslabones débiles al escenario<br/>Y detrás los que manejan el vestuario</p><p id="3d4d19ab-c9d9-801b-89dd-df5ee1a351f3" class="" dir="auto">En la ciudad<br/>Ya todo da igual<br/>La gente vive con pena <br/>Mientras ellos controlan lo que piensan <br/>Esperando el momento perfecto <br/>Para clavarle un puñal en las venas.</p><hr id="3d4d19ab-c9d9-807b-92e9-f3f253840dd4" dir="auto"/><p id="3d4d19ab-c9d9-80a0-9b57-f49ba6be9557" class="" dir="auto">
+</p><p id="3d4d19ab-c9d9-8084-b0bb-fff9bd289287" class="" dir="auto">Siguiendo el camino de la furia Gritandole a los vasos<br/>Rompiendo todo en pedazos<br/>En los oscuro con los brasos cruzados Los ciclones<br/>Que amenazan con ser tornados Como la lluvia van a caer.<br/></p><hr id="3d4d19ab-c9d9-806d-bad0-cceeac83be1b" dir="auto"/><p id="3d4d19ab-c9d9-80d1-8899-f2d9b08a646d" class="" dir="auto">
+</p><p id="3d4d19ab-c9d9-804d-a436-de4b21b09b75" class="" dir="auto">Una máquina de escribir <br/>Que escupe hojas que nunca serán<br/>escritas<br/>Cada hoja en blanco<br/>Es una esperanza que se muere <br/>Es una idea que se ahoga y palidece <br/>Y en ese camino nada florece.</p><p id="3d4d19ab-c9d9-80f5-bb12-c4e47d7872a7" class="" dir="auto">
+</p><hr id="3d4d19ab-c9d9-8039-8a4b-c97d96de356b" dir="auto"/><p id="3d4d19ab-c9d9-80be-be25-d883af5d59d7" class="" dir="auto">
+</p><p id="3d4d19ab-c9d9-80fd-a35e-cc6cf5e18e54" class="" dir="auto">Solo estar más tranquilo<br/>Mas allá de lo que ya hemos visto <br/>Somos esos pájaros que han caido <br/>Y que desean volver a su nido</p><p id="3d4d19ab-c9d9-80f0-8256-e3fe9f9e5a12" class="" dir="auto">
+</p><hr id="3d4d19ab-c9d9-8007-8f19-c2d275809056" dir="auto"/><p id="3d4d19ab-c9d9-8031-9d6d-c7f78e201aab" class="" dir="auto">
+</p><p id="3d4d19ab-c9d9-8058-8f7f-d3ecc2c6a71e" class="" dir="auto">La biblioteca de los que sueñan <br/>Donde se guardan las capsulas del alma <br/>Historias de calma luz y fuerza<br/>Poemas, cuentos, fábulas y leyendas</p><p id="3d4d19ab-c9d9-80ca-ab48-cdf258814a87" class="" dir="auto">
+</p><hr id="3d4d19ab-c9d9-803c-8c5a-d829b05641db" dir="auto"/><p id="3d4d19ab-c9d9-808a-b09f-f7edfb45889d" class="" dir="auto">
+</p><p id="3d4d19ab-c9d9-8075-aa4b-c2cffe2033a9" class="" dir="auto">Fragmentos del lamento<br/>Tan filosos, tan perfectos<br/>Como cortan, como sangran <br/>Tan fríos e incisivos<br/>Clavados como estacas en el piso <br/>Y mi cuerpo cayendo sobre ellos.</p><p id="3d4d19ab-c9d9-8086-89ec-cf00bffdb230" class="" dir="auto">
+</p><hr id="3d4d19ab-c9d9-808e-8334-d263e924922e" dir="auto"/><p id="3d4d19ab-c9d9-80cb-b491-fe10df8b3836" class="" dir="auto">
+</p><p id="3d4d19ab-c9d9-802b-945a-def257f0dec5" class="" dir="auto">Estoy sobre una almohada de plumas <br/>Buscando el sueño en el cielo a oscuras <br/>Deseando llegar al paraíso de pinturas <br/>Rasgándome las vestiduras<br/>Siempre soy el testigo de las aventuras</p><p id="3d4d19ab-c9d9-8050-8003-d1f3525bc39b" class="" dir="auto">
+</p><hr id="3d4d19ab-c9d9-803d-8720-f6422bd0565d" dir="auto"/><p id="3d4d19ab-c9d9-8008-a342-ec2a3ccbf4a5" class="" dir="auto">
+</p><p id="3d4d19ab-c9d9-80f1-b5bb-e32cebfe0be2" class="" dir="auto">El sentido de la vida es dejar un legado. La mejor forma de pensar sobre la vida es pensar en aquellos que ya la han transitado. La huella que han dejado nuestros familiares, amigos, conocidos y también la huella que han dejado aquellas personas anónimas y famosas que tanto han brindado a nuestra vida.</p><p id="3d4d19ab-c9d9-8013-a6be-c64d35eca584" class="" dir="auto">Es inevitable no pensar en el sentido de la vida sin poner a la muerte de por medio. La mayor paradoja de todas, vivir para luego morir. Creo que la vida es una prueba constante de que en algún momento nos vamos a ir de este mundo.</p><p id="3d4d19ab-c9d9-802f-a9ce-ca0cb03eb5ce" class="" dir="auto">Hay que vivir el presente, es cierto, pero también hay que recordar el pasado para aprender y mirar hacia el futuro para reflexionar sobre qué vida le vamos a dejar a los que vengan después de<br/>nosotros.</p><p id="3d4d19ab-c9d9-80c3-ba7f-cf5ddeb1a72a" class="" dir="auto">La vida es una constante muestra de que existe el mal y que vive entre todos nosotros, siempre que sale el sol tenemos la posibilidad de elegir si vamos a contribuir en hacerle la vida imposible al otro o por el contrario ayudar a que su existencia sea un poco más llevadera.</p><p id="3d4d19ab-c9d9-8005-bfec-db3d7ce163c3" class="" dir="auto">Todos tenemos un mundo interno que siempre parece estar dispuesto extinguirse, solo va a quedar de nosotros las buenas o malas decisiones que decidamos dejar en el camino y que van a perdurar luego de nuestra inevitable<br/>muerte.</p><p id="3d4d19ab-c9d9-8075-a44c-cdc68e5acc14" class="" dir="auto">El sentido de la vida es elegir todos los días que papel vas a protagonizar y afrontarlo dispuesto a cualquier consecuencia. La vida es vivir sin esperar a morir.</p><p id="3d4d19ab-c9d9-806e-a834-dfc8fafdb355" class="" dir="auto">
+</p><hr id="3d4d19ab-c9d9-80ae-a2df-ee266132e147" dir="auto"/><p id="3d4d19ab-c9d9-803b-9f51-c420fe9d0926" class="" dir="auto">
+</p><p id="3d4d19ab-c9d9-8088-b150-f5d65a3cbe6b" class="" dir="auto">Quiero ser feliz<br/>Y no morir de hambre en el intento</p><p id="3d4d19ab-c9d9-80fb-8f04-c164e0a9f2d8" class="" dir="auto">
+</p><hr id="3d4d19ab-c9d9-809d-884a-c467a7a54bbc" dir="auto"/><p id="3d4d19ab-c9d9-8017-b303-c0375e580c34" class="" dir="auto">
+</p><p id="3d4d19ab-c9d9-8093-bd6a-ea9d4893459e" class="" dir="auto">Si te miras al espejo <br/>Y no te gusta lo que refleja<br/>Quiere decir que hay algo dentro tuyo <br/>Que late, que tiembla</p><p id="3d4d19ab-c9d9-80f4-9926-c39415a491cc" class="" dir="auto">
+</p><hr id="3d4d19ab-c9d9-809c-9cae-f95e6432d575" dir="auto"/><p id="3d4d19ab-c9d9-803d-ad9d-fdce4d589cfd" class="" dir="auto">
+</p><p id="3d4d19ab-c9d9-80fb-be57-d3423bbd6221" class="" dir="auto">Rotos como el ave que perdió su ala <br/>Tristes como el perro que se fue de casa <br/>Vacíos como el árbol que se quedó sin sabia <br/>Simples como el reflejo que se quedó sin cara.</p><p id="3d4d19ab-c9d9-80d0-9063-de99213012fa" class="" dir="auto">
+</p><hr id="3d4d19ab-c9d9-8049-af52-c9b3b1629af6" dir="auto"/><p id="3d4d19ab-c9d9-8049-b563-d4af8b979545" class="" dir="auto"><br/>Mi actor<br/>El que quiere ser algo que no soy<br/>Ya no brillará<br/>Él se oscurecerá<br/>Como lo hacía yo <br/>Tan lejos del sol<br/>Pero tan cerca de ser quien soy.</p><p id="3d4d19ab-c9d9-800a-87d6-ca0bda6a0d26" class="" dir="auto">
+</p><hr id="3d4d19ab-c9d9-8023-8748-dfe2e02b1f2c" dir="auto"/><p id="3d4d19ab-c9d9-80d7-8a1d-c3f313171b2e" class="" dir="auto">
+</p><p id="3d4d19ab-c9d9-8089-ae05-db4fa8e2b6c2" class="" dir="auto">Seas lo que seas <br/>Nunca arrugues<br/>La historia que deseas</p><p id="3d4d19ab-c9d9-80ed-bdfd-c75bc988fe9f" class="" dir="auto">
+</p><hr id="3d4d19ab-c9d9-8072-84aa-de19900459e4" dir="auto"/><p id="3d4d19ab-c9d9-8091-a6d2-e896379eb4bf" class="" dir="auto">
+</p><p id="3d4d19ab-c9d9-8016-beec-f51d57e2c54a" class="" dir="auto">microcuento</p></div></article><span class="sans" style="font-size:14px;padding-top:2em"></span></body></html>

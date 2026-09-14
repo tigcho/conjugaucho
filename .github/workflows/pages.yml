@@ -1,17 +1,16 @@
 name: Deploy to GitHub Pages
 
 on:
+  pull_request:
   push:
     branches: ["main"]
   workflow_dispatch:
 
 permissions:
   contents: read
-  pages: write
-  id-token: write
 
 concurrency:
-  group: "pages"
+  group: "pages-${{ github.ref }}"
   cancel-in-progress: true
 
 jobs:
@@ -30,15 +29,40 @@ jobs:
       - name: Install
         run: npm ci
 
-      - name: Build
-        run: npm run build
+      - name: Validate and build
+        run: npm run check
+
+      - name: Dependency security check
+        run: npm audit --audit-level=high
+
+      - name: Read Playwright version
+        id: playwright-version
+        run: node -e 'require("node:fs").appendFileSync(process.env.GITHUB_OUTPUT, "version=" + require("playwright-core/package.json").version + "\n")'
+
+      - name: Cache test browsers
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/ms-playwright
+          key: playwright-${{ runner.os }}-${{ runner.arch }}-${{ steps.playwright-version.outputs.version }}-chromium-webkit
+
+      # System packages are still needed on cache hits; existing browsers are reused.
+      - name: Install test browsers
+        run: npx playwright install --with-deps chromium webkit
+
+      - name: Test production build
+        run: npm run test:e2e
 
       - name: Upload artifact
+        if: github.event_name != 'pull_request'
         uses: actions/upload-pages-artifact@v3
         with:
           path: dist
 
   deploy:
+    if: github.event_name != 'pull_request'
+    permissions:
+      pages: write
+      id-token: write
     needs: build
     runs-on: ubuntu-latest
     environment:

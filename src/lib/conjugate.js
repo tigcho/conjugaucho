@@ -1,4 +1,4 @@
-import irregulars from "../data/irregulars.json";
+import irregulars from "../data/irregulars.json" with { type: "json" };
 
 export const PRONOUNS = [
 	{ key: "yo", label: "yo" },
@@ -127,4 +127,10 @@ export function normalizeAnswer(s) {
 		.toLowerCase()
 		.normalize("NFD")
 		.replace(/[\u0300-\u036f]/g, "");
+}
+
+// Strict variant: trims + lowercases but PRESERVES diacritics — used when the
+// "Exigir acentos" setting is on.
+export function normalizeAnswerStrict(s) {
+	return s.normalize("NFC").trim().toLowerCase();
 }

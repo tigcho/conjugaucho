@@ -1,42 +1,482 @@
 [
-  { "id": "pt1",  "sentence": "Cuando era chico, ___ (vivir/yo) en Mendoza.",        "answer": "imperfect", "verb": "vivía",     "explain": "Estado habitual/continuo en el pasado → imperfecto." },
-  { "id": "pt2",  "sentence": "Ayer ___ (comer/yo) una pizza enorme.",               "answer": "preterite", "verb": "comí",      "explain": "Acción completada en un momento específico → indefinido." },
-  { "id": "pt3",  "sentence": "Todos los veranos ___ (ir/nosotros) a la costa.",     "answer": "imperfect", "verb": "íbamos",    "explain": "Acción repetida/habitual en el pasado → imperfecto." },
-  { "id": "pt4",  "sentence": "El martes pasado ella ___ (llamar) tres veces.",      "answer": "preterite", "verb": "llamó",     "explain": "Número definido de veces en el pasado → indefinido." },
-  { "id": "pt5",  "sentence": "Mientras yo ___ (estudiar), llegó tu mensaje.",       "answer": "imperfect", "verb": "estudiaba", "explain": "Acción de fondo interrumpida por otra → imperfecto." },
-  { "id": "pt6",  "sentence": "De repente ___ (sonar) el teléfono.",                 "answer": "preterite", "verb": "sonó",      "explain": "Acción puntual que interrumpe → indefinido." },
-  { "id": "pt7",  "sentence": "Antes ___ (tener/ella) pelo largo.",                  "answer": "imperfect", "verb": "tenía",     "explain": "Descripción de estado pasado → imperfecto." },
-  { "id": "pt8",  "sentence": "Ayer por fin ___ (terminar/yo) el proyecto.",         "answer": "preterite", "verb": "terminé",   "explain": "Acción con resultado concreto en tiempo definido → indefinido." },
-  { "id": "pt9",  "sentence": "El cielo ___ (estar) nublado toda la mañana.",        "answer": "imperfect", "verb": "estaba",    "explain": "Descripción de condición extendida → imperfecto." },
-  { "id": "pt10", "sentence": "Esa noche ___ (conocer/yo) a tu hermana.",            "answer": "preterite", "verb": "conocí",    "explain": "Evento específico ocurrido en un momento concreto → indefinido." },
-  { "id": "pt11", "sentence": "Cuando ___ (ser) las 3, salimos.",                    "answer": "imperfect", "verb": "eran",      "explain": "La hora es siempre descripción de estado → imperfecto." },
-  { "id": "pt12", "sentence": "El año pasado ___ (viajar/nosotros) a Europa.",       "answer": "preterite", "verb": "viajamos",  "explain": "Evento único y completado en período definido → indefinido." },
-  { "id": "pt13", "sentence": "De niña siempre ___ (querer/ella) ser actriz.",       "answer": "imperfect", "verb": "quería",    "explain": "Deseo habitual/continuo en el pasado → imperfecto." },
-  { "id": "pt14", "sentence": "Ayer me ___ (llamar/él) dos veces.",                  "answer": "preterite", "verb": "llamó",     "explain": "Número concreto de veces en el pasado → indefinido." },
-  { "id": "pt15", "sentence": "El local ___ (abrir) a las 9 todos los días.",        "answer": "imperfect", "verb": "abría",     "explain": "Rutina/hábito pasado → imperfecto." },
-  { "id": "pt16", "sentence": "En ese momento ___ (entender/yo) todo.",              "answer": "preterite", "verb": "entendí",   "explain": "Cambio de estado repentino en un momento concreto → indefinido." },
-  { "id": "pt17", "sentence": "El departamento ___ (ser) pequeño pero cómodo.",      "answer": "imperfect", "verb": "era",       "explain": "Descripción de característica pasada → imperfecto." },
-  { "id": "pt18", "sentence": "Anteayer ___ (salir/nosotros) a cenar.",              "answer": "preterite", "verb": "salimos",   "explain": "Evento completado en un momento específico → indefinido." },
-  { "id": "pt19", "sentence": "Mientras ella ___ (hablar), yo tomé nota.",           "answer": "imperfect", "verb": "hablaba",   "explain": "Acción continua de fondo durante otra → imperfecto." },
-  { "id": "pt20", "sentence": "De repente se ___ (cortar) la luz.",                  "answer": "preterite", "verb": "cortó",     "explain": "Evento puntual e inesperado → indefinido." },
-  { "id": "pt21", "sentence": "Cuando ___ (tener/yo) diez años, me mudé.",           "answer": "imperfect", "verb": "tenía",     "explain": "La edad es descripción de estado → imperfecto." },
-  { "id": "pt22", "sentence": "Esa tarde ___ (llover) sin parar.",                   "answer": "imperfect", "verb": "llovía",    "explain": "Condición climática extendida como contexto → imperfecto." },
-  { "id": "pt23", "sentence": "El lunes pasado ___ (ir/yo) al médico.",              "answer": "preterite", "verb": "fui",       "explain": "Acción puntual en día específico → indefinido." },
-  { "id": "pt24", "sentence": "De chico ___ (jugar/yo) al fútbol todos los fines de semana.", "answer": "imperfect", "verb": "jugaba", "explain": "Hábito pasado con indicador de frecuencia → imperfecto." },
-  { "id": "pt25", "sentence": "Justo cuando salía, ___ (llegar) Juan.",                                         "answer": "preterite", "verb": "llegó",      "explain": "Evento que interrumpe otra acción → indefinido." },
-  { "id": "pt26", "sentence": "El domingo Boca ___ (ganar) el superclásico de manera increíble.",               "answer": "preterite", "verb": "ganó",       "explain": "Evento completado y puntual en momento específico → indefinido." },
-  { "id": "pt27", "sentence": "Antes el barrio ___ (ser) más tranquilo, sin tanto quilombo.",                   "answer": "imperfect", "verb": "era",        "explain": "Descripción de estado/característica pasada → imperfecto." },
-  { "id": "pt28", "sentence": "Mientras ___ (festejar/nosotros) el gol, se cayó el sistema del VAR.",          "answer": "imperfect", "verb": "festejábamos","explain": "Acción continua de fondo durante otra → imperfecto." },
-  { "id": "pt29", "sentence": "De pibe siempre ___ (ir/yo) a la cancha con mi viejo.",                        "answer": "imperfect", "verb": "iba",         "explain": "Hábito pasado con indicador de costumbre → imperfecto." },
-  { "id": "pt30", "sentence": "Anoche ___ (morfar/nosotros) un asado tremendo en lo de Carlitos.",            "answer": "preterite", "verb": "morfamos",    "explain": "Evento completado en momento específico → indefinido." },
-  { "id": "pt31", "sentence": "En ese momento el pibe ___ (meter) un golazo de media cancha.",                "answer": "preterite", "verb": "metió",       "explain": "Acción puntual ocurrida en ese momento concreto → indefinido." },
-  { "id": "pt32", "sentence": "Cuando ___ (ser) chico, el Román ___ (jugar) distinto, era un fenómeno.",      "answer": "imperfect", "verb": "era / jugaba","explain": "Ambas describen estado y hábito en el pasado → imperfecto." },
-  { "id": "pt33", "sentence": "Ayer me ___ (cagar) de frío esperando el bondi en Corrientes.",               "answer": "preterite", "verb": "cagué",       "explain": "Experiencia puntual y completada ayer → indefinido." },
-  { "id": "pt34", "sentence": "El técnico siempre ___ (poner) al mismo once, sin cambiar nada.",              "answer": "imperfect", "verb": "ponía",       "explain": "Hábito/patrón repetido en el pasado → imperfecto." },
-  { "id": "pt35", "sentence": "El miércoles Boca ___ (eliminar) al River en la semifinal.",                   "answer": "preterite", "verb": "eliminó",     "explain": "Resultado concreto en fecha específica → indefinido." },
-  { "id": "pt36", "sentence": "Todos los pibes del barrio ___ (hinchar) por Boca.",                          "answer": "imperfect", "verb": "hinchabn",    "explain": "Estado/afiliación habitual en el pasado → imperfecto." },
-  { "id": "pt37", "sentence": "Ayer ___ (caer/yo) por lo de mi vieja y me hizo unos ñoquis bárbaros.",       "answer": "preterite", "verb": "caí",         "explain": "Visita puntual completada ayer → indefinido." },
-  { "id": "pt38", "sentence": "El tipo nos ___ (zarpar) con el precio de las entradas, era un robo.",         "answer": "preterite", "verb": "zarpó",       "explain": "Acción concreta y puntual → indefinido." },
-  { "id": "pt39", "sentence": "Mientras el árbitro ___ (hablar), los jugadores se empezaron a caliente.",     "answer": "imperfect", "verb": "hablaba",     "explain": "Acción de fondo durante la cual ocurre otra → imperfecto." },
-  { "id": "pt40", "sentence": "Esa noche la hinchada ___ (estar) de diez, cantó todo el partido.",           "answer": "imperfect", "verb": "estaba",      "explain": "Descripción del estado/ambiente de la hinchada → imperfecto." }
+  {
+    "id": "pt1",
+    "sentence": "Cuando era chico, ___ (vivir/yo) en Mendoza.",
+    "answer": "imperfect",
+    "verb": "vivía",
+    "explain": "Estado habitual/continuo en el pasado → imperfecto.",
+    "fill": "vivía",
+    "source": {
+      "type": "original",
+      "license": "CC BY-SA 4.0"
+    }
+  },
+  {
+    "id": "pt2",
+    "sentence": "Ayer ___ (comer/yo) una pizza enorme.",
+    "answer": "preterite",
+    "verb": "comí",
+    "explain": "Acción completada en un momento específico → indefinido.",
+    "fill": "comí",
+    "source": {
+      "type": "original",
+      "license": "CC BY-SA 4.0"
+    }
+  },
+  {
+    "id": "pt3",
+    "sentence": "Todos los veranos ___ (ir/nosotros) a la costa.",
+    "answer": "imperfect",
+    "verb": "íbamos",
+    "explain": "Acción repetida/habitual en el pasado → imperfecto.",
+    "fill": "íbamos",
+    "source": {
+      "type": "original",
+      "license": "CC BY-SA 4.0"
+    }
+  },
+  {
+    "id": "pt4",
+    "sentence": "El martes pasado ella ___ (llamar) tres veces.",
+    "answer": "preterite",
+    "verb": "llamó",
+    "explain": "Número definido de veces en el pasado → indefinido.",
+    "fill": "llamó",
+    "source": {
+      "type": "original",
+      "license": "CC BY-SA 4.0"
+    }
+  },
+  {
+    "id": "pt5",
+    "sentence": "Mientras yo ___ (estudiar), llegó tu mensaje.",
+    "answer": "imperfect",
+    "verb": "estudiaba",
+    "explain": "Acción de fondo interrumpida por otra → imperfecto.",
+    "fill": "estudiaba",
+    "source": {
+      "type": "original",
+      "license": "CC BY-SA 4.0"
+    }
+  },
+  {
+    "id": "pt6",
+    "sentence": "De repente ___ (sonar) el teléfono.",
+    "answer": "preterite",
+    "verb": "sonó",
+    "explain": "Acción puntual que interrumpe → indefinido.",
+    "fill": "sonó",
+    "source": {
+      "type": "original",
+      "license": "CC BY-SA 4.0"
+    }
+  },
+  {
+    "id": "pt7",
+    "sentence": "Antes ___ (tener/ella) pelo largo.",
+    "answer": "imperfect",
+    "verb": "tenía",
+    "explain": "Descripción de estado pasado → imperfecto.",
+    "fill": "tenía",
+    "source": {
+      "type": "original",
+      "license": "CC BY-SA 4.0"
+    }
+  },
+  {
+    "id": "pt8",
+    "sentence": "Ayer por fin ___ (terminar/yo) el proyecto.",
+    "answer": "preterite",
+    "verb": "terminé",
+    "explain": "Acción con resultado concreto en tiempo definido → indefinido.",
+    "fill": "terminé",
+    "source": {
+      "type": "original",
+      "license": "CC BY-SA 4.0"
+    }
+  },
+  {
+    "id": "pt9",
+    "sentence": "El cielo ___ (estar) nublado toda la mañana.",
+    "answer": "imperfect",
+    "verb": "estaba",
+    "explain": "Descripción de condición extendida → imperfecto.",
+    "fill": "estaba",
+    "source": {
+      "type": "original",
+      "license": "CC BY-SA 4.0"
+    }
+  },
+  {
+    "id": "pt10",
+    "sentence": "Esa noche ___ (conocer/yo) a tu hermana.",
+    "answer": "preterite",
+    "verb": "conocí",
+    "explain": "Evento específico ocurrido en un momento concreto → indefinido.",
+    "fill": "conocí",
+    "source": {
+      "type": "original",
+      "license": "CC BY-SA 4.0"
+    }
+  },
+  {
+    "id": "pt11",
+    "sentence": "Cuando ___ (ser) las 3, salimos.",
+    "answer": "imperfect",
+    "verb": "eran",
+    "explain": "La hora es siempre descripción de estado → imperfecto.",
+    "fill": "eran",
+    "source": {
+      "type": "original",
+      "license": "CC BY-SA 4.0"
+    }
+  },
+  {
+    "id": "pt12",
+    "sentence": "El año pasado ___ (viajar/nosotros) a Europa.",
+    "answer": "preterite",
+    "verb": "viajamos",
+    "explain": "Evento único y completado en período definido → indefinido.",
+    "fill": "viajamos",
+    "source": {
+      "type": "original",
+      "license": "CC BY-SA 4.0"
+    }
+  },
+  {
+    "id": "pt13",
+    "sentence": "De niña siempre ___ (querer/ella) ser actriz.",
+    "answer": "imperfect",
+    "verb": "quería",
+    "explain": "Deseo habitual/continuo en el pasado → imperfecto.",
+    "fill": "quería",
+    "source": {
+      "type": "original",
+      "license": "CC BY-SA 4.0"
+    }
+  },
+  {
+    "id": "pt14",
+    "sentence": "Ayer me ___ (llamar/él) dos veces.",
+    "answer": "preterite",
+    "verb": "llamó",
+    "explain": "Número concreto de veces en el pasado → indefinido.",
+    "fill": "llamó",
+    "source": {
+      "type": "original",
+      "license": "CC BY-SA 4.0"
+    }
+  },
+  {
+    "id": "pt15",
+    "sentence": "El local ___ (abrir) a las 9 todos los días.",
+    "answer": "imperfect",
+    "verb": "abría",
+    "explain": "Rutina/hábito pasado → imperfecto.",
+    "fill": "abría",
+    "source": {
+      "type": "original",
+      "license": "CC BY-SA 4.0"
+    }
+  },
+  {
+    "id": "pt16",
+    "sentence": "En ese momento ___ (entender/yo) todo.",
+    "answer": "preterite",
+    "verb": "entendí",
+    "explain": "Cambio de estado repentino en un momento concreto → indefinido.",
+    "fill": "entendí",
+    "source": {
+      "type": "original",
+      "license": "CC BY-SA 4.0"
+    }
+  },
+  {
+    "id": "pt17",
+    "sentence": "El departamento ___ (ser) pequeño pero cómodo.",
+    "answer": "imperfect",
+    "verb": "era",
+    "explain": "Descripción de característica pasada → imperfecto.",
+    "fill": "era",
+    "source": {
+      "type": "original",
+      "license": "CC BY-SA 4.0"
+    }
+  },
+  {
+    "id": "pt18",
+    "sentence": "Anteayer ___ (salir/nosotros) a cenar.",
+    "answer": "preterite",
+    "verb": "salimos",
+    "explain": "Evento completado en un momento específico → indefinido.",
+    "fill": "salimos",
+    "source": {
+      "type": "original",
+      "license": "CC BY-SA 4.0"
+    }
+  },
+  {
+    "id": "pt19",
+    "sentence": "Mientras ella ___ (hablar), yo tomé nota.",
+    "answer": "imperfect",
+    "verb": "hablaba",
+    "explain": "Acción continua de fondo durante otra → imperfecto.",
+    "fill": "hablaba",
+    "source": {
+      "type": "original",
+      "license": "CC BY-SA 4.0"
+    }
+  },
+  {
+    "id": "pt20",
+    "sentence": "De repente se ___ (cortar) la luz.",
+    "answer": "preterite",
+    "verb": "cortó",
+    "explain": "Evento puntual e inesperado → indefinido.",
+    "fill": "cortó",
+    "source": {
+      "type": "original",
+      "license": "CC BY-SA 4.0"
+    }
+  },
+  {
+    "id": "pt21",
+    "sentence": "Cuando ___ (tener/yo) diez años, me mudé.",
+    "answer": "imperfect",
+    "verb": "tenía",
+    "explain": "La edad es descripción de estado → imperfecto.",
+    "fill": "tenía",
+    "source": {
+      "type": "original",
+      "license": "CC BY-SA 4.0"
+    }
+  },
+  {
+    "id": "pt22",
+    "sentence": "Esa tarde ___ (llover) sin parar.",
+    "answer": "imperfect",
+    "verb": "llovía",
+    "explain": "Condición climática extendida como contexto → imperfecto.",
+    "fill": "llovía",
+    "source": {
+      "type": "original",
+      "license": "CC BY-SA 4.0"
+    }
+  },
+  {
+    "id": "pt23",
+    "sentence": "El lunes pasado ___ (ir/yo) al médico.",
+    "answer": "preterite",
+    "verb": "fui",
+    "explain": "Acción puntual en día específico → indefinido.",
+    "fill": "fui",
+    "source": {
+      "type": "original",
+      "license": "CC BY-SA 4.0"
+    }
+  },
+  {
+    "id": "pt24",
+    "sentence": "De chico ___ (jugar/yo) al fútbol todos los fines de semana.",
+    "answer": "imperfect",
+    "verb": "jugaba",
+    "explain": "Hábito pasado con indicador de frecuencia → imperfecto.",
+    "fill": "jugaba",
+    "source": {
+      "type": "original",
+      "license": "CC BY-SA 4.0"
+    }
+  },
+  {
+    "id": "pt25",
+    "sentence": "Justo cuando salía, ___ (llegar) Juan.",
+    "answer": "preterite",
+    "verb": "llegó",
+    "explain": "Evento que interrumpe otra acción → indefinido.",
+    "fill": "llegó",
+    "source": {
+      "type": "original",
+      "license": "CC BY-SA 4.0"
+    }
+  },
+  {
+    "id": "pt26",
+    "sentence": "El domingo Boca ___ (ganar) el superclásico de manera increíble.",
+    "answer": "preterite",
+    "verb": "ganó",
+    "explain": "Evento completado y puntual en momento específico → indefinido.",
+    "fill": "ganó",
+    "source": {
+      "type": "original",
+      "license": "CC BY-SA 4.0"
+    }
+  },
+  {
+    "id": "pt27",
+    "sentence": "Antes el barrio ___ (ser) más tranquilo, sin tanto quilombo.",
+    "answer": "imperfect",
+    "verb": "era",
+    "explain": "Descripción de estado/característica pasada → imperfecto.",
+    "fill": "era",
+    "source": {
+      "type": "original",
+      "license": "CC BY-SA 4.0"
+    }
+  },
+  {
+    "id": "pt28",
+    "sentence": "Mientras ___ (festejar/nosotros) el gol, se cayó el sistema del VAR.",
+    "answer": "imperfect",
+    "verb": "festejábamos",
+    "explain": "Acción continua de fondo durante otra → imperfecto.",
+    "fill": "festejábamos",
+    "source": {
+      "type": "original",
+      "license": "CC BY-SA 4.0"
+    }
+  },
+  {
+    "id": "pt29",
+    "sentence": "De pibe siempre ___ (ir/yo) a la cancha con mi viejo.",
+    "answer": "imperfect",
+    "verb": "iba",
+    "explain": "Hábito pasado con indicador de costumbre → imperfecto.",
+    "fill": "iba",
+    "source": {
+      "type": "original",
+      "license": "CC BY-SA 4.0"
+    }
+  },
+  {
+    "id": "pt30",
+    "sentence": "Anoche ___ (morfar/nosotros) un asado tremendo en lo de Carlitos.",
+    "answer": "preterite",
+    "verb": "morfamos",
+    "explain": "Evento completado en momento específico → indefinido.",
+    "fill": "morfamos",
+    "source": {
+      "type": "original",
+      "license": "CC BY-SA 4.0"
+    }
+  },
+  {
+    "id": "pt31",
+    "sentence": "En ese momento el pibe ___ (meter) un golazo de media cancha.",
+    "answer": "preterite",
+    "verb": "metió",
+    "explain": "Acción puntual ocurrida en ese momento concreto → indefinido.",
+    "fill": "metió",
+    "source": {
+      "type": "original",
+      "license": "CC BY-SA 4.0"
+    }
+  },
+  {
+    "id": "pt32",
+    "sentence": "Cuando ___ (ser) chico, Román jugaba distinto; era un fenómeno.",
+    "answer": "imperfect",
+    "verb": "era / jugaba",
+    "explain": "Ambas describen estado y hábito en el pasado → imperfecto.",
+    "fill": "era",
+    "source": {
+      "type": "original",
+      "license": "CC BY-SA 4.0"
+    }
+  },
+  {
+    "id": "pt33",
+    "sentence": "Ayer me ___ (cagar) de frío esperando el bondi en Corrientes.",
+    "answer": "preterite",
+    "verb": "cagué",
+    "explain": "Experiencia puntual y completada ayer → indefinido.",
+    "fill": "cagué",
+    "source": {
+      "type": "original",
+      "license": "CC BY-SA 4.0"
+    }
+  },
+  {
+    "id": "pt34",
+    "sentence": "El técnico siempre ___ (poner) al mismo once, sin cambiar nada.",
+    "answer": "imperfect",
+    "verb": "ponía",
+    "explain": "Hábito/patrón repetido en el pasado → imperfecto.",
+    "fill": "ponía",
+    "source": {
+      "type": "original",
+      "license": "CC BY-SA 4.0"
+    }
+  },
+  {
+    "id": "pt35",
+    "sentence": "El miércoles Boca ___ (eliminar) al River en la semifinal.",
+    "answer": "preterite",
+    "verb": "eliminó",
+    "explain": "Resultado concreto en fecha específica → indefinido.",
+    "fill": "eliminó",
+    "source": {
+      "type": "original",
+      "license": "CC BY-SA 4.0"
+    }
+  },
+  {
+    "id": "pt36",
+    "sentence": "Todos los pibes del barrio ___ (hinchar) por Boca.",
+    "answer": "imperfect",
+    "verb": "hinchaban",
+    "explain": "Estado/afiliación habitual en el pasado → imperfecto.",
+    "fill": "hinchaban",
+    "source": {
+      "type": "original",
+      "license": "CC BY-SA 4.0"
+    }
+  },
+  {
+    "id": "pt37",
+    "sentence": "Ayer ___ (caer/yo) por lo de mi vieja y me hizo unos ñoquis bárbaros.",
+    "answer": "preterite",
+    "verb": "caí",
+    "explain": "Visita puntual completada ayer → indefinido.",
+    "fill": "caí",
+    "source": {
+      "type": "original",
+      "license": "CC BY-SA 4.0"
+    }
+  },
+  {
+    "id": "pt38",
+    "sentence": "El tipo se ___ (zarpar) con el precio de las entradas; era un robo.",
+    "answer": "preterite",
+    "verb": "zarpó",
+    "explain": "Acción concreta y puntual → indefinido.",
+    "fill": "zarpó",
+    "source": {
+      "type": "original",
+      "license": "CC BY-SA 4.0"
+    }
+  },
+  {
+    "id": "pt39",
+    "sentence": "Mientras el árbitro ___ (hablar), los jugadores se empezaron a caliente.",
+    "answer": "imperfect",
+    "verb": "hablaba",
+    "explain": "Acción de fondo durante la cual ocurre otra → imperfecto.",
+    "fill": "hablaba",
+    "source": {
+      "type": "original",
+      "license": "CC BY-SA 4.0"
+    }
+  },
+  {
+    "id": "pt40",
+    "sentence": "Esa noche la hinchada ___ (estar) de diez, cantó todo el partido.",
+    "answer": "imperfect",
+    "verb": "estaba",
+    "explain": "Descripción del estado/ambiente de la hinchada → imperfecto.",
+    "fill": "estaba",
+    "source": {
+      "type": "original",
+      "license": "CC BY-SA 4.0"
+    }
+  }
 ]

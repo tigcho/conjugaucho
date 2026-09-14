@@ -1,0 +1,1131 @@
+[
+  {
+    "id": "lecturas-word-1",
+    "word": "penumbras",
+    "clue": "oscuridad parcial; hay muy poca luz",
+    "readingId": "lectura-01"
+  },
+  {
+    "id": "lecturas-word-2",
+    "word": "indómita",
+    "clue": "que no se deja controlar",
+    "readingId": "lectura-01"
+  },
+  {
+    "id": "lecturas-word-3",
+    "word": "imbuida",
+    "clue": "llena de un sentimiento o una idea",
+    "readingId": "lectura-01"
+  },
+  {
+    "id": "lecturas-word-4",
+    "word": "abismo",
+    "clue": "lugar muy profundo; acá, una sensación de sufrimiento",
+    "readingId": "lectura-01"
+  },
+  {
+    "id": "lecturas-word-5",
+    "word": "entreabierta",
+    "clue": "abierta solo un poco",
+    "readingId": "lectura-01"
+  },
+  {
+    "id": "lecturas-word-6",
+    "word": "turbio",
+    "clue": "oscuro o confuso; acá, un pasado difícil",
+    "readingId": "lectura-01"
+  },
+  {
+    "id": "lecturas-word-7",
+    "word": "rejunte",
+    "clue": "mezcla de cosas acumuladas",
+    "readingId": "lectura-01"
+  },
+  {
+    "id": "lecturas-word-8",
+    "word": "acechaban",
+    "clue": "esperaban escondidas para atacar",
+    "readingId": "lectura-01",
+    "lemma": "acechar",
+    "grammar": "imperfecto; ellas, las sombras"
+  },
+  {
+    "id": "lecturas-word-9",
+    "word": "rugió",
+    "clue": "hizo un sonido fuerte y profundo",
+    "readingId": "lectura-01",
+    "lemma": "rugir",
+    "grammar": "pretérito; algo dentro del alma"
+  },
+  {
+    "id": "lecturas-word-10",
+    "word": "desvanecía",
+    "clue": "iba desapareciendo poco a poco",
+    "readingId": "lectura-01",
+    "lemma": "desvanecer",
+    "grammar": "imperfecto; se desvanecía"
+  },
+  {
+    "id": "lecturas-word-11",
+    "word": "guillotina",
+    "clue": "máquina con una cuchilla que cae y corta",
+    "readingId": "lectura-01"
+  },
+  {
+    "id": "lecturas-word-12",
+    "word": "limbo",
+    "clue": "lugar imaginado entre dos estados, sin salida clara",
+    "readingId": "lectura-01"
+  },
+  {
+    "id": "lecturas-word-13",
+    "word": "ansiada",
+    "clue": "muy deseada",
+    "readingId": "lectura-01"
+  },
+  {
+    "id": "lecturas-word-14",
+    "word": "celo",
+    "clue": "mucho cuidado o dedicación",
+    "readingId": "lectura-02"
+  },
+  {
+    "id": "lecturas-word-15",
+    "word": "sobras",
+    "clue": "lo que queda después de usar o consumir algo",
+    "readingId": "lectura-02"
+  },
+  {
+    "id": "lecturas-word-16",
+    "word": "brisa",
+    "clue": "viento suave",
+    "readingId": "lectura-02"
+  },
+  {
+    "id": "lecturas-word-17",
+    "word": "risueños",
+    "clue": "que muestran alegría, como una sonrisa",
+    "readingId": "lectura-02"
+  },
+  {
+    "id": "lecturas-word-18",
+    "word": "fluye",
+    "clue": "se mueve de manera continua, como el agua",
+    "readingId": "lectura-03",
+    "lemma": "fluir",
+    "grammar": "presente"
+  },
+  {
+    "id": "lecturas-word-19",
+    "word": "decrece",
+    "clue": "se hace cada vez menor",
+    "readingId": "lectura-04",
+    "lemma": "decrecer",
+    "grammar": "presente"
+  },
+  {
+    "id": "lecturas-word-20",
+    "word": "resplandor",
+    "clue": "luz intensa que brilla",
+    "readingId": "lectura-04"
+  },
+  {
+    "id": "lecturas-word-21",
+    "word": "efimero",
+    "clue": "que dura muy poco; se escribe «efímero»",
+    "readingId": "lectura-04"
+  },
+  {
+    "id": "lecturas-word-22",
+    "word": "latido",
+    "clue": "cada golpe que da el corazón",
+    "readingId": "lectura-05"
+  },
+  {
+    "id": "lecturas-word-23",
+    "word": "tentación",
+    "clue": "ganas de hacer algo que cuesta resistir",
+    "readingId": "lectura-05"
+  },
+  {
+    "id": "lecturas-word-24",
+    "word": "eclipsada",
+    "clue": "tapada u oscurecida por otra cosa",
+    "readingId": "lectura-05"
+  },
+  {
+    "id": "lecturas-word-25",
+    "word": "faro",
+    "clue": "torre con una luz que sirve de guía",
+    "readingId": "lectura-06"
+  },
+  {
+    "id": "lecturas-word-26",
+    "word": "encadenada",
+    "clue": "atada con cadenas, sin libertad",
+    "readingId": "lectura-06"
+  },
+  {
+    "id": "lecturas-word-27",
+    "word": "lapicera",
+    "clue": "objeto con tinta que usás para escribir",
+    "readingId": "lectura-07"
+  },
+  {
+    "id": "lecturas-word-28",
+    "word": "senda",
+    "clue": "camino pequeño; también, una dirección en la vida",
+    "readingId": "lectura-07"
+  },
+  {
+    "id": "lecturas-word-29",
+    "word": "refugio",
+    "clue": "lugar donde podés sentirte a salvo",
+    "readingId": "lectura-07"
+  },
+  {
+    "id": "lecturas-word-30",
+    "word": "brecha",
+    "clue": "abertura o espacio entre dos cosas",
+    "readingId": "lectura-07"
+  },
+  {
+    "id": "lecturas-word-31",
+    "word": "desenlace",
+    "clue": "parte final de una historia",
+    "readingId": "lectura-07"
+  },
+  {
+    "id": "lecturas-word-32",
+    "word": "macabro",
+    "clue": "relacionado con la muerte y que da miedo",
+    "readingId": "lectura-08"
+  },
+  {
+    "id": "lecturas-word-33",
+    "word": "títeres",
+    "clue": "muñecos movidos por alguien; acá, personas controladas",
+    "readingId": "lectura-08"
+  },
+  {
+    "id": "lecturas-word-34",
+    "word": "repuesto",
+    "clue": "pieza que reemplaza a otra",
+    "readingId": "lectura-08"
+  },
+  {
+    "id": "lecturas-word-35",
+    "word": "poniente",
+    "clue": "lugar por donde se pone el sol: el oeste",
+    "readingId": "lectura-09"
+  },
+  {
+    "id": "lecturas-word-36",
+    "word": "matiz",
+    "clue": "pequeña diferencia de color o de significado",
+    "readingId": "lectura-10"
+  },
+  {
+    "id": "lecturas-word-37",
+    "word": "lazos",
+    "clue": "vínculos que unen a las personas",
+    "readingId": "lectura-10"
+  },
+  {
+    "id": "lecturas-word-38",
+    "word": "nostalgia",
+    "clue": "tristeza al recordar algo querido que ya pasó",
+    "readingId": "lectura-10"
+  },
+  {
+    "id": "lecturas-word-39",
+    "word": "anécdota",
+    "clue": "relato breve de algo que pasó",
+    "readingId": "lectura-11"
+  },
+  {
+    "id": "lecturas-word-40",
+    "word": "susurro",
+    "clue": "voz o sonido muy bajo",
+    "readingId": "lectura-19"
+  },
+  {
+    "id": "lecturas-word-41",
+    "word": "ocaso",
+    "clue": "momento en que se pone el sol",
+    "readingId": "lectura-12"
+  },
+  {
+    "id": "lecturas-word-42",
+    "word": "colmando",
+    "clue": "llenando hasta el límite",
+    "readingId": "lectura-13",
+    "lemma": "colmar",
+    "grammar": "gerundio"
+  },
+  {
+    "id": "lecturas-word-43",
+    "word": "retazos",
+    "clue": "pedazos pequeños; acá, partes de un recuerdo",
+    "readingId": "lectura-15"
+  },
+  {
+    "id": "lecturas-word-44",
+    "word": "anciano",
+    "clue": "persona de mucha edad",
+    "readingId": "lectura-18"
+  },
+  {
+    "id": "lecturas-word-45",
+    "word": "hacinados",
+    "clue": "amontonados en un espacio demasiado pequeño",
+    "readingId": "lectura-24"
+  },
+  {
+    "id": "lecturas-word-46",
+    "word": "enlatados",
+    "clue": "guardados en latas; acá, presentados como productos iguales",
+    "readingId": "lectura-24"
+  },
+  {
+    "id": "lecturas-word-47",
+    "word": "eslabones",
+    "clue": "piezas que forman una cadena",
+    "readingId": "lectura-24"
+  },
+  {
+    "id": "lecturas-word-48",
+    "word": "puñal",
+    "clue": "arma corta con una hoja afilada",
+    "readingId": "lectura-24"
+  },
+  {
+    "id": "lecturas-word-49",
+    "word": "palidece",
+    "clue": "pierde color o fuerza",
+    "readingId": "lectura-26",
+    "lemma": "palidecer",
+    "grammar": "presente"
+  },
+  {
+    "id": "lecturas-word-50",
+    "word": "lamento",
+    "clue": "expresión de tristeza o dolor",
+    "readingId": "lectura-29"
+  },
+  {
+    "id": "lecturas-word-51",
+    "word": "incisivos",
+    "clue": "que cortan o penetran con fuerza",
+    "readingId": "lectura-29"
+  },
+  {
+    "id": "lecturas-word-52",
+    "word": "estacas",
+    "clue": "palos puntiagudos que se clavan en la tierra",
+    "readingId": "lectura-29"
+  },
+  {
+    "id": "lecturas-word-53",
+    "word": "vestiduras",
+    "clue": "ropa que cubre el cuerpo",
+    "readingId": "lectura-30"
+  },
+  {
+    "id": "lecturas-word-54",
+    "word": "legado",
+    "clue": "lo que una persona deja a quienes vienen después",
+    "readingId": "lectura-31"
+  },
+  {
+    "id": "lecturas-word-55",
+    "word": "huella",
+    "clue": "marca que algo o alguien deja",
+    "readingId": "lectura-31"
+  },
+  {
+    "id": "lecturas-word-56",
+    "word": "paradoja",
+    "clue": "idea que parece contradecirse",
+    "readingId": "lectura-31"
+  },
+  {
+    "id": "lecturas-word-57",
+    "word": "llevadera",
+    "clue": "que resulta más fácil de soportar",
+    "readingId": "lectura-31"
+  },
+  {
+    "id": "lecturas-word-58",
+    "word": "perdurar",
+    "clue": "seguir existiendo durante mucho tiempo",
+    "readingId": "lectura-31",
+    "lemma": "perdurar",
+    "grammar": "infinitivo"
+  },
+  {
+    "id": "lecturas-word-59",
+    "word": "arrugues",
+    "clue": "dobles o aplastes el papel; también puede sugerir que no te rindas",
+    "readingId": "lectura-36",
+    "lemma": "arrugar",
+    "grammar": "subjuntivo; nunca arrugues es una indicación negativa"
+  },
+  {
+    "id": "lecturas-word-60",
+    "word": "temibles",
+    "clue": "que dan mucho miedo",
+    "readingId": "lectura-01"
+  },
+  {
+    "id": "lecturas-word-61",
+    "word": "furia",
+    "clue": "enojo muy fuerte",
+    "readingId": "lectura-01"
+  },
+  {
+    "id": "lecturas-word-62",
+    "word": "desesperación",
+    "clue": "sensación de no encontrar una salida a un problema",
+    "readingId": "lectura-01"
+  },
+  {
+    "id": "lecturas-word-63",
+    "word": "repleto",
+    "clue": "muy lleno",
+    "readingId": "lectura-01"
+  },
+  {
+    "id": "lecturas-word-64",
+    "word": "alma",
+    "clue": "parte de una persona que se relaciona con lo que siente y piensa",
+    "readingId": "lectura-01"
+  },
+  {
+    "id": "lecturas-word-65",
+    "word": "rostro",
+    "clue": "cara de una persona",
+    "readingId": "lectura-01"
+  },
+  {
+    "id": "lecturas-word-66",
+    "word": "ira",
+    "clue": "enojo muy fuerte",
+    "readingId": "lectura-01"
+  },
+  {
+    "id": "lecturas-word-67",
+    "word": "oculta",
+    "clue": "escondida, que no se ve",
+    "readingId": "lectura-01"
+  },
+  {
+    "id": "lecturas-word-68",
+    "word": "eterna",
+    "clue": "que no termina nunca",
+    "readingId": "lectura-01"
+  },
+  {
+    "id": "lecturas-word-69",
+    "word": "destino",
+    "clue": "lo que le pasa o le pasará a una persona",
+    "readingId": "lectura-02"
+  },
+  {
+    "id": "lecturas-word-70",
+    "word": "suelo",
+    "clue": "superficie sobre la que caminamos",
+    "readingId": "lectura-03"
+  },
+  {
+    "id": "lecturas-word-71",
+    "word": "espiral",
+    "clue": "forma que da vueltas alrededor de un punto",
+    "readingId": "lectura-03"
+  },
+  {
+    "id": "lecturas-word-72",
+    "word": "juventud",
+    "clue": "etapa de la vida en la que una persona es joven",
+    "readingId": "lectura-04"
+  },
+  {
+    "id": "lecturas-word-73",
+    "word": "restantes",
+    "clue": "que todavía quedan",
+    "readingId": "lectura-04"
+  },
+  {
+    "id": "lecturas-word-74",
+    "word": "trampa",
+    "clue": "engaño que hace que alguien caiga en una situación difícil",
+    "readingId": "lectura-05"
+  },
+  {
+    "id": "lecturas-word-75",
+    "word": "jamás",
+    "clue": "nunca",
+    "readingId": "lectura-06"
+  },
+  {
+    "id": "lecturas-word-76",
+    "word": "cabellos",
+    "clue": "pelos de la cabeza",
+    "readingId": "lectura-06"
+  },
+  {
+    "id": "lecturas-word-77",
+    "word": "nave",
+    "clue": "vehículo para viajar por el agua o por el espacio",
+    "readingId": "lectura-07"
+  },
+  {
+    "id": "lecturas-word-78",
+    "word": "protagónico",
+    "clue": "papel principal en una historia o una obra",
+    "readingId": "lectura-08"
+  },
+  {
+    "id": "lecturas-word-79",
+    "word": "a salvo",
+    "clue": "fuera de peligro",
+    "readingId": "lectura-09"
+  },
+  {
+    "id": "lecturas-word-80",
+    "word": "aprendiz",
+    "clue": "persona que está aprendiendo",
+    "readingId": "lectura-10"
+  },
+  {
+    "id": "lecturas-word-81",
+    "word": "escaso",
+    "clue": "que hay en poca cantidad",
+    "readingId": "lectura-10"
+  },
+  {
+    "id": "lecturas-word-82",
+    "word": "familiar",
+    "clue": "conocido, que no resulta extraño",
+    "readingId": "lectura-11"
+  },
+  {
+    "id": "lecturas-word-83",
+    "word": "amanecer",
+    "clue": "momento en que empieza a salir la luz del día",
+    "readingId": "lectura-12"
+  },
+  {
+    "id": "lecturas-word-84",
+    "word": "heridas",
+    "clue": "partes del cuerpo lastimadas",
+    "readingId": "lectura-13"
+  },
+  {
+    "id": "lecturas-word-85",
+    "word": "en vano",
+    "clue": "sin conseguir el resultado que se busca",
+    "readingId": "lectura-13"
+  },
+  {
+    "id": "lecturas-word-86",
+    "word": "caprichosa",
+    "clue": "que cambia de deseo o actúa sin una razón clara",
+    "readingId": "lectura-14"
+  },
+  {
+    "id": "lecturas-word-87",
+    "word": "versos",
+    "clue": "líneas de un poema",
+    "readingId": "lectura-15"
+  },
+  {
+    "id": "lecturas-word-88",
+    "word": "importa",
+    "clue": "tiene valor para alguien; acá: la persona que más querés",
+    "readingId": "lectura-16",
+    "lemma": "importar"
+  },
+  {
+    "id": "lecturas-word-89",
+    "word": "sabio",
+    "clue": "que sabe mucho y comprende las cosas",
+    "readingId": "lectura-18"
+  },
+  {
+    "id": "lecturas-word-90",
+    "word": "infantil",
+    "clue": "relacionado con los niños o su manera de ser",
+    "readingId": "lectura-18"
+  },
+  {
+    "id": "lecturas-word-91",
+    "word": "actos",
+    "clue": "cosas que una persona hace",
+    "readingId": "lectura-19"
+  },
+  {
+    "id": "lecturas-word-92",
+    "word": "significa",
+    "clue": "quiere decir",
+    "readingId": "lectura-20",
+    "lemma": "significar"
+  },
+  {
+    "id": "lecturas-word-93",
+    "word": "dudarlo",
+    "clue": "no estar seguro de eso; dudar + lo",
+    "readingId": "lectura-21",
+    "lemma": "dudar"
+  },
+  {
+    "id": "lecturas-word-94",
+    "word": "faros",
+    "clue": "torres con luces que orientan; acá, personas o cosas que te guían",
+    "readingId": "lectura-22"
+  },
+  {
+    "id": "lecturas-word-95",
+    "word": "llamas",
+    "clue": "partes del fuego que dan luz y calor",
+    "readingId": "lectura-23"
+  },
+  {
+    "id": "lecturas-word-96",
+    "word": "cenizas",
+    "clue": "polvo que queda después de quemar algo",
+    "readingId": "lectura-23"
+  },
+  {
+    "id": "lecturas-word-97",
+    "word": "semillas",
+    "clue": "partes de una planta de las que pueden crecer plantas nuevas",
+    "readingId": "lectura-23"
+  },
+  {
+    "id": "lecturas-word-98",
+    "word": "con la miel en los labios",
+    "clue": "con ganas de algo bueno que parece cerca pero no se consigue",
+    "readingId": "lectura-24"
+  },
+  {
+    "id": "lecturas-word-99",
+    "word": "vestuario",
+    "clue": "ropa de los personajes de una obra",
+    "readingId": "lectura-24"
+  },
+  {
+    "id": "lecturas-word-100",
+    "word": "pedazos",
+    "clue": "partes de algo que se rompió",
+    "readingId": "lectura-25"
+  },
+  {
+    "id": "lecturas-word-101",
+    "word": "ciclones",
+    "clue": "tormentas con vientos muy fuertes que giran",
+    "readingId": "lectura-25"
+  },
+  {
+    "id": "lecturas-word-102",
+    "word": "hoja",
+    "clue": "cada pieza de papel; también puede ser parte de una planta",
+    "readingId": "lectura-26"
+  },
+  {
+    "id": "lecturas-word-103",
+    "word": "nido",
+    "clue": "lugar que construyen los pájaros para vivir y poner huevos",
+    "readingId": "lectura-27"
+  },
+  {
+    "id": "lecturas-word-104",
+    "word": "fábulas",
+    "clue": "historias breves que enseñan algo, a menudo con animales",
+    "readingId": "lectura-28"
+  },
+  {
+    "id": "lecturas-word-105",
+    "word": "leyendas",
+    "clue": "historias tradicionales que mezclan hechos e imaginación",
+    "readingId": "lectura-28"
+  },
+  {
+    "id": "lecturas-word-106",
+    "word": "filosos",
+    "clue": "que tienen un borde capaz de cortar",
+    "readingId": "lectura-29"
+  },
+  {
+    "id": "lecturas-word-107",
+    "word": "almohada",
+    "clue": "objeto blando donde apoyás la cabeza para dormir",
+    "readingId": "lectura-30"
+  },
+  {
+    "id": "lecturas-word-108",
+    "word": "testigo",
+    "clue": "persona que ve lo que pasa",
+    "readingId": "lectura-30"
+  },
+  {
+    "id": "lecturas-word-109",
+    "word": "anónimas",
+    "clue": "cuyos nombres no se conocen",
+    "readingId": "lectura-31"
+  },
+  {
+    "id": "lecturas-word-110",
+    "word": "consecuencia",
+    "clue": "lo que pasa como resultado de una acción",
+    "readingId": "lectura-31"
+  },
+  {
+    "id": "lecturas-word-111",
+    "word": "intento",
+    "clue": "acción de tratar de conseguir algo",
+    "readingId": "lectura-32"
+  },
+  {
+    "id": "lecturas-word-112",
+    "word": "espejo",
+    "clue": "objeto en el que podés ver tu imagen",
+    "readingId": "lectura-33"
+  },
+  {
+    "id": "lecturas-word-113",
+    "word": "ala",
+    "clue": "parte del cuerpo que usan las aves para volar",
+    "readingId": "lectura-34"
+  },
+  {
+    "id": "lecturas-word-114",
+    "word": "reflejo",
+    "clue": "imagen que aparece en un espejo o en el agua",
+    "readingId": "lectura-34"
+  },
+  {
+    "id": "lecturas-word-115",
+    "word": "arrastra",
+    "readingId": "lectura-01",
+    "clue": "se mueve por el suelo sin levantarse",
+    "lemma": "arrastrar",
+    "grammar": "presente; él/ella"
+  },
+  {
+    "id": "lecturas-word-116",
+    "word": "representaba",
+    "readingId": "lectura-01",
+    "clue": "mostraba o expresaba algo",
+    "lemma": "representar",
+    "grammar": "imperfecto; una acción o estado del pasado"
+  },
+  {
+    "id": "lecturas-word-117",
+    "word": "lograba",
+    "readingId": "lectura-01",
+    "clue": "conseguía hacer algo",
+    "lemma": "lograr",
+    "grammar": "imperfecto"
+  },
+  {
+    "id": "lecturas-word-118",
+    "word": "arrancarla",
+    "readingId": "lectura-01",
+    "clue": "quitarla con fuerza",
+    "lemma": "arrancar",
+    "grammar": "infinitivo + la; la máscara"
+  },
+  {
+    "id": "lecturas-word-119",
+    "word": "congelando",
+    "readingId": "lectura-01",
+    "clue": "dejando inmóvil, como convertido en hielo",
+    "lemma": "congelar",
+    "grammar": "gerundio; lo estaba congelando"
+  },
+  {
+    "id": "lecturas-word-120",
+    "word": "recorrer",
+    "readingId": "lectura-01",
+    "clue": "pasar por un camino o lugar",
+    "lemma": "recorrer",
+    "grammar": "infinitivo"
+  },
+  {
+    "id": "lecturas-word-121",
+    "word": "seas",
+    "readingId": "lectura-02",
+    "clue": "existas o estés de cierta manera",
+    "lemma": "ser",
+    "grammar": "subjuntivo; tú o vos"
+  },
+  {
+    "id": "lecturas-word-122",
+    "word": "acaricies",
+    "readingId": "lectura-02",
+    "clue": "toques con cariño; acá, cuides con amor",
+    "lemma": "acariciar",
+    "grammar": "subjuntivo; tú o vos"
+  },
+  {
+    "id": "lecturas-word-123",
+    "word": "sentiré",
+    "readingId": "lectura-02",
+    "clue": "voy a tener una sensación o emoción",
+    "lemma": "sentir",
+    "grammar": "futuro; yo"
+  },
+  {
+    "id": "lecturas-word-124",
+    "word": "caigas",
+    "readingId": "lectura-02",
+    "clue": "vayas hacia abajo; acá, vuelvas a reír",
+    "lemma": "caer",
+    "grammar": "subjuntivo; tú o vos"
+  },
+  {
+    "id": "lecturas-word-125",
+    "word": "crecerá",
+    "readingId": "lectura-03",
+    "clue": "se hará más grande o se desarrollará",
+    "lemma": "crecer",
+    "grammar": "futuro"
+  },
+  {
+    "id": "lecturas-word-126",
+    "word": "respirará",
+    "readingId": "lectura-03",
+    "clue": "tomará y soltará aire",
+    "lemma": "respirar",
+    "grammar": "futuro"
+  },
+  {
+    "id": "lecturas-word-127",
+    "word": "observa",
+    "readingId": "lectura-03",
+    "clue": "mira con atención",
+    "lemma": "observar",
+    "grammar": "presente"
+  },
+  {
+    "id": "lecturas-word-128",
+    "word": "florece",
+    "readingId": "lectura-04",
+    "clue": "da flores; también, crece o se desarrolla",
+    "lemma": "florecer",
+    "grammar": "presente"
+  },
+  {
+    "id": "lecturas-word-129",
+    "word": "extraño",
+    "readingId": "lectura-05",
+    "clue": "siento la falta de algo o alguien",
+    "lemma": "extrañar",
+    "grammar": "presente; yo"
+  },
+  {
+    "id": "lecturas-word-130",
+    "word": "recobro",
+    "readingId": "lectura-05",
+    "clue": "vuelvo a tener algo que había perdido",
+    "lemma": "recobrar",
+    "grammar": "presente; yo"
+  },
+  {
+    "id": "lecturas-word-131",
+    "word": "reza",
+    "readingId": "lectura-06",
+    "clue": "habla con Dios o dice una oración",
+    "lemma": "rezar",
+    "grammar": "presente"
+  },
+  {
+    "id": "lecturas-word-132",
+    "word": "deseaba",
+    "readingId": "lectura-06",
+    "clue": "quería que algo pasara",
+    "lemma": "desear",
+    "grammar": "imperfecto"
+  },
+  {
+    "id": "lecturas-word-133",
+    "word": "reposar",
+    "readingId": "lectura-07",
+    "clue": "descansar",
+    "lemma": "reposar",
+    "grammar": "infinitivo"
+  },
+  {
+    "id": "lecturas-word-134",
+    "word": "confesemos",
+    "readingId": "lectura-08",
+    "clue": "digamos algo que no queríamos admitir",
+    "lemma": "confesar",
+    "grammar": "subjuntivo; nosotros, como invitación"
+  },
+  {
+    "id": "lecturas-word-135",
+    "word": "amenaza",
+    "readingId": "lectura-09",
+    "clue": "anuncia o hace temer que algo va a pasar",
+    "lemma": "amenazar",
+    "grammar": "presente"
+  },
+  {
+    "id": "lecturas-word-136",
+    "word": "estrechaba",
+    "readingId": "lectura-10",
+    "clue": "hacía más cercanos los vínculos",
+    "lemma": "estrechar",
+    "grammar": "imperfecto"
+  },
+  {
+    "id": "lecturas-word-137",
+    "word": "recuperarlo",
+    "readingId": "lectura-10",
+    "clue": "volver a tenerlo",
+    "lemma": "recuperar",
+    "grammar": "infinitivo + lo; el tiempo"
+  },
+  {
+    "id": "lecturas-word-138",
+    "word": "modifique",
+    "readingId": "lectura-11",
+    "clue": "cambie",
+    "lemma": "modificar",
+    "grammar": "subjuntivo; no quiere que su espacio cambie"
+  },
+  {
+    "id": "lecturas-word-139",
+    "word": "susurró",
+    "readingId": "lectura-12",
+    "clue": "dijo algo en voz muy baja",
+    "lemma": "susurrar",
+    "grammar": "pretérito"
+  },
+  {
+    "id": "lecturas-word-140",
+    "word": "respondí",
+    "readingId": "lectura-12",
+    "clue": "contesté",
+    "lemma": "responder",
+    "grammar": "pretérito; yo"
+  },
+  {
+    "id": "lecturas-word-141",
+    "word": "resistir",
+    "readingId": "lectura-13",
+    "clue": "seguir firme ante algo difícil",
+    "lemma": "resistir",
+    "grammar": "infinitivo"
+  },
+  {
+    "id": "lecturas-word-142",
+    "word": "escapar",
+    "readingId": "lectura-13",
+    "clue": "salir de un peligro o de un encierro",
+    "lemma": "escapar",
+    "grammar": "infinitivo"
+  },
+  {
+    "id": "lecturas-word-143",
+    "word": "mantener",
+    "readingId": "lectura-14",
+    "clue": "hacer que algo siga igual",
+    "lemma": "mantener",
+    "grammar": "infinitivo"
+  },
+  {
+    "id": "lecturas-word-144",
+    "word": "escribe",
+    "readingId": "lectura-16",
+    "clue": "poné tus ideas en palabras escritas",
+    "lemma": "escribir",
+    "grammar": "imperativo de tú; con vos: escribí"
+  },
+  {
+    "id": "lecturas-word-145",
+    "word": "lee",
+    "readingId": "lectura-17",
+    "clue": "mirá y comprendé las palabras de un texto",
+    "lemma": "leer",
+    "grammar": "imperativo de tú; con vos: leé"
+  },
+  {
+    "id": "lecturas-word-146",
+    "word": "acompaña",
+    "readingId": "lectura-19",
+    "clue": "está con vos, no te deja solo",
+    "lemma": "acompañar",
+    "grammar": "presente"
+  },
+  {
+    "id": "lecturas-word-147",
+    "word": "daña",
+    "readingId": "lectura-19",
+    "clue": "hace mal o lastima",
+    "lemma": "dañar",
+    "grammar": "presente"
+  },
+  {
+    "id": "lecturas-word-148",
+    "word": "haces",
+    "readingId": "lectura-21",
+    "clue": "realizás una acción",
+    "lemma": "hacer",
+    "grammar": "presente de tú; con vos: hacés"
+  },
+  {
+    "id": "lecturas-word-149",
+    "word": "posan",
+    "readingId": "lectura-22",
+    "clue": "colocan o apoyan algo; acá, dirigen su luz",
+    "lemma": "posar",
+    "grammar": "presente; ellos, los faros"
+  },
+  {
+    "id": "lecturas-word-150",
+    "word": "plantando",
+    "readingId": "lectura-23",
+    "clue": "poniendo semillas o plantas en la tierra",
+    "lemma": "plantar",
+    "grammar": "gerundio; sigues plantando"
+  },
+  {
+    "id": "lecturas-word-151",
+    "word": "pertenece",
+    "readingId": "lectura-24",
+    "clue": "es de alguien o de algo",
+    "lemma": "pertenecer",
+    "grammar": "presente"
+  },
+  {
+    "id": "lecturas-word-152",
+    "word": "manejan",
+    "readingId": "lectura-24",
+    "clue": "controlan o dirigen",
+    "lemma": "manejar",
+    "grammar": "presente; ellos"
+  },
+  {
+    "id": "lecturas-word-153",
+    "word": "rompiendo",
+    "readingId": "lectura-25",
+    "clue": "haciendo que algo se separe en pedazos",
+    "lemma": "romper",
+    "grammar": "gerundio"
+  },
+  {
+    "id": "lecturas-word-154",
+    "word": "escupe",
+    "readingId": "lectura-26",
+    "clue": "saca algo por la boca; acá, la máquina expulsa papel",
+    "lemma": "escupir",
+    "grammar": "presente"
+  },
+  {
+    "id": "lecturas-word-155",
+    "word": "desean",
+    "readingId": "lectura-27",
+    "clue": "quieren algo",
+    "lemma": "desear",
+    "grammar": "presente; ellos"
+  },
+  {
+    "id": "lecturas-word-156",
+    "word": "guardan",
+    "readingId": "lectura-28",
+    "clue": "ponen algo en un lugar para conservarlo",
+    "lemma": "guardar",
+    "grammar": "presente; se guardan"
+  },
+  {
+    "id": "lecturas-word-157",
+    "word": "sangran",
+    "readingId": "lectura-29",
+    "clue": "pierden sangre",
+    "lemma": "sangrar",
+    "grammar": "presente; ellos"
+  },
+  {
+    "id": "lecturas-word-158",
+    "word": "rasgándome",
+    "readingId": "lectura-30",
+    "clue": "rompiendo mi ropa; imagen de mucha angustia",
+    "lemma": "rasgar",
+    "grammar": "gerundio + me"
+  },
+  {
+    "id": "lecturas-word-159",
+    "word": "brindado",
+    "readingId": "lectura-31",
+    "clue": "dado u ofrecido",
+    "lemma": "brindar",
+    "grammar": "participio; han brindado"
+  },
+  {
+    "id": "lecturas-word-160",
+    "word": "reflexionar",
+    "readingId": "lectura-31",
+    "clue": "pensar con atención sobre algo",
+    "lemma": "reflexionar",
+    "grammar": "infinitivo"
+  },
+  {
+    "id": "lecturas-word-161",
+    "word": "vengan",
+    "readingId": "lectura-31",
+    "clue": "lleguen",
+    "lemma": "venir",
+    "grammar": "subjuntivo; los que lleguen después"
+  },
+  {
+    "id": "lecturas-word-162",
+    "word": "afrontarlo",
+    "readingId": "lectura-31",
+    "clue": "aceptarlo y hacerle frente",
+    "lemma": "afrontar",
+    "grammar": "infinitivo + lo; el papel que elegís"
+  },
+  {
+    "id": "lecturas-word-163",
+    "word": "quiero",
+    "readingId": "lectura-32",
+    "clue": "tengo ganas o deseo algo",
+    "lemma": "querer",
+    "grammar": "presente; yo"
+  },
+  {
+    "id": "lecturas-word-164",
+    "word": "late",
+    "readingId": "lectura-33",
+    "clue": "da golpes, como el corazón",
+    "lemma": "latir",
+    "grammar": "presente"
+  },
+  {
+    "id": "lecturas-word-165",
+    "word": "refleja",
+    "readingId": "lectura-33",
+    "clue": "muestra una imagen",
+    "lemma": "reflejar",
+    "grammar": "presente"
+  },
+  {
+    "id": "lecturas-word-166",
+    "word": "perdió",
+    "readingId": "lectura-34",
+    "clue": "dejó de tener algo",
+    "lemma": "perder",
+    "grammar": "pretérito"
+  },
+  {
+    "id": "lecturas-word-167",
+    "word": "brillará",
+    "readingId": "lectura-35",
+    "clue": "dará luz; también, se destacará",
+    "lemma": "brillar",
+    "grammar": "futuro"
+  }
+]
