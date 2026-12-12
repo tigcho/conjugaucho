@@ -2,6 +2,7 @@ import { useEffect, useId, useRef, useState } from 'react';
 import { createPortal } from 'react-dom';
 import { annotateReading, paraphrases, readings } from './lib/readings';
 import './ReadingRoom.css';
+import Pronunciation from './Pronunciation';
 
 function ExplainedWord({ text, gloss }) {
   const [open, setOpen] = useState(false);
@@ -67,7 +68,7 @@ function ExplainedWord({ text, gloss }) {
       </span>, container)}</>;
 }
 
-export default function ReadingRoom() {
+export default function ReadingRoom({ practiceOptions = [], onPractice }) {
   const [showParaphrases, setShowParaphrases] = useState(false);
   const [selected, setSelected] = useState(() => {
     try { return sessionStorage.getItem('conjugaucho:reading') ?? readings[0].id; } catch { return readings[0].id; }
@@ -96,23 +97,31 @@ export default function ReadingRoom() {
         </select>
         <button type="button" className="reading-step" aria-label="Texto siguiente" onClick={() => step(1)}>›</button>
       </div>
+      <p className="reading-length">{reading.blocks.join(" ").trim().split(/\s+/).length} palabras · {Math.max(1, Math.ceil(reading.blocks.join(" ").trim().split(/\s+/).length / 150))} min de lectura</p>
     </div>
     <div className="reading-help">
+      <p className="reading-gloss-help">Elegí una palabra subrayada para ver su significado.</p>
       <label><input type="checkbox" checked={showParaphrases} onChange={e => setShowParaphrases(e.target.checked)} /> Mostrar versión sencilla</label>
-      <p>Leé cada parte en un español más simple. Es una interpretación para ayudarte, no una explicación única del poema.</p>
     </div>
     <article id="reading-text" className="reading-text" key={reading.id}
       aria-labelledby={reading.untitled ? undefined : 'reading-title'} aria-label={reading.untitled ? reading.title : undefined}>
       {!reading.untitled && <h2 id="reading-title">{reading.title}</h2>}
+      <Pronunciation audioId={`reading:${reading.id}`} text={reading.blocks.join('\n\n')} label="Escuchar texto completo" />
       {annotateReading(reading.blocks).map((parts, i) => <div className="reading-passage" key={i}>
         <p>{parts.map((part, j) => part.gloss
           ? <ExplainedWord key={j} {...part} /> : part.text)}</p>
+        {reading.blocks.length > 1 && <Pronunciation audioId={`reading:${reading.id}:passage:${i}`} text={reading.blocks[i]} label={`Escuchar parte ${i + 1}`} />}
         {showParaphrases && <aside className="reading-paraphrase" aria-label={`Versión sencilla, parte ${i + 1}`}>
           <ParaphraseHeading>En palabras simples</ParaphraseHeading><p>{paraphrases[reading.id][i]}</p>
         </aside>}
       </div>)}
     </article>
     <footer className="reading-footer">
+      {onPractice && <section className="reading-practice" aria-labelledby="reading-practice-title">
+        <h2 id="reading-practice-title">De la lectura a la práctica</h2>
+        <p>Leer no cambia tu progreso. Estos ejercicios usan palabras y verbos de toda la colección.</p>
+        <div className="reading-practice-actions">{practiceOptions.map(track => <button key={track.id} className="secondary-disclosure" onClick={() => onPractice(track)}>{track.ready ? `Practicar ${track.label} de la colección` : `Ver progreso de ${track.label}`}</button>)}</div>
+      </section>}
       <div className="reading-next"><span>{index + 1} de {readings.length} textos</span>
         <button className="secondary-disclosure" onClick={advance}>{index < readings.length - 1 ? 'Siguiente texto' : 'Volver al primer texto'}</button>
       </div>

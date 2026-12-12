@@ -4,6 +4,7 @@
   "version": "0.0.0",
   "type": "module",
   "scripts": {
+    "audio:generate": "node scripts/generate-audio.mjs",
     "dev": "vite",
     "build": "vite build",
     "lint": "eslint .",

@@ -1,6 +1,5 @@
 import { test, expect } from '@playwright/test';
 import AxeBuilder from '@axe-core/playwright';
-import { mkdir } from 'node:fs/promises';
 
 test('reading collection, accessible glosses and simpler versions', async ({ page }) => {
   await page.goto('./');
@@ -8,6 +7,7 @@ test('reading collection, accessible glosses and simpler versions', async ({ pag
   await expect(page.locator('#reading-selection option')).toHaveCount(36);
   await expect(page.locator('#reading-title')).toHaveCount(0);
   await expect(page.getByRole('button', { name: 'Aprender', exact: true })).toHaveCount(0);
+  await expect(page.getByRole('button', { name: /^Escuchar parte/ })).toHaveCount(2);
   const original = await page.locator('.reading-passage > p').allTextContents();
   await page.getByLabel('Mostrar versión sencilla').check();
   await expect(page.locator('.reading-paraphrase')).toHaveCount(2);
@@ -31,6 +31,8 @@ test('reading collection, accessible glosses and simpler versions', async ({ pag
   await page.getByLabel('Elegí un texto').selectOption('lectura-02');
   await expect(page.getByRole('heading', { name: 'Partes', exact: true })).toBeVisible();
   await expect(page.locator('.reading-paraphrase')).toHaveCount(1);
+  await expect(page.getByRole('button', { name: /^Escuchar parte/ })).toHaveCount(0);
+  await expect(page.getByRole('button', { name: 'Escuchar texto completo', exact: true })).toHaveCount(1);
   await expect(page.locator('.reading-paraphrase')).toContainText('Vos cuidás tu vida');
   await page.getByLabel('Mostrar versión sencilla').uncheck();
   await expect(page.locator('.reading-paraphrase')).toHaveCount(0);
@@ -38,15 +40,18 @@ test('reading collection, accessible glosses and simpler versions', async ({ pag
   await expect(page.getByRole('heading', { name: 'Partes', exact: true })).toBeVisible();
   await expect(page.locator('.reading-intro')).toHaveText('LecturasPoemas y microcuentos · MatiGodot');
   await expect(page.getByRole('link', { name: 'MatiGodot en Instagram' })).toHaveAttribute('href', 'https://www.instagram.com/matigodot/');
-  await expect(page.locator('.reading-footer')).toHaveText('2 de 36 textosSiguiente texto');
+  await expect(page.locator('.reading-next')).toHaveText('2 de 36 textosSiguiente texto');
+  await expect(page.getByRole('button', { name: 'Practicar palabras de la colección' })).toBeVisible();
   await page.getByLabel('Elegí un texto').selectOption('lectura-16');
   await expect(page.locator('#reading-title')).toHaveCount(0);
   await expect(page.locator('#reading-selection option:checked')).toContainText('Escribe como si');
   await expect(page.locator('.reading-passage > p')).toContainText('Escribe como si');
 });
 
-test('reading desktop, mobile tap, dark theme, and accessibility', async ({ page }) => {
-  await mkdir('.impeccable/review', { recursive: true });
+test('reading desktop, mobile tap, dark theme, and accessibility', async ({ page }, testInfo) => {
+  await page.addInitScript(() => {
+    if (!localStorage.getItem('conjugaucho:settings')) localStorage.setItem('conjugaucho:settings', JSON.stringify({ theme: 'light' }));
+  });
   await page.setViewportSize({ width: 1440, height: 1000 });
   await page.goto('./');
   await page.getByRole('button', { name: 'LECTURAS', exact: true }).click();
@@ -55,7 +60,7 @@ test('reading desktop, mobile tap, dark theme, and accessibility', async ({ page
   await page.getByRole('button', { name: 'penumbras', exact: true }).hover();
   await page.getByRole('button', { name: 'penumbras', exact: true }).focus();
   await expect(page.getByRole('tooltip')).toBeVisible();
-  await page.screenshot({ path: '.impeccable/review/readings-desktop.png', fullPage: true });
+  await page.screenshot({ path: testInfo.outputPath('readings-desktop.png'), fullPage: true });
   expect((await new AxeBuilder({ page }).analyze()).violations).toEqual([]);
   await page.setViewportSize({ width: 390, height: 844 });
   await page.getByRole('button', { name: 'penumbras', exact: true }).click();
@@ -63,13 +68,13 @@ test('reading desktop, mobile tap, dark theme, and accessibility', async ({ page
   expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
   const box = await page.getByRole('tooltip').boundingBox();
   expect(box.x + box.width).toBeLessThanOrEqual(390);
-  await page.screenshot({ path: '.impeccable/review/readings-mobile.png', fullPage: true });
+  await page.screenshot({ path: testInfo.outputPath('readings-mobile.png'), fullPage: true });
   await page.getByRole('button', { name: 'Configuración', exact: true }).click();
   await page.getByRole('radio', { name: 'Oscuro', exact: true }).check();
   await page.getByRole('button', { name: 'Configuración', exact: true }).click();
   await page.getByRole('button', { name: 'penumbras', exact: true }).click();
   expect((await new AxeBuilder({ page }).analyze()).violations).toEqual([]);
-  await page.screenshot({ path: '.impeccable/review/readings-dark-mobile.png', fullPage: true });
+  await page.screenshot({ path: testInfo.outputPath('readings-dark-mobile.png'), fullPage: true });
 });
 
 test('touch opens and dismisses a word explanation', async ({ browser }) => {

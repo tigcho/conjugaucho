@@ -1,0 +1,2192 @@
+{
+  "exercise:vocab:vocab-che": {
+    "text": "Che, ¿me pasás el mate?",
+    "src": "audio/e0311a1281c08a81c4502faf.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice-gguf"
+  },
+  "exercise:vocab:vocab-dale": {
+    "text": "Dale, nos vemos en la esquina a las ocho.",
+    "src": "audio/3f2a2567fdf961f9bb316b5d.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice"
+  },
+  "exercise:vocab:vocab-posta": {
+    "text": "¿Posta consiguió entradas para la final?",
+    "src": "audio/0f0eb99a745ad6c5f4d4d3b0.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice"
+  },
+  "exercise:vocab:vocab-copado": {
+    "text": "Tu vecino es re copado y siempre saluda.",
+    "src": "audio/32525ae29cf20d5833fda9c9.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice"
+  },
+  "exercise:vocab:vocab-re": {
+    "text": "La película estuvo re buena.",
+    "src": "audio/3ef6c4630fd679eef718a8f4.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice"
+  },
+  "exercise:vocab:vocab-viste": {
+    "text": "Es difícil explicarlo, viste, pero al final sale.",
+    "src": "audio/9d79656c161119c9579b3153.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice"
+  },
+  "exercise:vocab:vocab-barbaro": {
+    "text": "¿Nos encontramos a las nueve? Bárbaro.",
+    "src": "audio/240588d1d0185e9ae4a3909f.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice"
+  },
+  "exercise:vocab:vocab-morfar": {
+    "text": "¿Vamos a morfar algo después del partido?",
+    "src": "audio/23eb700779abd2ede1e9eac8.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice"
+  },
+  "exercise:vocab:vocab-birra": {
+    "text": "Compramos unas birras para la juntada.",
+    "src": "audio/f7ee28a630bffd32a8e3423e.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice"
+  },
+  "exercise:vocab:vocab-escabio": {
+    "text": "Para la fiesta ya compraron el escabio.",
+    "src": "audio/b913cc9dc965455054a2c244.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice"
+  },
+  "exercise:vocab:vocab-escabiar": {
+    "text": "Hoy no quiero escabiar porque manejo.",
+    "src": "audio/2181ceb54bf7c5b478ad2be5.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice"
+  },
+  "exercise:vocab:vocab-frutilla": {
+    "text": "Quiero helado de frutilla y chocolate.",
+    "src": "audio/4999fe9af8c5cdbe82dba222.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice"
+  },
+  "exercise:vocab:vocab-pochoclo": {
+    "text": "Compramos pochoclo antes de entrar al cine.",
+    "src": "audio/a1ebe115005a19bc72be1c7c.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice"
+  },
+  "exercise:vocab:vocab-bondi": {
+    "text": "Perdí el último bondi y volví caminando.",
+    "src": "audio/7c54664be1b3b6b71dca1e65.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice"
+  },
+  "exercise:vocab:vocab-remis": {
+    "text": "Pedimos un remís para ir al aeropuerto.",
+    "src": "audio/31b85b266b597c83454053c4.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice"
+  },
+  "exercise:vocab:vocab-subte": {
+    "text": "El subte viene lleno a esta hora.",
+    "src": "audio/c31060a02c9cad13f3d235aa.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice"
+  },
+  "exercise:vocab:vocab-vereda": {
+    "text": "Dejaron las bicicletas sobre la vereda.",
+    "src": "audio/5eb0006d4d295e8a23588feb.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice"
+  },
+  "exercise:vocab:vocab-nafta": {
+    "text": "Tenemos que cargar nafta antes de salir.",
+    "src": "audio/7ac8cf4aa98cc48fc2190584.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice"
+  },
+  "exercise:vocab:vocab-kiosco": {
+    "text": "Bajo al kiosco a comprar unas galletitas.",
+    "src": "audio/d620c25829585a5fa2ab46f6.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice"
+  },
+  "exercise:vocab:vocab-laburo": {
+    "text": "Salgo del laburo a eso de las seis.",
+    "src": "audio/fea3f29483beac683d8c5bec.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice"
+  },
+  "exercise:vocab:vocab-guita": {
+    "text": "No me queda guita para pedir otra pizza.",
+    "src": "audio/00caa18452986f54371b7efb.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice"
+  },
+  "exercise:vocab:vocab-luca": {
+    "text": "La entrada sale veinte lucas.",
+    "src": "audio/d3c2ffcdae12624344786980.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice"
+  },
+  "exercise:vocab:vocab-mango": {
+    "text": "No tengo un mango hasta fin de mes.",
+    "src": "audio/4df913345ea6b3c4d50c14f9.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice"
+  },
+  "exercise:vocab:vocab-mina": {
+    "text": "La mina que atiende acá es muy copada.",
+    "src": "audio/fb0fe636e82b6aaaf34065a1.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice"
+  },
+  "exercise:vocab:vocab-chorro": {
+    "text": "Agarraron al chorro a dos cuadras del negocio.",
+    "src": "audio/33fb25f7a68eb5600f5cd72f.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice"
+  },
+  "exercise:vocab:vocab-quilombo": {
+    "text": "Se armó un quilombo con las entradas.",
+    "src": "audio/e5a9305200d31a3d465135d9.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice"
+  },
+  "exercise:vocab:vocab-boludo": {
+    "text": "Dale, boludo, te estamos esperando.",
+    "src": "audio/810f7b9fb8f4f0bbcc3688a8.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice"
+  },
+  "exercise:vocab:vocab-chamuyar": {
+    "text": "Dejá de chamuyar y contame qué pasó.",
+    "src": "audio/6005f780ec32a616f988872b.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice"
+  },
+  "exercise:vocab:vocab-chamuyo": {
+    "text": "No le creas todo ese chamuyo.",
+    "src": "audio/1ca0d43adf78da79321007aa.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice"
+  },
+  "exercise:vocab:vocab-yuta": {
+    "text": "Cuando llegó la yuta, ya no quedaba nadie.",
+    "src": "audio/34c2833eba8dc0317455f228.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice"
+  },
+  "exercise:vocab:vocab-afanar": {
+    "text": "Intentaron afanar un celular en el tren.",
+    "src": "audio/cdc1e37acb07a4ecd5a7fb5d.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice"
+  },
+  "exercise:vocab:vocab-ortiva": {
+    "text": "No seas ortiva y vení a la juntada.",
+    "src": "audio/520fff840f043c31c2f3dddd.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice"
+  },
+  "exercise:vocab:vocab-careta": {
+    "text": "Con sus amigos se hace el careta.",
+    "src": "audio/fbb5680a87dfc1c2d27d2769.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice"
+  },
+  "exercise:vocab:vocab-pibe": {
+    "text": "De pibe jugaba a la pelota en la vereda.",
+    "src": "audio/58c475f7460d3c357e683a45.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice"
+  },
+  "exercise:vocab:vocab-piba": {
+    "text": "Esa piba canta en una banda del barrio.",
+    "src": "audio/02f5519c4486f5756e029ce9.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice"
+  },
+  "exercise:vocab:vocab-fachero": {
+    "text": "Ese saco está re fachero.",
+    "src": "audio/1e7c6702bbed64e5480f9045.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice"
+  },
+  "exercise:vocab:vocab-bajon": {
+    "text": "Qué bajón que se suspendiera el recital.",
+    "src": "audio/5719ce8e7f60e369bdd6c5ed.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice"
+  },
+  "exercise:vocab:vocab-fiaca": {
+    "text": "Me da fiaca cocinar con este calor.",
+    "src": "audio/5d4988de30e52326dc4ac6a2.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice"
+  },
+  "exercise:vocab:vocab-canchero": {
+    "text": "Se hizo el canchero y quiso explicarles todo.",
+    "src": "audio/71a91c7ddafb445ad3954204.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice"
+  },
+  "exercise:vocab:lecturas-word-77": {
+    "text": "Una nave",
+    "src": "audio/27468ee789feefedd6cfada6.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice"
+  },
+  "exercise:vocab:lecturas-word-28": {
+    "text": "Una senda",
+    "src": "audio/cdfdf9c4429d8be73a326f04.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice"
+  },
+  "exercise:vocab:lecturas-word-38": {
+    "text": "nostalgia",
+    "src": "audio/81754cbf9e9d48eeec653a31.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice"
+  },
+  "exercise:vocab:lecturas-word-26": {
+    "text": "Encadenada",
+    "src": "audio/57f61a32525d8c95262f5af2.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice"
+  },
+  "exercise:vocab:lecturas-word-30": {
+    "text": "Una brecha",
+    "src": "audio/74cf8c319c7ce6761cd66b54.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice"
+  },
+  "exercise:vocab:lecturas-word-27": {
+    "text": "Una lapicera",
+    "src": "audio/865bb415361a774dda643aed.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice"
+  },
+  "exercise:vocab:lecturas-word-31": {
+    "text": "Un desenlace",
+    "src": "audio/b67af4483d596aeabce6f3b9.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice"
+  },
+  "exercise:vocab:lecturas-word-43": {
+    "text": "Entre retazos",
+    "src": "audio/20129e4b25c280f319c3bef0.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice"
+  },
+  "exercise:vocab:lecturas-word-22": {
+    "text": "Latido, Latido",
+    "src": "audio/54ec7ed4d58306632950b28f.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice"
+  },
+  "exercise:grammar:serestar:se5": {
+    "text": "Hoy es viernes.",
+    "src": "audio/fc8cec871a179d7981096275.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice"
+  },
+  "exercise:grammar:porpara:pp4": {
+    "text": "Lo hice por amor.",
+    "src": "audio/5d9781192b37cc95aab336f0.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice"
+  },
+  "exercise:vocab:lecturas-word-76": {
+    "text": "Tus cabellos rojos",
+    "src": "audio/ddf35c519234dde56851e3fc.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice"
+  },
+  "exercise:grammar:serestar:se33": {
+    "text": "Mañana es feriado.",
+    "src": "audio/719e7dee2f7fff684c463db1.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice"
+  },
+  "exercise:vocab:lecturas-word-82": {
+    "text": "familiar, más suyo.",
+    "src": "audio/3b867ef85412d0fa817a7dfc.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice"
+  },
+  "exercise:vocab:lecturas-word-95": {
+    "text": "Todo esta en llamas",
+    "src": "audio/f0c58fa6eceaece72520f187.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice"
+  },
+  "exercise:grammar:porpara:pp15": {
+    "text": "Lo venden por kilo.",
+    "src": "audio/f06816ec7e59ec35ba7d6d7a.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice"
+  },
+  "exercise:vocab:lecturas-word-51": {
+    "text": "Tan fríos e incisivos",
+    "src": "audio/c7295c088b5414c0769b453f.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice"
+  },
+  "exercise:grammar:porpara:pp1": {
+    "text": "Gracias por ayudarme.",
+    "src": "audio/db312272f09a65809183ee4b.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice"
+  },
+  "exercise:grammar:serestar:se1": {
+    "text": "Mi hermana es médica.",
+    "src": "audio/7ae93486ea75066d3a2606fe.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice"
+  },
+  "exercise:grammar:serestar:se23": {
+    "text": "La mesa es de madera.",
+    "src": "audio/a1016a070aff9b5b837704c3.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice"
+  },
+  "exercise:vocab:lecturas-word-50": {
+    "text": "Fragmentos del lamento",
+    "src": "audio/37fe0022464d9d1b9c56a264.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice"
+  },
+  "exercise:vocab:lecturas-word-96": {
+    "text": "Juegas con las cenizas",
+    "src": "audio/2a9b92f506f56fe93f40bfe7.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice"
+  },
+  "exercise:vocab:lecturas-word-112": {
+    "text": "Si te miras al espejo ",
+    "src": "audio/43466adaa1c8bccb425185e8.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice"
+  },
+  "exercise:grammar:porpara:pp40": {
+    "text": "Viajamos por colectivo.",
+    "src": "audio/0bb11293439fe717ed38321f.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice"
+  },
+  "exercise:grammar:serestar:se27": {
+    "text": "La entrada es para vos.",
+    "src": "audio/d91e155ad24039b0aa940469.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice"
+  },
+  "exercise:grammar:serestar:se35": {
+    "text": "Ese músico es aburrido.",
+    "src": "audio/974b873dd5f01b792f4f651d.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice"
+  },
+  "exercise:grammar:pasttense:pt7": {
+    "text": "Antes tenía pelo largo.",
+    "src": "audio/6589d9b17901ed91de87b895.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice"
+  },
+  "exercise:vocab:lecturas-word-91": {
+    "text": "En cada uno de tus actos",
+    "src": "audio/550b899bdf12b497873d214a.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice"
+  },
+  "exercise:grammar:porpara:pp2": {
+    "text": "Este regalo es para vos.",
+    "src": "audio/3face45d2a774639c0990dbc.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice"
+  },
+  "exercise:grammar:pasttense:pt14": {
+    "text": "Ayer me llamó dos veces.",
+    "src": "audio/bc11853172ac2d6ff6dab6df.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice"
+  },
+  "exercise:vocab:lecturas-word-53": {
+    "text": "Rasgándome las vestiduras",
+    "src": "audio/7787a1a518737cd5e3ec021a.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice"
+  },
+  "exercise:vocab:lecturas-word-100": {
+    "text": "Rompiendo todo en pedazos",
+    "src": "audio/3cf80502ef11a5083fe29233.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice"
+  },
+  "exercise:grammar:porpara:pp12": {
+    "text": "Trabajo para esa empresa.",
+    "src": "audio/e8c4577072ad6c62f8883f86.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice"
+  },
+  "exercise:grammar:pasttense:pt18": {
+    "text": "Anteayer salimos a cenar.",
+    "src": "audio/71ea73972dc0f64726cdc32e.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice"
+  },
+  "exercise:vocab:lecturas-word-98": {
+    "text": "Con la miel en los labios ",
+    "src": "audio/771da5aa174a6379cb66ed02.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice"
+  },
+  "exercise:vocab:lecturas-word-106": {
+    "text": "Tan filosos, tan perfectos",
+    "src": "audio/881276a2dd7a63d6ab56e650.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice"
+  },
+  "exercise:grammar:porpara:pp7": {
+    "text": "Estudio para aprender más.",
+    "src": "audio/5fca9a0ccbbe93f3c7474c37.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice"
+  },
+  "exercise:grammar:serestar:se3": {
+    "text": "Nosotros somos de Córdoba.",
+    "src": "audio/21c73a5d05296e1282188848.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice"
+  },
+  "exercise:grammar:serestar:se15": {
+    "text": "¿De quién es esta campera?",
+    "src": "audio/2f2d8ed5f0fa883687ee4f92.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice"
+  },
+  "exercise:grammar:serestar:se17": {
+    "text": "La función es a las nueve.",
+    "src": "audio/ab32ad87a4077f869fd44d11.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice"
+  },
+  "exercise:grammar:porpara:pp9": {
+    "text": "Este paquete es para María.",
+    "src": "audio/467f09a021309cb73dfefffa.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice"
+  },
+  "exercise:grammar:porpara:pp16": {
+    "text": "Firmé el contrato por ella.",
+    "src": "audio/cdda61eca0677dc0add9f2b1.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice"
+  },
+  "exercise:grammar:serestar:se4": {
+    "text": "El mate está sobre la mesa.",
+    "src": "audio/ecb19540745a7febdc662b08.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice"
+  },
+  "exercise:grammar:pasttense:pt2": {
+    "text": "Ayer comí una pizza enorme.",
+    "src": "audio/34dd8d7485562d578eb5e708.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice"
+  },
+  "exercise:vocab:vocab-groso": {
+    "text": "Ese guitarrista es un groso.",
+    "src": "audio/0a02b4c9642b2fb356e8b199.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice"
+  },
+  "exercise:vocab:lecturas-word-35": {
+    "text": "Pinto un cuadro del poniente",
+    "src": "audio/ec20c8f567efefecb44745ca.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice"
+  },
+  "exercise:vocab:lecturas-word-86": {
+    "text": "¡Que caprichosa es la luna! ",
+    "src": "audio/c6e1ab2ae366673a9321569b.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice"
+  },
+  "exercise:grammar:porpara:pp3": {
+    "text": "Salimos para Rosario mañana.",
+    "src": "audio/0298a1430361ddac276e28be.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice"
+  },
+  "exercise:grammar:porpara:pp25": {
+    "text": "Mandé el paquete por correo.",
+    "src": "audio/abd4fae47b95b01f0837fd7a.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice"
+  },
+  "exercise:grammar:serestar:se7": {
+    "text": "Ese edificio es muy antiguo.",
+    "src": "audio/e1cf5fc0b88642648ff9a497.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice"
+  },
+  "exercise:grammar:serestar:se8": {
+    "text": "Las ventanas están abiertas.",
+    "src": "audio/fb6c23fb4311d1c017ad597c.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice"
+  },
+  "exercise:grammar:serestar:se14": {
+    "text": "El café está demasiado frío.",
+    "src": "audio/6d582533af0fd8d8b4984e32.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice"
+  },
+  "exercise:grammar:serestar:se16": {
+    "text": "Mi celular está sin batería.",
+    "src": "audio/8951204c4a518ed6e43c1686.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice"
+  },
+  "exercise:grammar:pasttense:pt16": {
+    "text": "En ese momento entendí todo.",
+    "src": "audio/e868021fafb9709fdee67361.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice"
+  },
+  "exercise:vocab:lecturas-word-87": {
+    "text": "Entre palabras y estos versos",
+    "src": "audio/6ec49430e38279e3ebe423d0.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice"
+  },
+  "exercise:vocab:lecturas-word-103": {
+    "text": "Y que desean volver a su nido",
+    "src": "audio/5c50aad29fafcf8fc651d5b2.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice"
+  },
+  "exercise:grammar:porpara:pp14": {
+    "text": "Habló por una hora sin parar.",
+    "src": "audio/1a2cd1cb76885cc944b19068.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice"
+  },
+  "exercise:grammar:serestar:se13": {
+    "text": "Estas empanadas son salteñas.",
+    "src": "audio/cd063b61ea17e999e7076f25.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice"
+  },
+  "exercise:grammar:serestar:se21": {
+    "text": "Ellos son los dueños del bar.",
+    "src": "audio/a38bd500e42c5d72dd938d27.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice"
+  },
+  "exercise:grammar:serestar:se25": {
+    "text": "Ese comentario es una macana.",
+    "src": "audio/1e4a73ca1eeaf2ba173718d9.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice"
+  },
+  "exercise:grammar:serestar:se38": {
+    "text": "Esta limonada está muy ácida.",
+    "src": "audio/441dae0dce129e3c8bff8356.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice"
+  },
+  "exercise:grammar:porpara:pp6": {
+    "text": "Pagué cien pesos por el libro.",
+    "src": "audio/8b8cc128bc20cd53aa5edd7f.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice"
+  },
+  "exercise:grammar:serestar:se10": {
+    "text": "Mis amigos están en la cancha.",
+    "src": "audio/6b68f20b60a10fed629333eb.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice"
+  },
+  "exercise:grammar:serestar:se18": {
+    "text": "El actor ya está en el teatro.",
+    "src": "audio/5651e49849a51369288f5d89.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice"
+  },
+  "exercise:grammar:serestar:se31": {
+    "text": "Mi abuelo es hincha de Racing.",
+    "src": "audio/99f77999da4046783e029432.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice"
+  },
+  "exercise:grammar:pasttense:pt10": {
+    "text": "Esa noche conocí a tu hermana.",
+    "src": "audio/d5df56b7ca268c7326bd1528.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice"
+  },
+  "exercise:grammar:pasttense:pt23": {
+    "text": "El lunes pasado fui al médico.",
+    "src": "audio/e504264bb1dd96292e8b1ba6.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice"
+  },
+  "exercise:vocab:lecturas-word-33": {
+    "text": "Solo somos títeres en esta obra",
+    "src": "audio/5ccfc2f767cbdb92c4073d87.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice"
+  },
+  "exercise:vocab:lecturas-word-94": {
+    "text": "Si los faros que guian tu vida ",
+    "src": "audio/bc8fd05d83400c028a0f9502.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice"
+  },
+  "exercise:grammar:porpara:pp8": {
+    "text": "Caminé dos horas por el parque.",
+    "src": "audio/2d95237fd0c15756260904f3.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice"
+  },
+  "exercise:grammar:porpara:pp10": {
+    "text": "Me multaron por manejar rápido.",
+    "src": "audio/322ac00b0d0e32d92f9b7045.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice"
+  },
+  "exercise:grammar:porpara:pp13": {
+    "text": "Mañana salgo para Buenos Aires.",
+    "src": "audio/89f90059c688d8adc5d91c7c.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice"
+  },
+  "exercise:grammar:serestar:se2": {
+    "text": "La farmacia está cerrada ahora.",
+    "src": "audio/826fb3190bb260adc5ffa718.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice"
+  },
+  "exercise:grammar:serestar:se12": {
+    "text": "La carne todavía no está lista.",
+    "src": "audio/d4f3e3e5e4b06800e1725dbe.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice"
+  },
+  "exercise:grammar:serestar:se37": {
+    "text": "Las manzanas verdes son ácidas.",
+    "src": "audio/b668f7c6d965859c7bddf71f.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice"
+  },
+  "exercise:grammar:serestar:se40": {
+    "text": "La llave está adentro del auto.",
+    "src": "audio/7bcdd1fa88e028b41acbd779.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice"
+  },
+  "exercise:vocab:vocab-trucho": {
+    "text": "Le vendieron un cargador trucho.",
+    "src": "audio/f8c150bb3b6edf1718a3430e.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice"
+  },
+  "exercise:vocab:vocab-previa": {
+    "text": "Hacemos la previa en lo de Juli.",
+    "src": "audio/122e2103adcbe8178f0726ae.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice"
+  },
+  "exercise:vocab:lecturas-word-102": {
+    "text": "Que escupe hojas que nunca serán",
+    "src": "audio/95ee7c2e43f24c690ccb79e4.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice"
+  },
+  "exercise:grammar:porpara:pp18": {
+    "text": "Te llamo por teléfono más tarde.",
+    "src": "audio/39c04acabcd8d3d3fffe867e.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice"
+  },
+  "exercise:grammar:porpara:pp20": {
+    "text": "Gracias por todo lo que hiciste.",
+    "src": "audio/2a61ffea94763613f2418983.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice"
+  },
+  "exercise:grammar:serestar:se9": {
+    "text": "La reunión es en el tercer piso.",
+    "src": "audio/fa2ee0ee1e089ff8ff49fa36.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice"
+  },
+  "exercise:grammar:pasttense:pt12": {
+    "text": "El año pasado viajamos a Europa.",
+    "src": "audio/8b7b6d482695fa1bb5bf41c9.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice"
+  },
+  "exercise:grammar:pasttense:pt21": {
+    "text": "Cuando tenía diez años, me mudé.",
+    "src": "audio/a1e30976c884b12bbba69be4.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice"
+  },
+  "reading:lectura-01": {
+    "text": "Entre las temibles penumbras de toda esa furia indómita imbuida en profunda desesperación, al fondo de ese abismo repleto de miedo y oscuridad se encuentra una puerta entreabierta donde se filtra luz. La última alma en pena de ese vacío se arrastra victoriosa, dejando un camino de sangre atrás, un pasado turbio lleno de muerte donde el tiempo estaba congelado y el sol hace rato dormía. Llevaba una máscara que representaba toda esa ira oculta, ese rejunte de furia y dolor que soñaba abandonar si lograba conseguir llegar hasta la puerta. Intentó arrancarla de su rostro, pero el medio era mucho mayor, sabía que si seguía en ese mundo donde las sombras lo acechaban iba a volverse completamente loco.\n\nSe arrastró y arrastró hasta que en lo profundo de su alma algo rugió, sabía que era demasiado tarde para él y que el tiempo también lo estaba\ncongelando. La puerta empezó a cerrarse y con ella la luz se desvanecía. El destino cayó y como una guillotina afilada cortó al alma en pena en dos. De su interior, se liberaron cientos de sombras al ritmo de una canción antigua que alguien cantó. Flotaron por todo ese limbo negro hasta quedar completamente desintegradas. El reloj volvió a girar y la puerta del abismo volvió a abrirse asomando esa ansiada luz. Las almas en pena empezaron a recorrer esa ruta eterna desde fuera del abismo hasta dentro, con la esperanza ciega de poder volver a ver la luz del día.",
+    "src": "audio/aa4555e4d90ebd47b1d1ed42.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice-gguf"
+  },
+  "exercise:vocab:vocab-bancar": {
+    "text": "Te voy a bancar en esta decisión.",
+    "src": "audio/bd1fc353b406cabb37268e7f.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice"
+  },
+  "exercise:vocab:vocab-pucho": {
+    "text": "Salió al balcón a fumar un pucho.",
+    "src": "audio/7987af9a01155277ba522713.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice"
+  },
+  "exercise:vocab:lecturas-word-45": {
+    "text": "Donde los miedos viven hacinados ",
+    "src": "audio/adce82572b254fb84e735303.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice"
+  },
+  "exercise:vocab:lecturas-word-52": {
+    "text": "Clavados como estacas en el piso ",
+    "src": "audio/ba50a3c422162668e29db4c2.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice"
+  },
+  "reading:lectura-31": {
+    "text": "El sentido de la vida es dejar un legado. La mejor forma de pensar sobre la vida es pensar en aquellos que ya la han transitado. La huella que han dejado nuestros familiares, amigos, conocidos y también la huella que han dejado aquellas personas anónimas y famosas que tanto han brindado a nuestra vida.\n\nEs inevitable no pensar en el sentido de la vida sin poner a la muerte de por medio. La mayor paradoja de todas, vivir para luego morir. Creo que la vida es una prueba constante de que en algún momento nos vamos a ir de este mundo.\n\nHay que vivir el presente, es cierto, pero también hay que recordar el pasado para aprender y mirar hacia el futuro para reflexionar sobre qué vida le vamos a dejar a los que vengan después de\nnosotros.\n\nLa vida es una constante muestra de que existe el mal y que vive entre todos nosotros, siempre que sale el sol tenemos la posibilidad de elegir si vamos a contribuir en hacerle la vida imposible al otro o por el contrario ayudar a que su existencia sea un poco más llevadera.\n\nTodos tenemos un mundo interno que siempre parece estar dispuesto extinguirse, solo va a quedar de nosotros las buenas o malas decisiones que decidamos dejar en el camino y que van a perdurar luego de nuestra inevitable\nmuerte.\n\nEl sentido de la vida es elegir todos los días que papel vas a protagonizar y afrontarlo dispuesto a cualquier consecuencia. La vida es vivir sin esperar a morir.",
+    "src": "audio/d6857071a3cb945bd9352f25.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice-gguf"
+  },
+  "exercise:grammar:serestar:se20": {
+    "text": "Vos estás muy callado esta noche.",
+    "src": "audio/0b4746e6658298cd20e86414.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice"
+  },
+  "exercise:grammar:serestar:se24": {
+    "text": "La mesa está limpia para la cena.",
+    "src": "audio/d9015b46d6e11360b92687f0.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice"
+  },
+  "exercise:grammar:serestar:se34": {
+    "text": "Mañana todos estamos de descanso.",
+    "src": "audio/e3189e5f819e7a80a2a679b5.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice"
+  },
+  "exercise:grammar:pasttense:pt8": {
+    "text": "Ayer por fin terminé el proyecto.",
+    "src": "audio/e34ce111f8e9354a006b4f18.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice"
+  },
+  "exercise:grammar:pasttense:pt11": {
+    "text": "Cuando eran (ser) las 3, salimos.",
+    "src": "audio/a919681d94aacfebab9ba56d.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice"
+  },
+  "exercise:vocab:lecturas-word-29": {
+    "text": "Un refugio donde reposar las ideas",
+    "src": "audio/9346f02e1f50722ecc6580bd.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice"
+  },
+  "exercise:vocab:lecturas-word-47": {
+    "text": "Los eslabones débiles al escenario",
+    "src": "audio/d84fad77830269e3ecfa2e23.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice"
+  },
+  "exercise:vocab:lecturas-word-111": {
+    "text": "Y no morir de hambre en el intento",
+    "src": "audio/7d15767ca736cb6b6d2bc839.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice"
+  },
+  "exercise:grammar:serestar:se29": {
+    "text": "La Patagonia es una región enorme.",
+    "src": "audio/25c7394dad94d4c21492488a.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice"
+  },
+  "exercise:grammar:pasttense:pt13": {
+    "text": "De niña siempre quería ser actriz.",
+    "src": "audio/aeeac92011fe5f62c64ca6fe.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice"
+  },
+  "exercise:vocab:vocab-macana": {
+    "text": "Me mandé una macana con la reserva.",
+    "src": "audio/fea8752c38c1a662fd0c635c.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice"
+  },
+  "exercise:vocab:vocab-birome": {
+    "text": "¿Me prestás una birome para firmar?",
+    "src": "audio/27eadde9aea5ee146d16bc0c.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice"
+  },
+  "exercise:vocab:lecturas-word-14": {
+    "text": "Mientras acaricies con celo tu vida",
+    "src": "audio/c1043b32e9b96e332cf2e686.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice"
+  },
+  "exercise:vocab:lecturas-word-23": {
+    "text": "Caí en la tentación y la manzana he",
+    "src": "audio/b58a84ecb828d4bd8d20ce44.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice"
+  },
+  "exercise:vocab:lecturas-word-40": {
+    "text": "Encuentro un susurro en cada frase ",
+    "src": "audio/6b5c1120b16ad1da9bfedab3.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice"
+  },
+  "exercise:vocab:lecturas-word-84": {
+    "text": "Cuando vio las heridas en sus manos",
+    "src": "audio/2542cef8c12ad24a4b6bc30d.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice"
+  },
+  "exercise:vocab:lecturas-word-104": {
+    "text": "Poemas, cuentos, fábulas y leyendas",
+    "src": "audio/92d8c7b922df0637ffe657f5.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice"
+  },
+  "exercise:vocab:lecturas-word-105": {
+    "text": "Poemas, cuentos, fábulas y leyendas",
+    "src": "audio/92d8c7b922df0637ffe657f5.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice"
+  },
+  "exercise:vocab:lecturas-word-107": {
+    "text": "Estoy sobre una almohada de plumas ",
+    "src": "audio/4281bbdd02f920a9775e3c26.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice"
+  },
+  "exercise:grammar:porpara:pp5": {
+    "text": "Te llamo para confirmar la reserva.",
+    "src": "audio/2b7f640826af7f790fe52bd6.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice"
+  },
+  "exercise:grammar:porpara:pp23": {
+    "text": "Pasamos por la plaza camino al bar.",
+    "src": "audio/39b91dd4a11bdcefba53bb7e.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice"
+  },
+  "reading:lectura-13": {
+    "text": "Desde que la historia tiene memoria El ser humano aprendió a hablar Cuando tuvo de cara al destino\nSe debatió entré amar o luchar\nComo una lámpara que se enciende Se generó una duda en su mente Cuando se tuvo de cara a sí mismo Se debatió entre el bien y el mal\n\nCuando vio las heridas en sus manos\nLe gritó al cielo en busca de un milagro Cuando tuvo de cara al nunca visto Se debatió entre reír o llorar\nColmando su paciencia Tuvo que recurrir de nuevo a la violencia\nCuando de cara a su existencia\nSe debatió entre resistir o escapar\n\nCuando ya no tuvo armas en la mano Cuando descubrió que gritar era en\nvano\nCuando tuvo de cara a su consciencia Se debatió entre escribir o escuchar\nY el humano escribió su día en un\npapel\nEscuchó a la naturaleza crecer Y miró con deseos el atardecer El mundo no se paraba de mover Y no sería lo mismo sin él Tan pequeño ese ser\nCapaz de causar daño y placer.",
+    "src": "audio/d1d927fd0e9891bba028327b.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice-gguf"
+  },
+  "exercise:grammar:pasttense:pt1": {
+    "text": "Cuando era chico, vivía en Mendoza.",
+    "src": "audio/d60c2887b66fa8f2a7e92014.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice"
+  },
+  "exercise:vocab:lecturas-word-16": {
+    "text": "Mientras sientas el frio de la brisa",
+    "src": "audio/a4d71429bdfa6afaeb00b8fb.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice"
+  },
+  "exercise:vocab:lecturas-word-48": {
+    "text": "Para clavarle un puñal en las venas.",
+    "src": "audio/14136edbe404d15e9725bd7b.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice"
+  },
+  "exercise:vocab:lecturas-word-113": {
+    "text": "Rotos como el ave que perdió su ala ",
+    "src": "audio/c9a8e551733d6f37b2b62b3f.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice"
+  },
+  "reading:lectura-05": {
+    "text": "Latido, Latido\nMientras cierro los ojos el sol ha salido\nLatido, Latido La espera el tiempo ha valido\nLatido, Latido\nYa no sé lo que siento Pero se quien he sido.\n\nLatido, Latido\nYa no sé qué es cierto o en que he mentido\nLatido, Latido\n¿Estoy en el cielo o estoy en el limbo?\nLatido, Latido\nEl destino me jugó una trampa En la que he caído.\n\nLatido, Latido\nNadando en mi lago como bebe recién\nnacido\nLatido, Latido\nExtraño esos días donde no importaba el destino\nLatido, Latido\nLa moneda cayó\nY no del lado que hubiera preferido.\n\nLatido, Latido\nCaí en la tentación y la manzana he\nmordido\nLatido, Latido\nEclipsada mi vida desde que vivo dormido\nLatido, Latido\nLa máquina me habla\nY no fui yo quien la ha encendido.\n\nLatido, Latido\nSiento que caigo y que recobro el sentido\nLatido, Latido\nMiro a mis pies y tiemblan de frío\nLatido, Latido\nLentamente\nLlegó al final de lo desconocido.",
+    "src": "audio/06c62dc58ddb96b042d1fa77.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice-gguf"
+  },
+  "exercise:grammar:porpara:pp19": {
+    "text": "Necesito terminarlo para el viernes.",
+    "src": "audio/11e9d403d8a087641cfca606.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice"
+  },
+  "exercise:grammar:porpara:pp21": {
+    "text": "¿Cuánto pagaste por esas zapatillas?",
+    "src": "audio/3faf7e42d266d484f72f4603.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice"
+  },
+  "exercise:grammar:porpara:pp22": {
+    "text": "Entrené mucho para ganar el partido.",
+    "src": "audio/cd72141fd2e7fece1f51f594.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice"
+  },
+  "exercise:grammar:serestar:se19": {
+    "text": "Vos sos muy paciente con los chicos.",
+    "src": "audio/9f2830f5622e32e045f247fa.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice"
+  },
+  "exercise:grammar:pasttense:pt3": {
+    "text": "Todos los veranos íbamos a la costa.",
+    "src": "audio/45397be9400086992be24f8a.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice"
+  },
+  "exercise:grammar:pasttense:pt6": {
+    "text": "De repente sonó (sonar) el teléfono.",
+    "src": "audio/087cdcd9e815bc621d475c52.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice"
+  },
+  "exercise:grammar:pasttense:pt20": {
+    "text": "De repente se cortó (cortar) la luz.",
+    "src": "audio/13472e69e716ba7e3c5dcf63.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice"
+  },
+  "exercise:grammar:pasttense:pt22": {
+    "text": "Esa tarde llovía (llover) sin parar.",
+    "src": "audio/33623b6ceb46c4d95d3d4135.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice"
+  },
+  "reading:lectura-10": {
+    "text": "Haz lo que te haga feliz\nLa vida te convierte en mejor aprendiz Este mundo ya está lo suficientemente gris Como para seguir oscureciendo su matiz\nYa estamos llenos de vibras raras Ya estamos llenos de malas palabras Ya estamos vacios de vivir sin alma\nYa estamos vaciando todos los pozos de la calma.\n\nEs escaso el tiempo que uno le dedica a lo\nque ama\nEs tan escaso que podrías soñarlo en tu\ncama\nNo podrás recuperarlo ni por arte de magia No será lo mismo aunque los recuerdes con\nnostalgia\n\nPero no es la cantidad lo que uno más\nextraña\nEs la calidad de los lazos que uno estrechaba \nDuerme somo si no hubiese un mañana \nY no dejes que nadie pise tus sueños \nNieve truene llueve o que el planeta se extinga mañana\nRecuerda que lo que te hace especial \nLo que te separa del principio y el final \nEs la capacidad que tenemos los humanos \nDe retroceder para volar más allá.",
+    "src": "audio/b7aa0818e15e8e87fac5562c.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice-gguf"
+  },
+  "exercise:vocab:lecturas-word-15": {
+    "text": "Yo acariciaré las sobras del destino.",
+    "src": "audio/c678d808c0846372951b0b38.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice"
+  },
+  "exercise:vocab:lecturas-word-69": {
+    "text": "Yo acariciaré las sobras del destino.",
+    "src": "audio/c678d808c0846372951b0b38.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice"
+  },
+  "exercise:vocab:lecturas-word-46": {
+    "text": "Donde los sueños se venden enlatados ",
+    "src": "audio/260838007ffb9c6ff4829cf7.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice"
+  },
+  "exercise:vocab:lecturas-word-99": {
+    "text": "Y detrás los que manejan el vestuario",
+    "src": "audio/c36e7c971e5cd12d930d3b0e.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice"
+  },
+  "exercise:grammar:serestar:se6": {
+    "text": "¿Vos estás cansado después del viaje?",
+    "src": "audio/fe76b06b6d5101abaf919fca.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice"
+  },
+  "reading:lectura-24": {
+    "text": "Bienvenido a la ciudad de edificios altos \nDonde el día termina muy temprano\nDonde los miedos viven hacinados \nDonde los sueños se venden enlatados \nLa ciudad de los grandes saltos \nTodo tiene un precio\nAunque el costo sea caro\nUn nuevo traje, un sombrero raro \nTe irá bien siempre que comas de su mano\n\nLa ciudad oscurece \nEn este momento todo le pertenece \nLos edificios cobran vida\nLa sangre joven es su mejor comida \nLes dejaran ver el mundo desde arriba \nLes darán una pisca del juego de la libertad\nCon la miel en los labios \nNo les dejan pensar lo contrario \nLos eslabones débiles al escenario\nY detrás los que manejan el vestuario\n\nEn la ciudad\nYa todo da igual\nLa gente vive con pena \nMientras ellos controlan lo que piensan \nEsperando el momento perfecto \nPara clavarle un puñal en las venas.",
+    "src": "audio/975b900e78f6cc5aa73cdc93.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice-gguf"
+  },
+  "exercise:grammar:serestar:se39": {
+    "text": "El problema es que perdimos la llave.",
+    "src": "audio/aa40255ced8cc2fcbe7cb25a.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice"
+  },
+  "exercise:vocab:vocab-juntada": {
+    "text": "El sábado hacemos una juntada en casa.",
+    "src": "audio/e4ed4bd583402d0d7450786e.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice"
+  },
+  "exercise:vocab:lecturas-word-17": {
+    "text": "Yo me caeré ante esos labios risueños.",
+    "src": "audio/28b3fb5a2b24907e97379b09.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice"
+  },
+  "exercise:grammar:serestar:se11": {
+    "text": "El asado es una tradición muy querida.",
+    "src": "audio/1d02902022fc24193dad7975.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice"
+  },
+  "reading:lectura-01:passage:1": {
+    "text": "Se arrastró y arrastró hasta que en lo profundo de su alma algo rugió, sabía que era demasiado tarde para él y que el tiempo también lo estaba\ncongelando. La puerta empezó a cerrarse y con ella la luz se desvanecía. El destino cayó y como una guillotina afilada cortó al alma en pena en dos. De su interior, se liberaron cientos de sombras al ritmo de una canción antigua que alguien cantó. Flotaron por todo ese limbo negro hasta quedar completamente desintegradas. El reloj volvió a girar y la puerta del abismo volvió a abrirse asomando esa ansiada luz. Las almas en pena empezaron a recorrer esa ruta eterna desde fuera del abismo hasta dentro, con la esperanza ciega de poder volver a ver la luz del día.",
+    "src": "audio/2a8268d6bde5060bc4dd5736.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice-gguf"
+  },
+  "exercise:grammar:serestar:se26": {
+    "text": "El sistema está caído desde la mañana.",
+    "src": "audio/22cfeb4f2ff71cd7b7aa0e75.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice"
+  },
+  "exercise:vocab:lecturas-word-108": {
+    "text": "Siempre soy el testigo de las aventuras",
+    "src": "audio/62c4647c9c99c7bda345d3f5.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice"
+  },
+  "exercise:grammar:porpara:pp27": {
+    "text": "Esta camiseta xeneize es para mi viejo.",
+    "src": "audio/d054b68e3f5f0735b1452c37.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice"
+  },
+  "reading:lectura-17": {
+    "text": "Lee la historia. Para poder escribirla.",
+    "src": "audio/4e33668e2982a039aa60b514.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice"
+  },
+  "reading:lectura-17:passage:0": {
+    "text": "Lee la historia. Para poder escribirla.",
+    "src": "audio/4e33668e2982a039aa60b514.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice"
+  },
+  "exercise:vocab:lecturas-word-1": {
+    "text": "Entre las temibles penumbras de toda esa furia indómita imbuida en profunda desesperación, al fondo de ese abismo repleto de miedo y oscuridad se encuentra una puerta entreabierta donde se filtra luz. La última alma en pena de ese vacío se arrastra victoriosa, dejando un camino de sangre atrás, un pasado turbio lleno de muerte donde el tiempo estaba congelado y el sol hace rato dormía. Llevaba una máscara que representaba toda esa ira oculta, ese rejunte de furia y dolor que soñaba abandonar si lograba conseguir llegar hasta la puerta. Intentó arrancarla de su rostro, pero el medio era mucho mayor, sabía que si seguía en ese mundo donde las sombras lo acechaban iba a volverse completamente loco.",
+    "src": "audio/ab9ae44afadd618cf348a3c6.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice-gguf"
+  },
+  "exercise:vocab:lecturas-word-2": {
+    "text": "Entre las temibles penumbras de toda esa furia indómita imbuida en profunda desesperación, al fondo de ese abismo repleto de miedo y oscuridad se encuentra una puerta entreabierta donde se filtra luz. La última alma en pena de ese vacío se arrastra victoriosa, dejando un camino de sangre atrás, un pasado turbio lleno de muerte donde el tiempo estaba congelado y el sol hace rato dormía. Llevaba una máscara que representaba toda esa ira oculta, ese rejunte de furia y dolor que soñaba abandonar si lograba conseguir llegar hasta la puerta. Intentó arrancarla de su rostro, pero el medio era mucho mayor, sabía que si seguía en ese mundo donde las sombras lo acechaban iba a volverse completamente loco.",
+    "src": "audio/ab9ae44afadd618cf348a3c6.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice-gguf"
+  },
+  "exercise:vocab:lecturas-word-3": {
+    "text": "Entre las temibles penumbras de toda esa furia indómita imbuida en profunda desesperación, al fondo de ese abismo repleto de miedo y oscuridad se encuentra una puerta entreabierta donde se filtra luz. La última alma en pena de ese vacío se arrastra victoriosa, dejando un camino de sangre atrás, un pasado turbio lleno de muerte donde el tiempo estaba congelado y el sol hace rato dormía. Llevaba una máscara que representaba toda esa ira oculta, ese rejunte de furia y dolor que soñaba abandonar si lograba conseguir llegar hasta la puerta. Intentó arrancarla de su rostro, pero el medio era mucho mayor, sabía que si seguía en ese mundo donde las sombras lo acechaban iba a volverse completamente loco.",
+    "src": "audio/ab9ae44afadd618cf348a3c6.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice-gguf"
+  },
+  "exercise:vocab:lecturas-word-4": {
+    "text": "Entre las temibles penumbras de toda esa furia indómita imbuida en profunda desesperación, al fondo de ese abismo repleto de miedo y oscuridad se encuentra una puerta entreabierta donde se filtra luz. La última alma en pena de ese vacío se arrastra victoriosa, dejando un camino de sangre atrás, un pasado turbio lleno de muerte donde el tiempo estaba congelado y el sol hace rato dormía. Llevaba una máscara que representaba toda esa ira oculta, ese rejunte de furia y dolor que soñaba abandonar si lograba conseguir llegar hasta la puerta. Intentó arrancarla de su rostro, pero el medio era mucho mayor, sabía que si seguía en ese mundo donde las sombras lo acechaban iba a volverse completamente loco.",
+    "src": "audio/ab9ae44afadd618cf348a3c6.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice-gguf"
+  },
+  "exercise:vocab:lecturas-word-5": {
+    "text": "Entre las temibles penumbras de toda esa furia indómita imbuida en profunda desesperación, al fondo de ese abismo repleto de miedo y oscuridad se encuentra una puerta entreabierta donde se filtra luz. La última alma en pena de ese vacío se arrastra victoriosa, dejando un camino de sangre atrás, un pasado turbio lleno de muerte donde el tiempo estaba congelado y el sol hace rato dormía. Llevaba una máscara que representaba toda esa ira oculta, ese rejunte de furia y dolor que soñaba abandonar si lograba conseguir llegar hasta la puerta. Intentó arrancarla de su rostro, pero el medio era mucho mayor, sabía que si seguía en ese mundo donde las sombras lo acechaban iba a volverse completamente loco.",
+    "src": "audio/ab9ae44afadd618cf348a3c6.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice-gguf"
+  },
+  "exercise:vocab:lecturas-word-6": {
+    "text": "Entre las temibles penumbras de toda esa furia indómita imbuida en profunda desesperación, al fondo de ese abismo repleto de miedo y oscuridad se encuentra una puerta entreabierta donde se filtra luz. La última alma en pena de ese vacío se arrastra victoriosa, dejando un camino de sangre atrás, un pasado turbio lleno de muerte donde el tiempo estaba congelado y el sol hace rato dormía. Llevaba una máscara que representaba toda esa ira oculta, ese rejunte de furia y dolor que soñaba abandonar si lograba conseguir llegar hasta la puerta. Intentó arrancarla de su rostro, pero el medio era mucho mayor, sabía que si seguía en ese mundo donde las sombras lo acechaban iba a volverse completamente loco.",
+    "src": "audio/ab9ae44afadd618cf348a3c6.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice-gguf"
+  },
+  "exercise:vocab:lecturas-word-7": {
+    "text": "Entre las temibles penumbras de toda esa furia indómita imbuida en profunda desesperación, al fondo de ese abismo repleto de miedo y oscuridad se encuentra una puerta entreabierta donde se filtra luz. La última alma en pena de ese vacío se arrastra victoriosa, dejando un camino de sangre atrás, un pasado turbio lleno de muerte donde el tiempo estaba congelado y el sol hace rato dormía. Llevaba una máscara que representaba toda esa ira oculta, ese rejunte de furia y dolor que soñaba abandonar si lograba conseguir llegar hasta la puerta. Intentó arrancarla de su rostro, pero el medio era mucho mayor, sabía que si seguía en ese mundo donde las sombras lo acechaban iba a volverse completamente loco.",
+    "src": "audio/ab9ae44afadd618cf348a3c6.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice-gguf"
+  },
+  "exercise:vocab:lecturas-word-60": {
+    "text": "Entre las temibles penumbras de toda esa furia indómita imbuida en profunda desesperación, al fondo de ese abismo repleto de miedo y oscuridad se encuentra una puerta entreabierta donde se filtra luz. La última alma en pena de ese vacío se arrastra victoriosa, dejando un camino de sangre atrás, un pasado turbio lleno de muerte donde el tiempo estaba congelado y el sol hace rato dormía. Llevaba una máscara que representaba toda esa ira oculta, ese rejunte de furia y dolor que soñaba abandonar si lograba conseguir llegar hasta la puerta. Intentó arrancarla de su rostro, pero el medio era mucho mayor, sabía que si seguía en ese mundo donde las sombras lo acechaban iba a volverse completamente loco.",
+    "src": "audio/ab9ae44afadd618cf348a3c6.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice-gguf"
+  },
+  "exercise:vocab:lecturas-word-61": {
+    "text": "Entre las temibles penumbras de toda esa furia indómita imbuida en profunda desesperación, al fondo de ese abismo repleto de miedo y oscuridad se encuentra una puerta entreabierta donde se filtra luz. La última alma en pena de ese vacío se arrastra victoriosa, dejando un camino de sangre atrás, un pasado turbio lleno de muerte donde el tiempo estaba congelado y el sol hace rato dormía. Llevaba una máscara que representaba toda esa ira oculta, ese rejunte de furia y dolor que soñaba abandonar si lograba conseguir llegar hasta la puerta. Intentó arrancarla de su rostro, pero el medio era mucho mayor, sabía que si seguía en ese mundo donde las sombras lo acechaban iba a volverse completamente loco.",
+    "src": "audio/ab9ae44afadd618cf348a3c6.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice-gguf"
+  },
+  "exercise:vocab:lecturas-word-62": {
+    "text": "Entre las temibles penumbras de toda esa furia indómita imbuida en profunda desesperación, al fondo de ese abismo repleto de miedo y oscuridad se encuentra una puerta entreabierta donde se filtra luz. La última alma en pena de ese vacío se arrastra victoriosa, dejando un camino de sangre atrás, un pasado turbio lleno de muerte donde el tiempo estaba congelado y el sol hace rato dormía. Llevaba una máscara que representaba toda esa ira oculta, ese rejunte de furia y dolor que soñaba abandonar si lograba conseguir llegar hasta la puerta. Intentó arrancarla de su rostro, pero el medio era mucho mayor, sabía que si seguía en ese mundo donde las sombras lo acechaban iba a volverse completamente loco.",
+    "src": "audio/ab9ae44afadd618cf348a3c6.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice-gguf"
+  },
+  "exercise:vocab:lecturas-word-63": {
+    "text": "Entre las temibles penumbras de toda esa furia indómita imbuida en profunda desesperación, al fondo de ese abismo repleto de miedo y oscuridad se encuentra una puerta entreabierta donde se filtra luz. La última alma en pena de ese vacío se arrastra victoriosa, dejando un camino de sangre atrás, un pasado turbio lleno de muerte donde el tiempo estaba congelado y el sol hace rato dormía. Llevaba una máscara que representaba toda esa ira oculta, ese rejunte de furia y dolor que soñaba abandonar si lograba conseguir llegar hasta la puerta. Intentó arrancarla de su rostro, pero el medio era mucho mayor, sabía que si seguía en ese mundo donde las sombras lo acechaban iba a volverse completamente loco.",
+    "src": "audio/ab9ae44afadd618cf348a3c6.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice-gguf"
+  },
+  "exercise:vocab:lecturas-word-64": {
+    "text": "Entre las temibles penumbras de toda esa furia indómita imbuida en profunda desesperación, al fondo de ese abismo repleto de miedo y oscuridad se encuentra una puerta entreabierta donde se filtra luz. La última alma en pena de ese vacío se arrastra victoriosa, dejando un camino de sangre atrás, un pasado turbio lleno de muerte donde el tiempo estaba congelado y el sol hace rato dormía. Llevaba una máscara que representaba toda esa ira oculta, ese rejunte de furia y dolor que soñaba abandonar si lograba conseguir llegar hasta la puerta. Intentó arrancarla de su rostro, pero el medio era mucho mayor, sabía que si seguía en ese mundo donde las sombras lo acechaban iba a volverse completamente loco.",
+    "src": "audio/ab9ae44afadd618cf348a3c6.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice-gguf"
+  },
+  "exercise:vocab:lecturas-word-65": {
+    "text": "Entre las temibles penumbras de toda esa furia indómita imbuida en profunda desesperación, al fondo de ese abismo repleto de miedo y oscuridad se encuentra una puerta entreabierta donde se filtra luz. La última alma en pena de ese vacío se arrastra victoriosa, dejando un camino de sangre atrás, un pasado turbio lleno de muerte donde el tiempo estaba congelado y el sol hace rato dormía. Llevaba una máscara que representaba toda esa ira oculta, ese rejunte de furia y dolor que soñaba abandonar si lograba conseguir llegar hasta la puerta. Intentó arrancarla de su rostro, pero el medio era mucho mayor, sabía que si seguía en ese mundo donde las sombras lo acechaban iba a volverse completamente loco.",
+    "src": "audio/ab9ae44afadd618cf348a3c6.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice-gguf"
+  },
+  "exercise:vocab:lecturas-word-66": {
+    "text": "Entre las temibles penumbras de toda esa furia indómita imbuida en profunda desesperación, al fondo de ese abismo repleto de miedo y oscuridad se encuentra una puerta entreabierta donde se filtra luz. La última alma en pena de ese vacío se arrastra victoriosa, dejando un camino de sangre atrás, un pasado turbio lleno de muerte donde el tiempo estaba congelado y el sol hace rato dormía. Llevaba una máscara que representaba toda esa ira oculta, ese rejunte de furia y dolor que soñaba abandonar si lograba conseguir llegar hasta la puerta. Intentó arrancarla de su rostro, pero el medio era mucho mayor, sabía que si seguía en ese mundo donde las sombras lo acechaban iba a volverse completamente loco.",
+    "src": "audio/ab9ae44afadd618cf348a3c6.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice-gguf"
+  },
+  "exercise:vocab:lecturas-word-67": {
+    "text": "Entre las temibles penumbras de toda esa furia indómita imbuida en profunda desesperación, al fondo de ese abismo repleto de miedo y oscuridad se encuentra una puerta entreabierta donde se filtra luz. La última alma en pena de ese vacío se arrastra victoriosa, dejando un camino de sangre atrás, un pasado turbio lleno de muerte donde el tiempo estaba congelado y el sol hace rato dormía. Llevaba una máscara que representaba toda esa ira oculta, ese rejunte de furia y dolor que soñaba abandonar si lograba conseguir llegar hasta la puerta. Intentó arrancarla de su rostro, pero el medio era mucho mayor, sabía que si seguía en ese mundo donde las sombras lo acechaban iba a volverse completamente loco.",
+    "src": "audio/ab9ae44afadd618cf348a3c6.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice-gguf"
+  },
+  "reading:lectura-01:passage:0": {
+    "text": "Entre las temibles penumbras de toda esa furia indómita imbuida en profunda desesperación, al fondo de ese abismo repleto de miedo y oscuridad se encuentra una puerta entreabierta donde se filtra luz. La última alma en pena de ese vacío se arrastra victoriosa, dejando un camino de sangre atrás, un pasado turbio lleno de muerte donde el tiempo estaba congelado y el sol hace rato dormía. Llevaba una máscara que representaba toda esa ira oculta, ese rejunte de furia y dolor que soñaba abandonar si lograba conseguir llegar hasta la puerta. Intentó arrancarla de su rostro, pero el medio era mucho mayor, sabía que si seguía en ese mundo donde las sombras lo acechaban iba a volverse completamente loco.",
+    "src": "audio/ab9ae44afadd618cf348a3c6.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice-gguf"
+  },
+  "exercise:vocab:lecturas-word-24": {
+    "text": "Eclipsada mi vida desde que vivo dormido",
+    "src": "audio/cc34630ca1de5ad7416a643d.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice"
+  },
+  "exercise:vocab:lecturas-word-25": {
+    "text": "La luz de su faro no se encenderá jamás ",
+    "src": "audio/f5676358da6fca5da575cbe2.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice"
+  },
+  "exercise:vocab:lecturas-word-75": {
+    "text": "La luz de su faro no se encenderá jamás ",
+    "src": "audio/f5676358da6fca5da575cbe2.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice"
+  },
+  "exercise:vocab:lecturas-word-97": {
+    "text": "Le sigues plantando semillas a tu jardín",
+    "src": "audio/7ae62074cd8b32a016301729.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice"
+  },
+  "exercise:grammar:pasttense:pt25": {
+    "text": "Justo cuando salía, llegó (llegar) Juan.",
+    "src": "audio/d3b95ce8a7be5f29f4e32eb7.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice"
+  },
+  "exercise:vocab:lecturas-word-70": {
+    "text": "Nada fluye en este suelo ya, ni nadie cree que algo crecerá en este lugar. Nada muerde esta carne ya, ni nadie cree que algo vivirá en este lugar. Nada vive demasiado ya, ni nadie cree que algo respirará en este lugar. Nada vuela en el cielo ya, ni nadie cree que alguien arreglará este lugar. Nada cae desde la mesa ya, ni nadie cree que algo se levantará en este lugar. Nada envejece en esta tierra ya, ni nadie cree que algo existirá en este lugar. La nada se pierde y gira en espiral, mientras nadie observa como se destruye este lugar.",
+    "src": "audio/2a70bf1c57a79274a820b699.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice-gguf"
+  },
+  "exercise:vocab:lecturas-word-71": {
+    "text": "Nada fluye en este suelo ya, ni nadie cree que algo crecerá en este lugar. Nada muerde esta carne ya, ni nadie cree que algo vivirá en este lugar. Nada vive demasiado ya, ni nadie cree que algo respirará en este lugar. Nada vuela en el cielo ya, ni nadie cree que alguien arreglará este lugar. Nada cae desde la mesa ya, ni nadie cree que algo se levantará en este lugar. Nada envejece en esta tierra ya, ni nadie cree que algo existirá en este lugar. La nada se pierde y gira en espiral, mientras nadie observa como se destruye este lugar.",
+    "src": "audio/2a70bf1c57a79274a820b699.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice-gguf"
+  },
+  "reading:lectura-03": {
+    "text": "Nada fluye en este suelo ya, ni nadie cree que algo crecerá en este lugar. Nada muerde esta carne ya, ni nadie cree que algo vivirá en este lugar. Nada vive demasiado ya, ni nadie cree que algo respirará en este lugar. Nada vuela en el cielo ya, ni nadie cree que alguien arreglará este lugar. Nada cae desde la mesa ya, ni nadie cree que algo se levantará en este lugar. Nada envejece en esta tierra ya, ni nadie cree que algo existirá en este lugar. La nada se pierde y gira en espiral, mientras nadie observa como se destruye este lugar.",
+    "src": "audio/2a70bf1c57a79274a820b699.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice-gguf"
+  },
+  "reading:lectura-03:passage:0": {
+    "text": "Nada fluye en este suelo ya, ni nadie cree que algo crecerá en este lugar. Nada muerde esta carne ya, ni nadie cree que algo vivirá en este lugar. Nada vive demasiado ya, ni nadie cree que algo respirará en este lugar. Nada vuela en el cielo ya, ni nadie cree que alguien arreglará este lugar. Nada cae desde la mesa ya, ni nadie cree que algo se levantará en este lugar. Nada envejece en esta tierra ya, ni nadie cree que algo existirá en este lugar. La nada se pierde y gira en espiral, mientras nadie observa como se destruye este lugar.",
+    "src": "audio/2a70bf1c57a79274a820b699.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice-gguf"
+  },
+  "exercise:vocab:vocab-pollera": {
+    "text": "Se puso una pollera larga para la fiesta.",
+    "src": "audio/c62bb3980f2632a7512d8fa4.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice"
+  },
+  "exercise:grammar:porpara:pp29": {
+    "text": "Festejamos por todo el barrio de La Boca.",
+    "src": "audio/106d9054f2b4050eac298433.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice"
+  },
+  "exercise:grammar:serestar:se22": {
+    "text": "Los mozos están ocupados en este momento.",
+    "src": "audio/8a318ba06c719c027188f468.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice"
+  },
+  "exercise:vocab:vocab-pilcha": {
+    "text": "Se compró unas pilchas para el casamiento.",
+    "src": "audio/6fdb0b27794a05e104867156.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice"
+  },
+  "reading:lectura-08": {
+    "text": "Mira como el destino se ríe de\nnosotros\nBuscando la felicidad en la felicidad de los otros\nCon esa oscura esencia y ese macabro rostro.\nSolo somos títeres en esta obra\nSomos esa parte que se corta porque sobra\nEstamos rodeados de formas y de sombras.\n\nContinuamos mintiendo\nSeguimos creyendo que somos parte de\nesto\nQue estamos destinados a ser más que piezas de repuesto\n¿Quién te dijo que el protagónico era para honestos?\nLa puerta se cerró\nY ninguno de los dos está dentro Miremos al cielo\nY confesemos que en realidad estamos\nmuertos.",
+    "src": "audio/098964aca6fd90ff27329b5f.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice-gguf"
+  },
+  "reading:lectura-06": {
+    "text": "Mira hacia atrás\nLa luz de su faro no se encenderá jamás \nPrincesa, sueña un poco más\nEn la calma del descanso, el camino\nencontrarás\n\nMira al cielo \nMira al infierno\nMira hacía el fin\nDale la mano\nA tus hermanos \nCamina hasta el fin\nHay tierra en tu ropa \nSangre en tu boca \nLos pies de cristal\nHay fuego en tus ojos \nTus cabellos rojos\nBailan con el mal.\n\nEncerrada\nEn la nada\nSu triste voz cantaba\nEncadenada\nEn su mirada \nEl futuro deseaba\nLa princesa \nYa no reza \nSolo quiere salir\n¿Qué hizo ella? \nDijo la estrella\nAntes de morir",
+    "src": "audio/446bceffcdab1d1a7c9e7f27.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice-gguf"
+  },
+  "exercise:vocab:vocab-pileta": {
+    "text": "En enero vamos todos los días a la pileta.",
+    "src": "audio/c48c7bf488d34d362d1736ff.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice"
+  },
+  "exercise:vocab:lecturas-word-81": {
+    "text": "Es escaso el tiempo que uno le dedica a lo",
+    "src": "audio/fc9c12c9fccd52d38120aa5f.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice"
+  },
+  "exercise:grammar:porpara:pp11": {
+    "text": "para ser un principiante, hablás muy bien.",
+    "src": "audio/8f16e29c23ac428de9467c37.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice"
+  },
+  "exercise:grammar:porpara:pp24": {
+    "text": "Es demasiado difícil para un principiante.",
+    "src": "audio/6745e56be7732b10ecb35cb5.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice"
+  },
+  "reading:lectura-12": {
+    "text": "La mañana me llegó \nEscribí una buena poesía hoy \nLa luz me acarició\nEl viento una buena idea me susurró \nMe acordé que mi almuerzo se coció \nY en mi corazón una puerta se golpeó \nY mi mirada se iluminó\n\nLas manos alguien me tocó \nY en su cara una sonrisa se formó \n\"Calmate un poco\" me dijo su voz \n\"Tengo que ver el sol\" le respondí yo \n\"Tu eres el sol y yo soy su calor\" \n\"Seamos el ocaso y el amanecer de su canción\"\nHoy es uno de esos días \nDonde la vida lo eligió",
+    "src": "audio/e97d8025f2272a277d640750.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice-gguf"
+  },
+  "reading:lectura-10:passage:2": {
+    "text": "Pero no es la cantidad lo que uno más\nextraña\nEs la calidad de los lazos que uno estrechaba \nDuerme somo si no hubiese un mañana \nY no dejes que nadie pise tus sueños \nNieve truene llueve o que el planeta se extinga mañana\nRecuerda que lo que te hace especial \nLo que te separa del principio y el final \nEs la capacidad que tenemos los humanos \nDe retroceder para volar más allá.",
+    "src": "audio/3299ea6d7b2b23d159ab2518.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice-gguf"
+  },
+  "exercise:grammar:porpara:pp37": {
+    "text": "Salí para Palermo a buscar un café copado.",
+    "src": "audio/505ab5cde5550d0447951757.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice"
+  },
+  "exercise:grammar:porpara:pp39": {
+    "text": "para ser un equipo chico, juegan muy bien.",
+    "src": "audio/10e47265838d0071deaa8693.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice"
+  },
+  "exercise:grammar:serestar:se28": {
+    "text": "Los chicos están contentos con la noticia.",
+    "src": "audio/c64fe55787a2bf432a06388a.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice"
+  },
+  "exercise:grammar:serestar:se32": {
+    "text": "El estadio está vacío después del partido.",
+    "src": "audio/47885f87627a9fc655151d0d.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice"
+  },
+  "reading:lectura-09": {
+    "text": "Vivo en un estado permanente Donde el sol sale por el este Y cae por el oeste\nDonde la lluvia amenaza con verme Y tu alma amenaza con tenerme\nPinto un cuadro del poniente\nEn él, la luna me muestra los dientes Tengo miedo de dormir y no despertar al día siguiente\nQuizás estaré a salvo de los monstruos de mi mente\nMientras la luz de los soles me ilumine\neternamente.",
+    "src": "audio/15b1486d334a24b618e23bcd.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice-gguf"
+  },
+  "reading:lectura-09:passage:0": {
+    "text": "Vivo en un estado permanente Donde el sol sale por el este Y cae por el oeste\nDonde la lluvia amenaza con verme Y tu alma amenaza con tenerme\nPinto un cuadro del poniente\nEn él, la luna me muestra los dientes Tengo miedo de dormir y no despertar al día siguiente\nQuizás estaré a salvo de los monstruos de mi mente\nMientras la luz de los soles me ilumine\neternamente.",
+    "src": "audio/15b1486d334a24b618e23bcd.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice-gguf"
+  },
+  "reading:lectura-13:passage:2": {
+    "text": "Cuando ya no tuvo armas en la mano Cuando descubrió que gritar era en\nvano\nCuando tuvo de cara a su consciencia Se debatió entre escribir o escuchar\nY el humano escribió su día en un\npapel\nEscuchó a la naturaleza crecer Y miró con deseos el atardecer El mundo no se paraba de mover Y no sería lo mismo sin él Tan pequeño ese ser\nCapaz de causar daño y placer.",
+    "src": "audio/66ef276160669f08688f90d0.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice-gguf"
+  },
+  "exercise:grammar:porpara:pp17": {
+    "text": "Este regalo es para el cumpleaños de Lucía.",
+    "src": "audio/c9b3c7c15708ced9c5f96eb5.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice"
+  },
+  "exercise:vocab:lecturas-word-32": {
+    "text": "Con esa oscura esencia y ese macabro rostro.",
+    "src": "audio/455e68d4909263cd222330af.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice"
+  },
+  "exercise:grammar:porpara:pp26": {
+    "text": "Me rompí el alma por Boca y no ganamos nada.",
+    "src": "audio/b867aa417f8a448739ad6787.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice"
+  },
+  "exercise:grammar:porpara:pp32": {
+    "text": "Che, ¿te puedo llamar por el face más tarde?",
+    "src": "audio/49205a59908ffbdd5bd27a55.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice"
+  },
+  "reading:lectura-24:passage:1": {
+    "text": "La ciudad oscurece \nEn este momento todo le pertenece \nLos edificios cobran vida\nLa sangre joven es su mejor comida \nLes dejaran ver el mundo desde arriba \nLes darán una pisca del juego de la libertad\nCon la miel en los labios \nNo les dejan pensar lo contrario \nLos eslabones débiles al escenario\nY detrás los que manejan el vestuario",
+    "src": "audio/db41a48b23d988b30489e58e.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice-gguf"
+  },
+  "reading:lectura-04": {
+    "text": "En ese pequeño espacio que se oscurece En ese fragmento donde la memoria decrece En ese resplandor efimero que ya no aparece En ese lugar donde la juventud ya no florece\nAhí, ese instante\nTe preguntarás cuantos días tienes restantes En el medio de tu habitación expectantes Aquellos sueños,\nQue quedaron en las sombras distantes.",
+    "src": "audio/1c2ea6e3117efb5d8b41ea93.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice-gguf"
+  },
+  "reading:lectura-04:passage:0": {
+    "text": "En ese pequeño espacio que se oscurece En ese fragmento donde la memoria decrece En ese resplandor efimero que ya no aparece En ese lugar donde la juventud ya no florece\nAhí, ese instante\nTe preguntarás cuantos días tienes restantes En el medio de tu habitación expectantes Aquellos sueños,\nQue quedaron en las sombras distantes.",
+    "src": "audio/1c2ea6e3117efb5d8b41ea93.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice-gguf"
+  },
+  "reading:lectura-07": {
+    "text": "Una lapicera\nUn cuaderno\nUn lugar donde soñar despierto\nUna luz\nUna senda\nUn refugio donde reposar las ideas\n\nUna sombra\nUn respiro profundo\nUn lugar donde estar en mi mundo\nUna nave\nUna brecha\nUn portal para viajar a las estrellas\nUn inicio\nUn desenlace\nUn punto final para cubrirme hasta que la lluvia pase.",
+    "src": "audio/2ecd456b3413afa6fc29d288.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice-gguf"
+  },
+  "exercise:grammar:porpara:pp38": {
+    "text": "Nos cagamos de risa por lo que dijo el pibe.",
+    "src": "audio/45e891f04f2d07e9559bb8ff.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice"
+  },
+  "exercise:grammar:serestar:se30": {
+    "text": "Bariloche está en la provincia de Río Negro.",
+    "src": "audio/170684fe1a7f7ffcfce0d2b7.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice"
+  },
+  "exercise:vocab:lecturas-word-41": {
+    "text": "\"Seamos el ocaso y el amanecer de su canción\"",
+    "src": "audio/7c4e1a21fc77569c409e7bd7.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice"
+  },
+  "exercise:vocab:lecturas-word-83": {
+    "text": "\"Seamos el ocaso y el amanecer de su canción\"",
+    "src": "audio/7c4e1a21fc77569c409e7bd7.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice"
+  },
+  "exercise:grammar:porpara:pp30": {
+    "text": "Lo cambiaron al nueve por el zurdo del medio.",
+    "src": "audio/e79ecde5fb6f1b31d5bd2f6c.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice"
+  },
+  "exercise:vocab:lecturas-word-54": {
+    "text": "El sentido de la vida es dejar un legado. La mejor forma de pensar sobre la vida es pensar en aquellos que ya la han transitado. La huella que han dejado nuestros familiares, amigos, conocidos y también la huella que han dejado aquellas personas anónimas y famosas que tanto han brindado a nuestra vida.",
+    "src": "audio/6915d092145ecc285072d37a.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice-gguf"
+  },
+  "exercise:vocab:lecturas-word-55": {
+    "text": "El sentido de la vida es dejar un legado. La mejor forma de pensar sobre la vida es pensar en aquellos que ya la han transitado. La huella que han dejado nuestros familiares, amigos, conocidos y también la huella que han dejado aquellas personas anónimas y famosas que tanto han brindado a nuestra vida.",
+    "src": "audio/6915d092145ecc285072d37a.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice-gguf"
+  },
+  "exercise:vocab:lecturas-word-109": {
+    "text": "El sentido de la vida es dejar un legado. La mejor forma de pensar sobre la vida es pensar en aquellos que ya la han transitado. La huella que han dejado nuestros familiares, amigos, conocidos y también la huella que han dejado aquellas personas anónimas y famosas que tanto han brindado a nuestra vida.",
+    "src": "audio/6915d092145ecc285072d37a.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice-gguf"
+  },
+  "reading:lectura-31:passage:0": {
+    "text": "El sentido de la vida es dejar un legado. La mejor forma de pensar sobre la vida es pensar en aquellos que ya la han transitado. La huella que han dejado nuestros familiares, amigos, conocidos y también la huella que han dejado aquellas personas anónimas y famosas que tanto han brindado a nuestra vida.",
+    "src": "audio/6915d092145ecc285072d37a.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice-gguf"
+  },
+  "reading:lectura-24:passage:0": {
+    "text": "Bienvenido a la ciudad de edificios altos \nDonde el día termina muy temprano\nDonde los miedos viven hacinados \nDonde los sueños se venden enlatados \nLa ciudad de los grandes saltos \nTodo tiene un precio\nAunque el costo sea caro\nUn nuevo traje, un sombrero raro \nTe irá bien siempre que comas de su mano",
+    "src": "audio/c063c01cbaf4a7351e08f88b.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice-gguf"
+  },
+  "reading:lectura-10:passage:0": {
+    "text": "Haz lo que te haga feliz\nLa vida te convierte en mejor aprendiz Este mundo ya está lo suficientemente gris Como para seguir oscureciendo su matiz\nYa estamos llenos de vibras raras Ya estamos llenos de malas palabras Ya estamos vacios de vivir sin alma\nYa estamos vaciando todos los pozos de la calma.",
+    "src": "audio/2744f107ddc7c04ba8d6bcd6.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice-gguf"
+  },
+  "exercise:grammar:porpara:pp36": {
+    "text": "Tomé el bondi para no llegar tarde al laburo.",
+    "src": "audio/5a571e9d94458ef908c9089e.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice"
+  },
+  "exercise:grammar:pasttense:pt19": {
+    "text": "Mientras ella hablaba (hablar), yo tomé nota.",
+    "src": "audio/69dec78d52ff7c590e25f43e.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice"
+  },
+  "exercise:grammar:pasttense:pt29": {
+    "text": "De pibe siempre iba a la cancha con mi viejo.",
+    "src": "audio/a77e7724af3157355e6db345.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice"
+  },
+  "exercise:vocab:lecturas-word-37": {
+    "text": "Es la calidad de los lazos que uno estrechaba ",
+    "src": "audio/7fead5d95b8fa49997667961.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice"
+  },
+  "reading:lectura-08:passage:1": {
+    "text": "Continuamos mintiendo\nSeguimos creyendo que somos parte de\nesto\nQue estamos destinados a ser más que piezas de repuesto\n¿Quién te dijo que el protagónico era para honestos?\nLa puerta se cerró\nY ninguno de los dos está dentro Miremos al cielo\nY confesemos que en realidad estamos\nmuertos.",
+    "src": "audio/e1114fb5f18dcd53d0f5813d.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice-gguf"
+  },
+  "reading:lectura-02": {
+    "text": "Mientras seas la luz de la vida\nYo seré la sombra del camino\nMientras acaricies con celo tu vida\nYo acariciaré las sobras del destino.\nMientras sientas el frio de la brisa\nYo sentiré el calor de los sueños\nMientras caigas de nuevo en la risa\nYo me caeré ante esos labios risueños.",
+    "src": "audio/b099ab10b9d135b81acd2f0e.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice-gguf"
+  },
+  "reading:lectura-02:passage:0": {
+    "text": "Mientras seas la luz de la vida\nYo seré la sombra del camino\nMientras acaricies con celo tu vida\nYo acariciaré las sobras del destino.\nMientras sientas el frio de la brisa\nYo sentiré el calor de los sueños\nMientras caigas de nuevo en la risa\nYo me caeré ante esos labios risueños.",
+    "src": "audio/b099ab10b9d135b81acd2f0e.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice-gguf"
+  },
+  "exercise:vocab:lecturas-word-57": {
+    "text": "La vida es una constante muestra de que existe el mal y que vive entre todos nosotros, siempre que sale el sol tenemos la posibilidad de elegir si vamos a contribuir en hacerle la vida imposible al otro o por el contrario ayudar a que su existencia sea un poco más llevadera.",
+    "src": "audio/85145cc8291166c7ed8088c2.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice-gguf"
+  },
+  "reading:lectura-31:passage:3": {
+    "text": "La vida es una constante muestra de que existe el mal y que vive entre todos nosotros, siempre que sale el sol tenemos la posibilidad de elegir si vamos a contribuir en hacerle la vida imposible al otro o por el contrario ayudar a que su existencia sea un poco más llevadera.",
+    "src": "audio/85145cc8291166c7ed8088c2.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice-gguf"
+  },
+  "exercise:vocab:lecturas-word-114": {
+    "text": "Simples como el reflejo que se quedó sin cara.",
+    "src": "audio/7726a7d10f3d805e0e5ba985.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice"
+  },
+  "exercise:grammar:pasttense:pt15": {
+    "text": "El local abría (abrir) a las 9 todos los días.",
+    "src": "audio/b82880e2967581fbfe0131fd.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice"
+  },
+  "exercise:grammar:pasttense:pt17": {
+    "text": "El departamento era (ser) pequeño pero cómodo.",
+    "src": "audio/589eb1c6b7a87a58147957f7.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice"
+  },
+  "exercise:grammar:porpara:pp33": {
+    "text": "Me quedé sin guita por culpa del asado de ayer.",
+    "src": "audio/a1b96a3950e6a56b81c0a078.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice"
+  },
+  "reading:lectura-13:passage:1": {
+    "text": "Cuando vio las heridas en sus manos\nLe gritó al cielo en busca de un milagro Cuando tuvo de cara al nunca visto Se debatió entre reír o llorar\nColmando su paciencia Tuvo que recurrir de nuevo a la violencia\nCuando de cara a su existencia\nSe debatió entre resistir o escapar",
+    "src": "audio/ddb173ebd646dc0eedc6bce7.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice-gguf"
+  },
+  "reading:lectura-12:passage:1": {
+    "text": "Las manos alguien me tocó \nY en su cara una sonrisa se formó \n\"Calmate un poco\" me dijo su voz \n\"Tengo que ver el sol\" le respondí yo \n\"Tu eres el sol y yo soy su calor\" \n\"Seamos el ocaso y el amanecer de su canción\"\nHoy es uno de esos días \nDonde la vida lo eligió",
+    "src": "audio/fdf2b83a6f3aa1ddc637e699.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice-gguf"
+  },
+  "reading:lectura-13:passage:0": {
+    "text": "Desde que la historia tiene memoria El ser humano aprendió a hablar Cuando tuvo de cara al destino\nSe debatió entré amar o luchar\nComo una lámpara que se enciende Se generó una duda en su mente Cuando se tuvo de cara a sí mismo Se debatió entre el bien y el mal",
+    "src": "audio/e5efb675afc245580dbeef97.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice-gguf"
+  },
+  "exercise:grammar:serestar:se36": {
+    "text": "Ese músico está aburrido durante la entrevista.",
+    "src": "audio/5e7292914e45675e21579425.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice"
+  },
+  "exercise:grammar:pasttense:pt9": {
+    "text": "El cielo estaba (estar) nublado toda la mañana.",
+    "src": "audio/b7ba5087053412d282bafb12.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice"
+  },
+  "reading:lectura-20": {
+    "text": "Si puedes leer esto Significa que estás muerto.",
+    "src": "audio/03bdec1eed64d3d429d6e04a.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice"
+  },
+  "reading:lectura-20:passage:0": {
+    "text": "Si puedes leer esto Significa que estás muerto.",
+    "src": "audio/03bdec1eed64d3d429d6e04a.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice"
+  },
+  "exercise:grammar:porpara:pp35": {
+    "text": "Se coparon todos por el pibe nuevo en la cancha.",
+    "src": "audio/a88830cf54c0afe63d41f15d.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice"
+  },
+  "reading:lectura-08:passage:0": {
+    "text": "Mira como el destino se ríe de\nnosotros\nBuscando la felicidad en la felicidad de los otros\nCon esa oscura esencia y ese macabro rostro.\nSolo somos títeres en esta obra\nSomos esa parte que se corta porque sobra\nEstamos rodeados de formas y de sombras.",
+    "src": "audio/b0a93cd40784cf6647903350.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice-gguf"
+  },
+  "exercise:vocab:lecturas-word-56": {
+    "text": "Es inevitable no pensar en el sentido de la vida sin poner a la muerte de por medio. La mayor paradoja de todas, vivir para luego morir. Creo que la vida es una prueba constante de que en algún momento nos vamos a ir de este mundo.",
+    "src": "audio/94c7f90d09ddcec406c18a44.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice-gguf"
+  },
+  "reading:lectura-31:passage:1": {
+    "text": "Es inevitable no pensar en el sentido de la vida sin poner a la muerte de por medio. La mayor paradoja de todas, vivir para luego morir. Creo que la vida es una prueba constante de que en algún momento nos vamos a ir de este mundo.",
+    "src": "audio/94c7f90d09ddcec406c18a44.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice-gguf"
+  },
+  "reading:lectura-31:passage:4": {
+    "text": "Todos tenemos un mundo interno que siempre parece estar dispuesto extinguirse, solo va a quedar de nosotros las buenas o malas decisiones que decidamos dejar en el camino y que van a perdurar luego de nuestra inevitable\nmuerte.",
+    "src": "audio/871e6fa106fe5437256260eb.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice-gguf"
+  },
+  "reading:lectura-11": {
+    "text": "Hoy su habitación es una anécdota, es un cuento que se va contando todos los días y que puede ser todo y más. Pero en el fondo no quiere que su espacio seguro se modifique, quiere que todo vuelva a ser más\nfamiliar, más suyo.",
+    "src": "audio/c481cecbc803703dd08cf8c4.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice-gguf"
+  },
+  "reading:lectura-11:passage:0": {
+    "text": "Hoy su habitación es una anécdota, es un cuento que se va contando todos los días y que puede ser todo y más. Pero en el fondo no quiere que su espacio seguro se modifique, quiere que todo vuelva a ser más\nfamiliar, más suyo.",
+    "src": "audio/c481cecbc803703dd08cf8c4.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice-gguf"
+  },
+  "exercise:grammar:pasttense:pt4": {
+    "text": "El martes pasado ella llamó (llamar) tres veces.",
+    "src": "audio/e143a3f608e9b7d82da7c78b.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice"
+  },
+  "exercise:vocab:lecturas-word-74": {
+    "text": "El destino me jugó una trampa En la que he caído.",
+    "src": "audio/0d09f13e9fbd6908e7276c0a.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice"
+  },
+  "exercise:vocab:lecturas-word-79": {
+    "text": "Quizás estaré a salvo de los monstruos de mi mente",
+    "src": "audio/c4eef2209a7d74f41adb8007.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice"
+  },
+  "exercise:vocab:lecturas-word-101": {
+    "text": "En los oscuro con los brasos cruzados Los ciclones",
+    "src": "audio/a27e32c922c56cf3fbacacbf.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice"
+  },
+  "reading:lectura-06:passage:1": {
+    "text": "Mira al cielo \nMira al infierno\nMira hacía el fin\nDale la mano\nA tus hermanos \nCamina hasta el fin\nHay tierra en tu ropa \nSangre en tu boca \nLos pies de cristal\nHay fuego en tus ojos \nTus cabellos rojos\nBailan con el mal.",
+    "src": "audio/6cac46e8eddb9b7cdcaf3d90.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice-gguf"
+  },
+  "reading:lectura-19": {
+    "text": "Encuentro un susurro en cada frase \nQue te recuerda algo que conocías \nPero que no sabías que te seguía\nEn cada uno de tus actos\nEn cada uno de tus tactos \nEsa frase que te acompaña \nPero que un poco te daña",
+    "src": "audio/f16ee0aac80ab8f4233c2ea8.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice-gguf"
+  },
+  "reading:lectura-19:passage:0": {
+    "text": "Encuentro un susurro en cada frase \nQue te recuerda algo que conocías \nPero que no sabías que te seguía\nEn cada uno de tus actos\nEn cada uno de tus tactos \nEsa frase que te acompaña \nPero que un poco te daña",
+    "src": "audio/f16ee0aac80ab8f4233c2ea8.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice-gguf"
+  },
+  "reading:lectura-12:passage:0": {
+    "text": "La mañana me llegó \nEscribí una buena poesía hoy \nLa luz me acarició\nEl viento una buena idea me susurró \nMe acordé que mi almuerzo se coció \nY en mi corazón una puerta se golpeó \nY mi mirada se iluminó",
+    "src": "audio/3948b98d71b64bad7f612dfa.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice-gguf"
+  },
+  "reading:lectura-31:passage:2": {
+    "text": "Hay que vivir el presente, es cierto, pero también hay que recordar el pasado para aprender y mirar hacia el futuro para reflexionar sobre qué vida le vamos a dejar a los que vengan después de\nnosotros.",
+    "src": "audio/e7889076bc781d8ae1195659.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice-gguf"
+  },
+  "exercise:grammar:porpara:pp34": {
+    "text": "Hice una vaquita para comprarle la torta a la seño.",
+    "src": "audio/ff4b58f876a5d9a50e468bda.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice"
+  },
+  "exercise:grammar:pasttense:pt5": {
+    "text": "Mientras yo estudiaba (estudiar), llegó tu mensaje.",
+    "src": "audio/ea377726cb4728fb5b4809a7.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice"
+  },
+  "reading:lectura-32": {
+    "text": "Quiero ser feliz\nY no morir de hambre en el intento",
+    "src": "audio/2a92ef9dbc89680957133133.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice"
+  },
+  "reading:lectura-32:passage:0": {
+    "text": "Quiero ser feliz\nY no morir de hambre en el intento",
+    "src": "audio/2a92ef9dbc89680957133133.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice"
+  },
+  "exercise:vocab:lecturas-word-78": {
+    "text": "¿Quién te dijo que el protagónico era para honestos?",
+    "src": "audio/0c018f8f62f8b59879323499.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice"
+  },
+  "reading:lectura-07:passage:1": {
+    "text": "Una sombra\nUn respiro profundo\nUn lugar donde estar en mi mundo\nUna nave\nUna brecha\nUn portal para viajar a las estrellas\nUn inicio\nUn desenlace\nUn punto final para cubrirme hasta que la lluvia pase.",
+    "src": "audio/b4e5da18fedabbbfc62b1567.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice-gguf"
+  },
+  "reading:lectura-23": {
+    "text": "Todo esta en llamas\nNada entra en tu estado de conservación\nJuegas con las cenizas\nAun crees que puede crecer algo ahí \nMientras todo el campo se quema\nLe sigues plantando semillas a tu jardín",
+    "src": "audio/addd0767ddad22b8556f3f4f.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice-gguf"
+  },
+  "reading:lectura-23:passage:0": {
+    "text": "Todo esta en llamas\nNada entra en tu estado de conservación\nJuegas con las cenizas\nAun crees que puede crecer algo ahí \nMientras todo el campo se quema\nLe sigues plantando semillas a tu jardín",
+    "src": "audio/addd0767ddad22b8556f3f4f.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice-gguf"
+  },
+  "reading:lectura-10:passage:1": {
+    "text": "Es escaso el tiempo que uno le dedica a lo\nque ama\nEs tan escaso que podrías soñarlo en tu\ncama\nNo podrás recuperarlo ni por arte de magia No será lo mismo aunque los recuerdes con\nnostalgia",
+    "src": "audio/531e9a1ae09eafea7ccebf60.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice-gguf"
+  },
+  "reading:lectura-25": {
+    "text": "Siguiendo el camino de la furia Gritandole a los vasos\nRompiendo todo en pedazos\nEn los oscuro con los brasos cruzados Los ciclones\nQue amenazan con ser tornados Como la lluvia van a caer.",
+    "src": "audio/88e66ed9563559f3f823517e.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice-gguf"
+  },
+  "reading:lectura-25:passage:0": {
+    "text": "Siguiendo el camino de la furia Gritandole a los vasos\nRompiendo todo en pedazos\nEn los oscuro con los brasos cruzados Los ciclones\nQue amenazan con ser tornados Como la lluvia van a caer.",
+    "src": "audio/88e66ed9563559f3f823517e.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice-gguf"
+  },
+  "exercise:grammar:pasttense:pt24": {
+    "text": "De chico jugaba al fútbol todos los fines de semana.",
+    "src": "audio/3153bb5521ce6e99335b6143.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice"
+  },
+  "exercise:grammar:pasttense:pt30": {
+    "text": "Anoche morfamos un asado tremendo en lo de Carlitos.",
+    "src": "audio/1a2440b1f8cc8f0e9d8be94c.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice"
+  },
+  "exercise:vocab:lecturas-word-34": {
+    "text": "Que estamos destinados a ser más que piezas de repuesto",
+    "src": "audio/ac2a3e42b94e321e02b98880.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice"
+  },
+  "reading:lectura-05:passage:2": {
+    "text": "Latido, Latido\nNadando en mi lago como bebe recién\nnacido\nLatido, Latido\nExtraño esos días donde no importaba el destino\nLatido, Latido\nLa moneda cayó\nY no del lado que hubiera preferido.",
+    "src": "audio/98198bda34eb49a1c955de40.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice-gguf"
+  },
+  "reading:lectura-36": {
+    "text": "Seas lo que seas \nNunca arrugues\nLa historia que deseas",
+    "src": "audio/40c2d219ccb344ef3ed3387d.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice"
+  },
+  "reading:lectura-36:passage:0": {
+    "text": "Seas lo que seas \nNunca arrugues\nLa historia que deseas",
+    "src": "audio/40c2d219ccb344ef3ed3387d.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice"
+  },
+  "reading:lectura-05:passage:3": {
+    "text": "Latido, Latido\nCaí en la tentación y la manzana he\nmordido\nLatido, Latido\nEclipsada mi vida desde que vivo dormido\nLatido, Latido\nLa máquina me habla\nY no fui yo quien la ha encendido.",
+    "src": "audio/526cde52ea57a0a83de8732f.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice-gguf"
+  },
+  "reading:lectura-26": {
+    "text": "Una máquina de escribir \nQue escupe hojas que nunca serán\nescritas\nCada hoja en blanco\nEs una esperanza que se muere \nEs una idea que se ahoga y palidece \nY en ese camino nada florece.",
+    "src": "audio/fe354743ed0c54466357d832.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice-gguf"
+  },
+  "reading:lectura-26:passage:0": {
+    "text": "Una máquina de escribir \nQue escupe hojas que nunca serán\nescritas\nCada hoja en blanco\nEs una esperanza que se muere \nEs una idea que se ahoga y palidece \nY en ese camino nada florece.",
+    "src": "audio/fe354743ed0c54466357d832.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice-gguf"
+  },
+  "reading:lectura-30": {
+    "text": "Estoy sobre una almohada de plumas \nBuscando el sueño en el cielo a oscuras \nDeseando llegar al paraíso de pinturas \nRasgándome las vestiduras\nSiempre soy el testigo de las aventuras",
+    "src": "audio/0760edeedea366285404dde1.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice-gguf"
+  },
+  "reading:lectura-30:passage:0": {
+    "text": "Estoy sobre una almohada de plumas \nBuscando el sueño en el cielo a oscuras \nDeseando llegar al paraíso de pinturas \nRasgándome las vestiduras\nSiempre soy el testigo de las aventuras",
+    "src": "audio/0760edeedea366285404dde1.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice-gguf"
+  },
+  "reading:lectura-05:passage:1": {
+    "text": "Latido, Latido\nYa no sé qué es cierto o en que he mentido\nLatido, Latido\n¿Estoy en el cielo o estoy en el limbo?\nLatido, Latido\nEl destino me jugó una trampa En la que he caído.",
+    "src": "audio/50f8e72292f9023d20b671dc.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice-gguf"
+  },
+  "exercise:grammar:pasttense:pt36": {
+    "text": "Todos los pibes del barrio hinchaban (hinchar) por Boca.",
+    "src": "audio/82d955c7f0d92fa9507a4181.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice"
+  },
+  "exercise:grammar:porpara:pp31": {
+    "text": "Laburé todo el finde para poder ir al partido el domingo.",
+    "src": "audio/8b2bd0bef55e7d4585a4d8fc.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice"
+  },
+  "exercise:grammar:pasttense:pt28": {
+    "text": "Mientras festejábamos el gol, se cayó el sistema del VAR.",
+    "src": "audio/6209bdd71dbc560fb5a75b56.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice"
+  },
+  "exercise:grammar:pasttense:pt37": {
+    "text": "Ayer caí por lo de mi vieja y me hizo unos ñoquis bárbaros.",
+    "src": "audio/3184dc5130927cb14957199d.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice"
+  },
+  "reading:lectura-06:passage:2": {
+    "text": "Encerrada\nEn la nada\nSu triste voz cantaba\nEncadenada\nEn su mirada \nEl futuro deseaba\nLa princesa \nYa no reza \nSolo quiere salir\n¿Qué hizo ella? \nDijo la estrella\nAntes de morir",
+    "src": "audio/8bb9c8f383053f863ac94082.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice-gguf"
+  },
+  "reading:lectura-34": {
+    "text": "Rotos como el ave que perdió su ala \nTristes como el perro que se fue de casa \nVacíos como el árbol que se quedó sin sabia \nSimples como el reflejo que se quedó sin cara.",
+    "src": "audio/ea4c694850147fac4d7dd73a.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice-gguf"
+  },
+  "reading:lectura-34:passage:0": {
+    "text": "Rotos como el ave que perdió su ala \nTristes como el perro que se fue de casa \nVacíos como el árbol que se quedó sin sabia \nSimples como el reflejo que se quedó sin cara.",
+    "src": "audio/ea4c694850147fac4d7dd73a.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice-gguf"
+  },
+  "reading:lectura-15": {
+    "text": "Entre palabras y estos versos\nEntre retazos\nDe un recuerdo Que va a morir\nLo encontraste demasiado pronto Tendré que llevarme,\nEse sentimiento\nQue vive en mí.\nMatiGodot",
+    "src": "audio/2839215a82f7a4a6f4fa48c1.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice-gguf"
+  },
+  "reading:lectura-15:passage:0": {
+    "text": "Entre palabras y estos versos\nEntre retazos\nDe un recuerdo Que va a morir\nLo encontraste demasiado pronto Tendré que llevarme,\nEse sentimiento\nQue vive en mí.\nMatiGodot",
+    "src": "audio/2839215a82f7a4a6f4fa48c1.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice-gguf"
+  },
+  "reading:lectura-05:passage:4": {
+    "text": "Latido, Latido\nSiento que caigo y que recobro el sentido\nLatido, Latido\nMiro a mis pies y tiemblan de frío\nLatido, Latido\nLentamente\nLlegó al final de lo desconocido.",
+    "src": "audio/625f755feceddaf2e9c66295.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice-gguf"
+  },
+  "reading:lectura-29": {
+    "text": "Fragmentos del lamento\nTan filosos, tan perfectos\nComo cortan, como sangran \nTan fríos e incisivos\nClavados como estacas en el piso \nY mi cuerpo cayendo sobre ellos.",
+    "src": "audio/3696f2e50390a7fabf21781f.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice-gguf"
+  },
+  "reading:lectura-29:passage:0": {
+    "text": "Fragmentos del lamento\nTan filosos, tan perfectos\nComo cortan, como sangran \nTan fríos e incisivos\nClavados como estacas en el piso \nY mi cuerpo cayendo sobre ellos.",
+    "src": "audio/3696f2e50390a7fabf21781f.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice-gguf"
+  },
+  "exercise:grammar:pasttense:pt27": {
+    "text": "Antes el barrio era (ser) más tranquilo, sin tanto quilombo.",
+    "src": "audio/7b641f52cf9e371d0fa2b0cd.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice"
+  },
+  "reading:lectura-22": {
+    "text": "Si los faros que guian tu vida \nPosan su luz en mi\nExistiré.",
+    "src": "audio/cb76be90b0b80b1f0c07131a.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice"
+  },
+  "reading:lectura-22:passage:0": {
+    "text": "Si los faros que guian tu vida \nPosan su luz en mi\nExistiré.",
+    "src": "audio/cb76be90b0b80b1f0c07131a.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice"
+  },
+  "exercise:grammar:pasttense:pt35": {
+    "text": "El miércoles Boca eliminó (eliminar) al River en la semifinal.",
+    "src": "audio/030319e1243b609c45b82091.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice"
+  },
+  "exercise:grammar:pasttense:pt31": {
+    "text": "En ese momento el pibe metió (meter) un golazo de media cancha.",
+    "src": "audio/9b5869b9ef4cc83721bb5130.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice"
+  },
+  "exercise:vocab:lecturas-word-110": {
+    "text": "El sentido de la vida es elegir todos los días que papel vas a protagonizar y afrontarlo dispuesto a cualquier consecuencia. La vida es vivir sin esperar a morir.",
+    "src": "audio/a309d28c51855b0d0823b6b9.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice-gguf"
+  },
+  "reading:lectura-31:passage:5": {
+    "text": "El sentido de la vida es elegir todos los días que papel vas a protagonizar y afrontarlo dispuesto a cualquier consecuencia. La vida es vivir sin esperar a morir.",
+    "src": "audio/a309d28c51855b0d0823b6b9.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice-gguf"
+  },
+  "reading:lectura-05:passage:0": {
+    "text": "Latido, Latido\nMientras cierro los ojos el sol ha salido\nLatido, Latido La espera el tiempo ha valido\nLatido, Latido\nYa no sé lo que siento Pero se quien he sido.",
+    "src": "audio/40ccacf18ede160acc9e99a0.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice-gguf"
+  },
+  "reading:lectura-24:passage:2": {
+    "text": "En la ciudad\nYa todo da igual\nLa gente vive con pena \nMientras ellos controlan lo que piensan \nEsperando el momento perfecto \nPara clavarle un puñal en las venas.",
+    "src": "audio/c6fe142417ceb9423d66d4d5.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice-gguf"
+  },
+  "reading:lectura-28": {
+    "text": "La biblioteca de los que sueñan \nDonde se guardan las capsulas del alma \nHistorias de calma luz y fuerza\nPoemas, cuentos, fábulas y leyendas",
+    "src": "audio/b22242e3fabe5918090aeb20.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice-gguf"
+  },
+  "reading:lectura-28:passage:0": {
+    "text": "La biblioteca de los que sueñan \nDonde se guardan las capsulas del alma \nHistorias de calma luz y fuerza\nPoemas, cuentos, fábulas y leyendas",
+    "src": "audio/b22242e3fabe5918090aeb20.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice-gguf"
+  },
+  "reading:lectura-35": {
+    "text": "El que quiere ser algo que no soy\nYa no brillará\nÉl se oscurecerá\nComo lo hacía yo \nTan lejos del sol\nPero tan cerca de ser quien soy.",
+    "src": "audio/5c413c7b8036d3e1d66651a8.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice-gguf"
+  },
+  "reading:lectura-35:passage:0": {
+    "text": "El que quiere ser algo que no soy\nYa no brillará\nÉl se oscurecerá\nComo lo hacía yo \nTan lejos del sol\nPero tan cerca de ser quien soy.",
+    "src": "audio/5c413c7b8036d3e1d66651a8.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice-gguf"
+  },
+  "reading:lectura-06:passage:0": {
+    "text": "Mira hacia atrás\nLa luz de su faro no se encenderá jamás \nPrincesa, sueña un poco más\nEn la calma del descanso, el camino\nencontrarás",
+    "src": "audio/ba326fc42708cbd31d2958f7.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice-gguf"
+  },
+  "reading:lectura-27": {
+    "text": "Solo estar más tranquilo\nMas allá de lo que ya hemos visto \nSomos esos pájaros que han caido \nY que desean volver a su nido",
+    "src": "audio/269f6e1d754823a8658b6ef8.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice-gguf"
+  },
+  "reading:lectura-27:passage:0": {
+    "text": "Solo estar más tranquilo\nMas allá de lo que ya hemos visto \nSomos esos pájaros que han caido \nY que desean volver a su nido",
+    "src": "audio/269f6e1d754823a8658b6ef8.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice-gguf"
+  },
+  "exercise:grammar:pasttense:pt32": {
+    "text": "Cuando era (ser) chico, Román jugaba distinto; era un fenómeno.",
+    "src": "audio/f266eaa73e4c9157b01f0310.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice"
+  },
+  "exercise:grammar:pasttense:pt33": {
+    "text": "Ayer me cagué (cagar) de frío esperando el bondi en Corrientes.",
+    "src": "audio/b0674b7939cb1b50a1617907.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice"
+  },
+  "exercise:grammar:porpara:pp28": {
+    "text": "Aguanté tres horas en la fila para las entradas de la Bombonera.",
+    "src": "audio/8b1b2335d4c6bbc5bb5144f0.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice"
+  },
+  "exercise:grammar:pasttense:pt26": {
+    "text": "El domingo Boca ganó (ganar) el superclásico de manera increíble.",
+    "src": "audio/edc2eacbf0f7b707d339e268.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice"
+  },
+  "exercise:vocab:lecturas-word-44": {
+    "text": "El joven quiere escribir para ser más sabio que el anciano. El anciano quiere escribir para ser más infantil que el joven.",
+    "src": "audio/e707d6621fd96afbfb6f7711.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice-gguf"
+  },
+  "exercise:vocab:lecturas-word-89": {
+    "text": "El joven quiere escribir para ser más sabio que el anciano. El anciano quiere escribir para ser más infantil que el joven.",
+    "src": "audio/e707d6621fd96afbfb6f7711.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice-gguf"
+  },
+  "exercise:vocab:lecturas-word-90": {
+    "text": "El joven quiere escribir para ser más sabio que el anciano. El anciano quiere escribir para ser más infantil que el joven.",
+    "src": "audio/e707d6621fd96afbfb6f7711.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice-gguf"
+  },
+  "reading:lectura-18": {
+    "text": "El joven quiere escribir para ser más sabio que el anciano. El anciano quiere escribir para ser más infantil que el joven.",
+    "src": "audio/e707d6621fd96afbfb6f7711.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice-gguf"
+  },
+  "reading:lectura-18:passage:0": {
+    "text": "El joven quiere escribir para ser más sabio que el anciano. El anciano quiere escribir para ser más infantil que el joven.",
+    "src": "audio/e707d6621fd96afbfb6f7711.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice-gguf"
+  },
+  "reading:lectura-14": {
+    "text": "Millones de personas \nY todo se reduce a una \n¡Que caprichosa es la luna! \nSe lleva a todos\nPara mantener su parte\noscura",
+    "src": "audio/6bf53e98b8b1d6bf4b2b4943.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice-gguf"
+  },
+  "reading:lectura-14:passage:0": {
+    "text": "Millones de personas \nY todo se reduce a una \n¡Que caprichosa es la luna! \nSe lleva a todos\nPara mantener su parte\noscura",
+    "src": "audio/6bf53e98b8b1d6bf4b2b4943.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice-gguf"
+  },
+  "reading:lectura-33": {
+    "text": "Si te miras al espejo \nY no te gusta lo que refleja\nQuiere decir que hay algo dentro tuyo \nQue late, que tiembla",
+    "src": "audio/8b8ce3bdea12d09a2149d898.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice-gguf"
+  },
+  "reading:lectura-33:passage:0": {
+    "text": "Si te miras al espejo \nY no te gusta lo que refleja\nQuiere decir que hay algo dentro tuyo \nQue late, que tiembla",
+    "src": "audio/8b8ce3bdea12d09a2149d898.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice-gguf"
+  },
+  "reading:lectura-07:passage:0": {
+    "text": "Una lapicera\nUn cuaderno\nUn lugar donde soñar despierto\nUna luz\nUna senda\nUn refugio donde reposar las ideas",
+    "src": "audio/857db55248a91b6d43493bef.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice-gguf"
+  },
+  "reading:lectura-16": {
+    "text": "Escribe como si le tuvieras que contar una anécdota la persona que\nmás te importa en el\nmundo.",
+    "src": "audio/0c6d8a6e213f72284b1c1d16.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice-gguf"
+  },
+  "reading:lectura-16:passage:0": {
+    "text": "Escribe como si le tuvieras que contar una anécdota la persona que\nmás te importa en el\nmundo.",
+    "src": "audio/0c6d8a6e213f72284b1c1d16.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice-gguf"
+  },
+  "reading:lectura-21": {
+    "text": "Eres mas feliz\nQue antes de pensarlo \nEres mejor\nCuando lo haces sin dudarlo",
+    "src": "audio/66e696aefd5a3796907303d0.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice-gguf"
+  },
+  "reading:lectura-21:passage:0": {
+    "text": "Eres mas feliz\nQue antes de pensarlo \nEres mejor\nCuando lo haces sin dudarlo",
+    "src": "audio/66e696aefd5a3796907303d0.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice-gguf"
+  },
+  "exercise:grammar:pasttense:pt34": {
+    "text": "El técnico siempre ponía (poner) al mismo once, sin cambiar nada.",
+    "src": "audio/faf6dea57274121b3cc9265d.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice"
+  },
+  "exercise:grammar:pasttense:pt40": {
+    "text": "Esa noche la hinchada estaba (estar) de diez, cantó todo el partido.",
+    "src": "audio/b7f61338219cebe9bad6a9db.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice"
+  },
+  "exercise:grammar:pasttense:pt38": {
+    "text": "El tipo se zarpó (zarpar) con el precio de las entradas; era un robo.",
+    "src": "audio/2ccb06819416e29c76ab0a92.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice"
+  },
+  "exercise:grammar:pasttense:pt39": {
+    "text": "Mientras el árbitro hablaba (hablar), los jugadores se empezaron a caliente.",
+    "src": "audio/1982c52650b7d7c73c7beb6a.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice"
+  },
+  "exercise:vocab:lecturas-word-11": {
+    "text": "congelando. La puerta empezó a cerrarse y con ella la luz se desvanecía. El destino cayó y como una guillotina afilada cortó al alma en pena en dos. De su interior, se liberaron cientos de sombras al ritmo de una canción antigua que alguien cantó. Flotaron por todo ese limbo negro hasta quedar completamente desintegradas. El reloj volvió a girar y la puerta del abismo volvió a abrirse asomando esa ansiada luz. Las almas en pena empezaron a recorrer esa ruta eterna desde fuera del abismo hasta dentro, con la esperanza ciega de poder volver a ver la luz del día.",
+    "src": "audio/4735a57304d11549995d7f64.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice-gguf"
+  },
+  "exercise:vocab:lecturas-word-12": {
+    "text": "congelando. La puerta empezó a cerrarse y con ella la luz se desvanecía. El destino cayó y como una guillotina afilada cortó al alma en pena en dos. De su interior, se liberaron cientos de sombras al ritmo de una canción antigua que alguien cantó. Flotaron por todo ese limbo negro hasta quedar completamente desintegradas. El reloj volvió a girar y la puerta del abismo volvió a abrirse asomando esa ansiada luz. Las almas en pena empezaron a recorrer esa ruta eterna desde fuera del abismo hasta dentro, con la esperanza ciega de poder volver a ver la luz del día.",
+    "src": "audio/4735a57304d11549995d7f64.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice-gguf"
+  },
+  "exercise:vocab:lecturas-word-13": {
+    "text": "congelando. La puerta empezó a cerrarse y con ella la luz se desvanecía. El destino cayó y como una guillotina afilada cortó al alma en pena en dos. De su interior, se liberaron cientos de sombras al ritmo de una canción antigua que alguien cantó. Flotaron por todo ese limbo negro hasta quedar completamente desintegradas. El reloj volvió a girar y la puerta del abismo volvió a abrirse asomando esa ansiada luz. Las almas en pena empezaron a recorrer esa ruta eterna desde fuera del abismo hasta dentro, con la esperanza ciega de poder volver a ver la luz del día.",
+    "src": "audio/4735a57304d11549995d7f64.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice-gguf"
+  },
+  "exercise:vocab:lecturas-word-68": {
+    "text": "congelando. La puerta empezó a cerrarse y con ella la luz se desvanecía. El destino cayó y como una guillotina afilada cortó al alma en pena en dos. De su interior, se liberaron cientos de sombras al ritmo de una canción antigua que alguien cantó. Flotaron por todo ese limbo negro hasta quedar completamente desintegradas. El reloj volvió a girar y la puerta del abismo volvió a abrirse asomando esa ansiada luz. Las almas en pena empezaron a recorrer esa ruta eterna desde fuera del abismo hasta dentro, con la esperanza ciega de poder volver a ver la luz del día.",
+    "src": "audio/4735a57304d11549995d7f64.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice-gguf"
+  },
+  "exercise:vocab:lecturas-word-85": {
+    "text": "Cuando ya no tuvo armas en la mano Cuando descubrió que gritar era en vano Cuando tuvo de cara a su consciencia Se debatió entre escribir o escuchar Y el humano escribió su día en un papel Escuchó a la naturaleza crecer Y miró con deseos el atardecer El mundo no se paraba de mover Y no sería lo mismo sin él Tan pequeño ese ser Capaz de causar daño y placer.",
+    "src": "audio/8dfe776126a9d98a44629344.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice-gguf"
+  },
+  "exercise:vocab:lecturas-word-73": {
+    "text": "Te preguntarás cuantos días tienes restantes En el medio de tu habitación expectantes Aquellos sueños,",
+    "src": "audio/8d6c1b5352dda30d76bd15d6.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice"
+  },
+  "exercise:vocab:lecturas-word-36": {
+    "text": "La vida te convierte en mejor aprendiz Este mundo ya está lo suficientemente gris Como para seguir oscureciendo su matiz",
+    "src": "audio/36775b5df0667c2ddd1220a8.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice"
+  },
+  "exercise:vocab:lecturas-word-80": {
+    "text": "La vida te convierte en mejor aprendiz Este mundo ya está lo suficientemente gris Como para seguir oscureciendo su matiz",
+    "src": "audio/36775b5df0667c2ddd1220a8.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice"
+  },
+  "exercise:vocab:lecturas-word-20": {
+    "text": "En ese pequeño espacio que se oscurece En ese fragmento donde la memoria decrece En ese resplandor efimero que ya no aparece En ese lugar donde la juventud ya no florece",
+    "src": "audio/fa79b76503cf98dfce621a55.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice"
+  },
+  "exercise:vocab:lecturas-word-21": {
+    "text": "En ese pequeño espacio que se oscurece En ese fragmento donde la memoria decrece En ese resplandor efimero que ya no aparece En ese lugar donde la juventud ya no florece",
+    "src": "audio/fa79b76503cf98dfce621a55.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice"
+  },
+  "exercise:vocab:lecturas-word-72": {
+    "text": "En ese pequeño espacio que se oscurece En ese fragmento donde la memoria decrece En ese resplandor efimero que ya no aparece En ese lugar donde la juventud ya no florece",
+    "src": "audio/fa79b76503cf98dfce621a55.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice"
+  },
+  "exercise:vocab:lecturas-word-39": {
+    "text": "Hoy su habitación es una anécdota, es un cuento que se va contando todos los días y que puede ser todo y más. Pero en el fondo no quiere que su espacio seguro se modifique, quiere que todo vuelva a ser más",
+    "src": "audio/ff7e0f5c9fe107db94d1566e.mp3",
+    "voice": "0f2293c6",
+    "model": "omnivoice"
+  }
+}

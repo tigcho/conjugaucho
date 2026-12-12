@@ -21,6 +21,10 @@ test-results
 /PRODUCT.md
 /DESIGN.md
 
+# Private voice-cloning reference; publish only generated pronunciation audio.
+/voice-message.ogg
+/.voice-studio-work/
+
 # Windows download metadata
 *:Zone.Identifier
 

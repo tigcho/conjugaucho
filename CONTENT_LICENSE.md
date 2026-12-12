@@ -12,6 +12,19 @@ Original wording, spelling, and line breaks are preserved.
 
 The explanatory glosses are editorial learning aids, not alterations to the works.
 
+## Generated pronunciation recordings
+
+Recordings in `public/audio/` are AI-generated readings of the educational
+sentences and guest texts using a locally saved VoiceStudio voice clone.
+They do not extend the permission granted for the underlying guest literature.
+The original voice reference is private and is excluded from version control.
+
+Generation uses the `k2-fsa/OmniVoice` model. Its model card distinguishes
+Apache-2.0 code from CC-BY-NC pretrained weights; the audio tokenizer also
+has its own terms. See the [model card](https://huggingface.co/k2-fsa/OmniVoice)
+and [tokenizer model card](https://huggingface.co/eustlb/higgs-audio-v2-tokenizer).
+The application's MIT source-code license does not replace these model terms.
+
 ## Other educational content
 
 Unless an individual data record says otherwise, the educational content in

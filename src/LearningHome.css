@@ -1,0 +1,107 @@
+/* Recommended activity, daily progress, and subject previews. */
+.learning-home { --home-space-small: 8px; --home-space-group: 16px; --home-space-section: 32px; }
+.home-heading { display: flex; align-items: baseline; justify-content: space-between; gap: 16px; margin-bottom: 16px; }
+.home-heading h1 { font: 500 26px/1.2 var(--font-body); }
+.home-study-grid { display: block; }
+.recommended-lesson { display: grid; grid-template-columns: minmax(0, 1.4fr) minmax(280px, 1fr); align-items: start; gap: var(--home-space-section); padding: 0 0 20px; }
+.recommended-copy { min-width: 0; }
+.recommendation-heading { display: flex; align-items: center; flex-wrap: wrap; gap: 16px; margin-bottom: 12px; }
+.recommendation-heading h2 { font: 500 52px/1.08 var(--font-body); letter-spacing: -.02em; text-wrap: balance; }
+.recommended-skill { font-size: 17px; max-width: 62ch; }
+.recommendation-footer { display: flex; align-items: center; flex-wrap: wrap; gap: 12px 20px; margin-top: 20px; }
+.recommendation-footer .reveal-btn { display: inline-flex; align-items: center; justify-content: center; gap: 24px; min-height: 52px; }
+.recommendation-footer > span { font-size: 14px; color: var(--ink-secondary); }
+.recommendation-empty p { color: var(--ink-secondary); margin-bottom: 24px; }
+.recommendation-empty button { display: inline-flex; align-items: center; gap: 16px; }
+.material-state { display: inline-flex; align-items: center; min-height: 28px; width: fit-content; padding: 4px 8px; border: 1px solid var(--line); border-radius: 3px; color: var(--ink-secondary); font: 400 13px/18px var(--font-display); white-space: nowrap; }
+.material-state--due { color: var(--ft-blue-deep); border-color: var(--ft-blue); }
+.material-state--started { color: var(--ink); }
+.material-state--mastered { color: var(--ft-green-deep); }
+.exercise-preview { min-width: 0; padding: 0 0 0 24px; border-left: 1px solid var(--line); }
+.exercise-preview h3 { font: 500 14px/1.5 var(--font-display); color: var(--ink-secondary); }
+.preview-question { font: 500 15px/1.5 var(--font-display); margin-top: 12px; }
+.preview-prompt { font: 400 28px/1.3 var(--font-body); max-width: 28ch; margin: var(--home-space-small) 0 12px; text-wrap: balance; }
+.preview-person { font-size: 14px; color: var(--ink-secondary); margin-bottom: 8px; }
+.exercise-preview summary { width: fit-content; min-height: 44px; cursor: pointer; padding-block: 12px; font: 400 14px/20px var(--font-display); color: var(--ink); text-decoration: underline; text-underline-offset: 4px; text-decoration-color: var(--ink-secondary); }
+.exercise-preview summary:hover, .exercise-preview details[open] summary { color: var(--ft-blue-deep); }
+.preview-answer { margin-top: 12px; }
+.preview-answer > span { display: block; color: var(--ink-secondary); font: 400 13px/1.5 var(--font-display); margin-bottom: 4px; }
+.preview-answer > p:not(.preview-explanation) { color: var(--ft-blue-deep); font: 500 28px/1.3 var(--font-body); }
+.daily-overview { display: flex; align-items: flex-start; gap: 16px; max-width: 720px; padding: 12px 0 8px; }
+.daily-overview h2 { padding-top: 4px; font: 600 15px/1.4 var(--font-display); }
+.daily-overview dl { display: grid; grid-template-columns: minmax(148px, 180px) max-content max-content; gap: 24px; }
+.daily-overview dt { color: var(--ink-secondary); font-size: 14px; margin-bottom: 4px; }
+.daily-overview dd { color: var(--ink-secondary); font: 500 16px/1.4 var(--font-display); font-variant-numeric: tabular-nums; }
+.daily-overview .completion-stat dd { color: var(--ink); font-size: 22px; font-weight: 600; }
+.daily-overview dd small { font-size: 14px; color: var(--ink-secondary); font-weight: 400; }
+.learning-home .daily-overview progress { width: 180px; max-width: 100%; height: 3px; margin: 8px 0 0; }
+.learning-path { margin-top: 24px; }
+.home-section-heading { margin-bottom: 16px; }
+.home-section-heading h2 { font: 500 26px/1.2 var(--font-body); }
+.learning-activities { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 0 32px; }
+.learning-activity { display: flex; flex-direction: column; align-items: flex-start; min-width: 0; margin-bottom: 12px; }
+.learning-activity h3 { font: 500 26px/1.2 var(--font-body); margin-bottom: 8px; }
+.learning-activity > p { font-size: 15px; color: var(--ink-secondary); }
+.vocabulary-sample, .verb-transformations, .grammar-sample, .reading-sample { width: 100%; margin: 12px 0 0; }
+.vocabulary-sample strong { display: block; font: 500 italic 30px/1.1 var(--font-body); margin-bottom: 8px; }
+.vocabulary-sample > span { display: block; color: var(--ink-secondary); font-size: 14px; }
+.vocabulary-sample blockquote { margin-top: 16px; font: 400 21px/1.35 var(--font-body); }
+.verb-transformations > div { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; padding: 4px 0; }
+.verb-transformations dt { color: var(--ink-secondary); font-size: 14px; }
+.verb-transformations dd { font: 400 23px/1.35 var(--font-body); }
+.verb-transformations em { color: var(--ft-blue-deep); font-style: normal; font-weight: 600; }
+.grammar-sample p { font: 400 24px/1.35 var(--font-body); }
+.grammar-sample mark { background: none; color: var(--ft-blue-deep); text-decoration: underline; text-underline-offset: 4px; }
+.grammar-sample > span { display: block; color: var(--ink-secondary); font-size: 14px; margin-top: 12px; }
+.reading-sample blockquote { white-space: pre-line; font: 400 21px/1.5 var(--font-body); }
+.reading-sample figcaption { margin-top: 12px; color: var(--ink-secondary); font-size: 14px; }
+.track-row .material-state { margin: 4px 0 8px; }
+@media (max-width: 1100px) {
+  .recommended-lesson { gap: 32px; }
+  .recommendation-heading h2 { font-size: 44px; }
+  .daily-overview dl { gap: 16px; }
+  .learning-activities { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 32px; }
+}
+@media (max-width: 760px) {
+  .home-heading { margin-bottom: 12px; }
+  .home-heading h1 { font-size: 24px; }
+  .recommended-lesson { display: flex; flex-direction: column; align-items: stretch; gap: 20px; padding: 0 0 16px; }
+  .exercise-preview { padding: 0 0 0 16px; }
+  .preview-prompt { font-size: 24px; margin-block: 12px; }
+  .recommendation-heading { gap: 12px; margin-bottom: 12px; }
+  .recommendation-heading h2 { font-size: 40px; }
+  .recommended-skill { font-size: 16px; }
+  .recommendation-footer { flex-direction: column; align-items: stretch; gap: 12px; margin-top: 16px; }
+  .recommendation-footer .reveal-btn { justify-content: space-between; }
+  .recommendation-footer > span { text-align: center; }
+  .daily-overview { display: block; padding: 12px 0 8px; }
+  .daily-overview h2 { margin-bottom: 12px; }
+  .daily-overview dl { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+  .daily-overview dt { font-size: 13px; margin-bottom: 4px; }
+  .daily-overview dd { font-size: 17px; }
+  .daily-overview .completion-stat dd { font-size: 22px; }
+  .learning-home .daily-overview progress { margin-top: 8px; }
+  .learning-path { margin-top: 24px; }
+  .home-section-heading { margin-bottom: 16px; }
+  .home-section-heading h2 { font-size: 28px; }
+  .learning-activities { gap: 0 24px; }
+  .learning-activity h3 { font-size: 25px; }
+}
+@media (max-width: 360px) {
+  .recommendation-heading h2 { font-size: 36px; }
+  .learning-activities { grid-template-columns: minmax(0, 1fr); }
+}
+
+/* Align titles, descriptions, and examples without introducing navigation rows. */
+@supports (grid-template-rows: subgrid) {
+  .learning-activity { display: grid; grid-template-rows: subgrid; grid-row: span 3; row-gap: 0; align-items: start; }
+}
+
+.preview-hide-label { display: none; }
+.exercise-preview details[open] .preview-reveal-label { display: none; }
+.exercise-preview details[open] .preview-hide-label { display: inline; }
+.exercise-preview:has(details[open]) { border-left-color: var(--ft-blue); }
+.preview-answer blockquote { margin-top: 12px; font: 400 21px/1.4 var(--font-body); }
+.preview-answer .preview-explanation { margin-top: 12px; color: var(--ink-secondary); font: 400 14px/1.5 var(--font-display); }
+
+.daily-overview .review-stat--due dd { color: var(--ft-blue-deep); }

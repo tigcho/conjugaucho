@@ -1,0 +1,10 @@
+.pronunciation { margin: 20px 0; text-align: left; }
+.pronunciation-controls { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 20px; }
+.pronunciation-play { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 8px 12px; border: 1px solid var(--line); border-radius: 6px; color: var(--ink); background: var(--panel); font: 400 14px/1.5 var(--font-display); cursor: pointer; }
+.pronunciation-play:hover { border-color: var(--ft-blue); color: var(--ft-blue); }
+.pronunciation-play:disabled { opacity: .6; cursor: default; }
+.pronunciation-speed { display: flex; align-items: center; flex-wrap: wrap; gap: 8px; color: var(--ink-secondary); font: 400 14px/1.5 var(--font-display); }
+.pronunciation-speed select { min-height: 44px; padding: 6px 8px; border: 1px solid var(--line); border-radius: 6px; color: var(--ink); background: var(--panel); font: inherit; }
+.pronunciation-play:focus-visible, .pronunciation-speed select:focus-visible { outline: 2px solid var(--ft-blue); outline-offset: 3px; }
+.pronunciation .pronunciation-source, .pronunciation .pronunciation-error { margin: 6px 0 0; color: var(--ink-secondary); font: 400 13px/1.5 var(--font-display); white-space: normal; }
+.pronunciation-status { position: absolute; width: 1px; height: 1px; padding: 0; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }

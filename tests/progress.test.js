@@ -36,3 +36,13 @@ test("progress can be written and read", () => {
   assert.equal(writeProgress(storage, progress), true);
   assert.deepEqual(readProgress(storage), progress);
 });
+
+
+test("partial recall keeps mastery level without counting a correct answer", () => {
+  let progress = recordProgressResult(emptyProgress(), "vocab:a", "known", NOW);
+  progress = recordProgressResult(progress, "vocab:a", "almost", NOW);
+  assert.equal(progress.items["vocab:a"].stage, 1);
+  assert.equal(progress.items["vocab:a"].correct, 1);
+  assert.equal(progress.items["vocab:a"].attempts, 2);
+  assert.equal(progress.items["vocab:a"].streak, 0);
+});
